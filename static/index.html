@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analizador de frames</title>
+<style>
+  :root {
+    --fondo: #eef0ee; --panel: #fbfcfb; --tinta: #17221f; --gris: #66736e;
+    --linea: #d5dad6; --acento: #0e7a6d; --acento-suave: #e2efec; --error: #b4442c;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--fondo); color: var(--tinta);
+         font: 15px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif;
+         min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+  main { width: 100%; max-width: 640px; }
+  h1 { font-size: 20px; font-weight: 650; letter-spacing: -0.3px; }
+  .sub { color: var(--gris); font-size: 13.5px; margin: 4px 0 28px; }
+
+  .paso { background: var(--panel); border: 1px solid var(--linea); border-radius: 10px;
+          padding: 22px 24px; margin-bottom: 14px; transition: opacity .3s; }
+  .paso.inactivo { opacity: .45; pointer-events: none; }
+  .paso h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 1.4px;
+             color: var(--gris); margin-bottom: 14px; }
+
+  .zona { border: 1.5px dashed var(--linea); border-radius: 8px; padding: 34px 20px;
+          text-align: center; cursor: pointer; transition: all .15s; }
+  .zona:hover, .zona.arrastrando { border-color: var(--acento); background: var(--acento-suave); }
+  .zona p { color: var(--gris); font-size: 14px; }
+  .zona strong { color: var(--acento); font-weight: 600; }
+
+  button { font: 600 14px system-ui, sans-serif; padding: 10px 20px; border-radius: 7px;
+           border: 1px solid var(--acento); background: var(--acento); color: #fff;
+           cursor: pointer; }
+  button:hover { filter: brightness(1.08); }
+  button:disabled { opacity: .4; cursor: default; filter: none; }
+  button.secundario { background: transparent; color: var(--acento); }
+  button:focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+  /* Contador de frames: la firma visual */
+  .contador { font: 600 40px/1 'SF Mono', ui-monospace, 'Cascadia Code', monospace;
+              font-variant-numeric: tabular-nums; letter-spacing: -1px; }
+  .contador small { font-size: 16px; color: var(--gris); font-weight: 500; }
+  .pista { height: 10px; background: var(--fondo); border-radius: 5px; margin: 14px 0 8px;
+           overflow: hidden; border: 1px solid var(--linea); }
+  .pista > div { height: 100%; width: 0%; background: var(--acento);
+                 border-radius: 5px; transition: width .5s ease; }
+  .estado-txt { font-size: 13px; color: var(--gris); }
+  .estado-txt.error { color: var(--error); }
+
+  .fila { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .trab { display: flex; justify-content: space-between; align-items: center; gap: 10px;
+          padding: 11px 0; border-top: 1px solid var(--linea); font-size: 13.5px; }
+  .trab:first-of-type { border-top: none; }
+  .trab .t-info b { font-family: ui-monospace, monospace; font-size: 12.5px; }
+  .trab .t-sub { color: var(--gris); font-size: 12px; margin-top: 1px; }
+  .badge { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 20px;
+           background: var(--acento-suave); color: var(--acento); white-space: nowrap; }
+  .badge.pendiente { background: #fdf0e4; color: #b0691f; }
+  input[type=file] { display: none; }
+  .nota { font-size: 12.5px; color: var(--gris); margin-top: 10px; }
+  a.enlace { color: var(--acento); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Analizador de frames</h1>
+  <p class="sub">Sube un ZIP con imágenes, analízalas con Mistral y genera el reporte HTML.</p>
+
+  <!-- Trabajos anteriores (sobreviven a reinicios del servidor) -->
+  <section class="paso" id="anteriores" hidden>
+    <h2>Trabajos anteriores</h2>
+    <div id="listaTrabajos"></div>
+  </section>
+
+  <!-- Paso 1: subir zip -->
+  <section class="paso" id="paso1">
+    <h2>1 · Cargar imágenes</h2>
+    <div class="zona" id="zona">
+      <p><strong>Elige un archivo .zip</strong> o arrástralo aquí</p>
+      <p class="nota">Se aceptan .jpg, .jpeg, .png y .webp dentro del zip</p>
+    </div>
+    <input type="file" id="inputZip" accept=".zip">
+    <p class="nota" id="infoZip"></p>
+  </section>
+
+  <!-- Paso 2: analizar -->
+  <section class="paso inactivo" id="paso2">
+    <h2>2 · Analizar</h2>
+    <div class="contador"><span id="hechas">0</span><small> / <span id="total">0</span> imágenes</small></div>
+    <div class="pista"><div id="barra"></div></div>
+    <p class="estado-txt" id="estadoTxt">A la espera de iniciar.</p>
+    <p class="estado-txt" id="reintentosTxt" hidden></p>
+    <div class="fila" style="margin-top:14px">
+      <button id="btnAnalizar">Empezar a analizar</button>
+    </div>
+  </section>
+
+  <!-- Paso 3: reporte -->
+  <section class="paso inactivo" id="paso3">
+    <h2>3 · Reporte</h2>
+    <div class="fila">
+      <button id="btnReporte">Ver reporte HTML</button>
+      <button class="secundario" id="btnDescargar">Descargar reporte</button>
+    </div>
+    <p class="nota">La primera vez, generar el reporte tarda un poco más: Mistral sintetiza
+      la jornada completa en una sola pasada. Después queda en caché y abre al instante.</p>
+    <p class="nota">El reporte se genera con la plantilla activa. Para cambiarla,
+      sube tu <label for="inputPlantilla" style="cursor:pointer"><a class="enlace">plantilla_ejemplo.html</a></label>
+      y Mistral la convertirá automáticamente.</p>
+    <input type="file" id="inputPlantilla" accept=".html,.htm">
+    <p class="nota" id="infoPlantilla"></p>
+  </section>
+</main>
+
+<script>
+let jobId = null;
+let sondeo = null;
+
+const $ = id => document.getElementById(id);
+const zona = $('zona'), inputZip = $('inputZip');
+
+// --- Trabajos anteriores: se cargan al abrir la pagina ---
+const ETIQUETAS = { completado: 'Completado', interrumpido: 'Interrumpido',
+                    listo: 'Sin analizar', analizando: 'En curso',
+                    preprocesando: 'En curso', reintentando: 'En curso', error: 'Con error' };
+
+async function cargarAnteriores() {
+  try {
+    const r = await fetch('/api/trabajos');
+    if (!r.ok) return;
+    const lista = await r.json();
+    if (!lista.length) return;
+    $('anteriores').hidden = false;
+    $('listaTrabajos').innerHTML = '';
+    for (const t of lista) {
+      const fila = document.createElement('div');
+      fila.className = 'trab';
+      const pend = t.estado === 'completado' ? '' : 'pendiente';
+      const prog = t.estado === 'completado'
+        ? `${t.capturas} capturas · ${t.total} únicas`
+        : `${t.procesadas} de ${t.total} analizadas · ${t.capturas} capturas`;
+      fila.innerHTML =
+        `<div class="t-info"><b>${t.job_id}</b> <span class="badge ${pend}">${ETIQUETAS[t.estado] || t.estado}</span>
+           <div class="t-sub">${t.creado || ''} · ${prog}</div></div>`;
+      const btn = document.createElement('button');
+      btn.className = 'secundario';
+      btn.textContent = t.estado === 'completado'
+        ? (t.reporte_generado ? 'Ver reporte' : 'Generar reporte')
+        : 'Retomar';
+      btn.onclick = () => seleccionarTrabajo(t);
+      fila.appendChild(btn);
+      $('listaTrabajos').appendChild(fila);
+    }
+  } catch (e) { /* backend aun arrancando */ }
+}
+
+function seleccionarTrabajo(t) {
+  jobId = t.job_id;
+  clearInterval(sondeo);
+  $('infoZip').textContent = `Trabajo ${jobId} seleccionado (${t.capturas} capturas).`;
+  $('total').textContent = t.total;
+  $('hechas').textContent = t.procesadas;
+  $('barra').style.width = t.total ? (100 * t.procesadas / t.total) + '%' : '0%';
+  $('paso2').classList.remove('inactivo');
+  if (t.estado === 'completado') {
+    $('estadoTxt').textContent = 'Análisis completado.';
+    $('paso3').classList.remove('inactivo');
+    if (!t.reporte_generado) window.open(`/api/trabajos/${jobId}/reporte`, '_blank');
+  } else if (t.estado === 'interrumpido' || t.estado === 'error') {
+    $('estadoTxt').textContent = 'Trabajo a medias: pulsa para continuar donde quedó.';
+    $('btnAnalizar').disabled = false;
+    $('btnAnalizar').textContent = 'Continuar análisis';
+    $('paso3').classList.add('inactivo');
+  } else if (['analizando', 'preprocesando', 'reintentando'].includes(t.estado)) {
+    $('estadoTxt').textContent = 'Análisis en curso…';
+    $('btnAnalizar').disabled = true;
+    sondeo = setInterval(consultarEstado, 2000);
+  } else {
+    $('estadoTxt').textContent = 'A la espera de iniciar.';
+    $('btnAnalizar').disabled = false;
+    $('btnAnalizar').textContent = 'Empezar a analizar';
+  }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+cargarAnteriores();
+
+// --- Paso 1: subir zip ---
+zona.addEventListener('click', () => inputZip.click());
+zona.addEventListener('dragover', e => { e.preventDefault(); zona.classList.add('arrastrando'); });
+zona.addEventListener('dragleave', () => zona.classList.remove('arrastrando'));
+zona.addEventListener('drop', e => {
+  e.preventDefault(); zona.classList.remove('arrastrando');
+  if (e.dataTransfer.files.length) subirZip(e.dataTransfer.files[0]);
+});
+inputZip.addEventListener('change', () => inputZip.files.length && subirZip(inputZip.files[0]));
+
+async function subirZip(archivo) {
+  $('infoZip').textContent = 'Subiendo y descomprimiendo…';
+  const fd = new FormData();
+  fd.append('archivo', archivo);
+  try {
+    const r = await fetch('/api/trabajos', { method: 'POST', body: fd });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.detail || 'Error al subir');
+    jobId = d.job_id;
+    $('infoZip').textContent = `Listo: ${d.imagenes} imágenes extraídas (trabajo ${jobId}).`;
+    $('total').textContent = d.imagenes;
+    $('paso2').classList.remove('inactivo');
+  } catch (e) {
+    $('infoZip').textContent = e.message;
+  }
+}
+
+// --- Paso 2: analizar con sondeo de progreso ---
+$('btnAnalizar').addEventListener('click', async () => {
+  $('btnAnalizar').disabled = true;
+  const r = await fetch(`/api/trabajos/${jobId}/analizar`, { method: 'POST' });
+  if (!r.ok) { $('estadoTxt').textContent = 'No se pudo iniciar el análisis.'; return; }
+  $('estadoTxt').textContent = 'Analizando…';
+  sondeo = setInterval(consultarEstado, 2000);
+});
+
+async function consultarEstado() {
+  const r = await fetch(`/api/trabajos/${jobId}`);
+  if (!r.ok) return;
+  const t = await r.json();
+  $('hechas').textContent = t.procesadas;
+  $('total').textContent = t.total;
+  $('barra').style.width = t.total ? (100 * t.procesadas / t.total) + '%' : '0%';
+
+  // Contador de reintentos automáticos, visible en cuanto ocurre el primero
+  if (t.reintentos > 0) {
+    $('reintentosTxt').hidden = false;
+    $('reintentosTxt').textContent =
+      `Reintentos automáticos: ${t.reintentos} de ${t.max_reintentos}` +
+      (t.pendientes ? ` · ${t.pendientes} imágenes pendientes` : '');
+  }
+
+  if (t.estado === 'preprocesando') {
+    $('estadoTxt').classList.remove('error');
+    $('estadoTxt').textContent = 'Detectando capturas duplicadas y horas (local, sin costo)…';
+  } else if (t.estado === 'analizando') {
+    $('estadoTxt').classList.remove('error');
+    const dup = t.capturas > t.total ? ` · ${t.capturas - t.total} duplicadas omitidas` : '';
+    $('estadoTxt').textContent = `Analizando ${t.total} capturas únicas${dup}…`;
+  } else if (t.estado === 'reintentando') {
+    $('estadoTxt').classList.remove('error');
+    $('estadoTxt').textContent =
+      `Fallo temporal detectado — reintentando automáticamente (${t.reintentos}/${t.max_reintentos})…`;
+  } else if (t.estado === 'completado') {
+    clearInterval(sondeo);
+    $('estadoTxt').classList.remove('error');
+    const dup = t.capturas > t.total
+      ? ` ${t.total} únicas analizadas, ${t.capturas - t.total} duplicadas omitidas.` : '';
+    $('estadoTxt').textContent = (t.reintentos > 0
+      ? `Análisis completado (se recuperó solo tras ${t.reintentos} reintento${t.reintentos > 1 ? 's' : ''}).`
+      : 'Análisis completado.') + dup;
+    $('paso3').classList.remove('inactivo');
+  } else if (t.estado === 'error') {
+    // Solo se llega aquí si se agotaron TODOS los reintentos automáticos
+    clearInterval(sondeo);
+    $('estadoTxt').textContent = 'Error: ' + t.error + '.';
+    $('estadoTxt').classList.add('error');
+    $('btnAnalizar').disabled = false;
+    $('btnAnalizar').textContent = 'Reintentar lo pendiente';
+  }
+}
+
+// --- Paso 3: reporte y plantilla ---
+$('btnReporte').addEventListener('click', () =>
+  window.open(`/api/trabajos/${jobId}/reporte`, '_blank'));
+
+$('btnDescargar').addEventListener('click', async () => {
+  const r = await fetch(`/api/trabajos/${jobId}/reporte`);
+  const html = await r.text();
+  const url = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
+  const a = Object.assign(document.createElement('a'),
+    { href: url, download: `reporte_${jobId}.html` });
+  a.click(); URL.revokeObjectURL(url);
+});
+
+$('inputPlantilla').addEventListener('change', async e => {
+  if (!e.target.files.length) return;
+  $('infoPlantilla').textContent = 'Convirtiendo plantilla con Mistral…';
+  const fd = new FormData();
+  fd.append('archivo', e.target.files[0]);
+  const r = await fetch('/api/plantilla', { method: 'POST', body: fd });
+  const d = await r.json();
+  $('infoPlantilla').textContent = r.ok
+    ? 'Plantilla convertida y activada. Los próximos reportes usarán este diseño.'
+    : ('Error: ' + (d.detail || 'no se pudo convertir'));
+});
+</script>
+</body>
+</html>

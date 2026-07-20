@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel de equipo — Grupo Mowa · junio 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d1014; --panel:#15191f; --panel2:#1b2027; --line:#262d36; --line2:#323b46;
+    --hi:#e9edf2; --mid:#98a4b1; --dim:#5d6975;
+    --act:#46d39a; --brk:#6f7b87; --idle:#f4b740; --bad:#ff7a8a;
+    --p1:#5b9cff; --p2:#c98bff; --p3:#ff7a8a; --p4:#4fd6e0; --p5:#f4b740;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    --disp:"Space Grotesk",system-ui,-apple-system,Segoe UI,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:
+      radial-gradient(1200px 520px at 82% -10%, rgba(91,156,255,.06), transparent 60%),
+      radial-gradient(900px 600px at -8% 108%, rgba(201,139,255,.05), transparent 55%),
+      var(--ink);
+    color:var(--hi); font-family:var(--disp); line-height:1.5;
+    padding:clamp(16px,3.4vw,44px); -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1240px;margin:0 auto}
+
+  .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;
+    padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--p1);display:flex;align-items:center;gap:9px}
+  .pulse{width:7px;height:7px;border-radius:50%;background:var(--p1);box-shadow:0 0 0 4px rgba(91,156,255,.15)}
+  h1{font-size:clamp(27px,5vw,44px);font-weight:700;letter-spacing:-.025em;line-height:1.03;margin-top:11px}
+  h1 .sub{display:block;font-size:clamp(13px,2.3vw,15.5px);font-weight:500;color:var(--mid);letter-spacing:0;margin-top:9px}
+  .meta{font-family:var(--mono);font-size:12px;color:var(--dim);text-align:right;line-height:1.9}
+  .meta b{color:var(--mid);font-weight:600}
+
+  .caution{display:flex;gap:13px;align-items:flex-start;background:linear-gradient(180deg,rgba(91,156,255,.07),rgba(91,156,255,.02));
+    border:1px solid rgba(91,156,255,.22);border-radius:14px;padding:15px 19px;margin-top:20px}
+  .caution .ic{font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--p1);
+    border:1px solid rgba(91,156,255,.4);border-radius:7px;padding:3px 9px;white-space:nowrap;margin-top:1px}
+  .caution p{font-size:13.2px;color:var(--mid)} .caution b{color:var(--hi);font-weight:600}
+
+  .switch{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+  .switch button{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--mid);
+    background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:8px 13px;cursor:pointer;
+    transition:border-color .15s,color .15s,background .15s}
+  .switch button:hover{border-color:var(--line2);color:var(--hi)}
+  .switch button[aria-pressed="true"]{background:rgba(91,156,255,.12);border-color:rgba(91,156,255,.45);color:var(--p1)}
+  .switch button:focus-visible{outline:2px solid var(--p1);outline-offset:2px}
+
+  .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);
+    margin:34px 0 13px;display:flex;align-items:center;gap:12px}
+  .lbl::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 19px}
+  .kpi .k-lab{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+  .kpi .k-val{font-size:clamp(23px,3.8vw,32px);font-weight:700;letter-spacing:-.025em;margin-top:7px;
+    font-variant-numeric:tabular-nums;line-height:1.05}
+  .kpi .k-sub{font-size:11.6px;color:var(--mid);margin-top:5px}
+  .kpi .k-val.good{color:var(--act)} .kpi .k-val.warn{color:var(--idle)}
+
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,25px)}
+  .p-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+  .p-head h2{font-size:17px;font-weight:600;letter-spacing:-.012em}
+  .p-head p{font-size:12.2px;color:var(--dim);max-width:60ch;margin-top:3px}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;color:var(--mid)}
+  .legend span{display:flex;align-items:center;gap:6px}
+  .sw{width:11px;height:11px;border-radius:3px;flex:none}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .ax{font-family:var(--mono);font-size:9.5px;fill:var(--dim)}
+  .nm{font-family:var(--mono);font-size:10.5px;fill:var(--mid)}
+  .val{font-family:var(--mono);font-size:9.5px;fill:var(--mid)}
+  .gl{stroke:var(--line);stroke-width:1}
+
+  /* person cards */
+  .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:13px}
+  .pc{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;position:relative;overflow:hidden}
+  .pc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--pc)}
+  .pc h3{font-size:15.5px;font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:8px}
+  .pc h3 i{width:9px;height:9px;border-radius:3px;background:var(--pc);flex:none}
+  .pc .role{font-family:var(--mono);font-size:10.3px;color:var(--dim);margin-top:4px;line-height:1.5}
+  .pc .big{font-size:27px;font-weight:700;margin-top:13px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .pc .big small{font-size:11.5px;color:var(--dim);font-weight:500;letter-spacing:0}
+  .pc dl{display:grid;grid-template-columns:1fr auto;gap:5px 10px;margin-top:12px;
+    font-family:var(--mono);font-size:11.2px;color:var(--dim);border-top:1px solid var(--line);padding-top:11px}
+  .pc dd{color:var(--hi);text-align:right}
+  .pc .cav{font-size:11.3px;color:var(--idle);background:rgba(244,183,64,.08);border-radius:8px;padding:8px 10px;margin-top:11px;line-height:1.45}
+
+  .flags{display:flex;flex-direction:column;gap:9px}
+  .flag{display:flex;gap:12px;align-items:flex-start;background:var(--panel2);border:1px solid var(--line);
+    border-left-width:3px;border-radius:11px;padding:12px 14px}
+  .flag.warn{border-left-color:var(--idle)} .flag.info{border-left-color:var(--p1)}
+  .flag.good{border-left-color:var(--act)} .flag.bad{border-left-color:var(--bad)}
+  .flag .f-d{font-family:var(--mono);font-size:11px;color:var(--hi);white-space:nowrap;padding-top:1px}
+  .flag .f-t{font-size:12.4px;color:var(--mid)} .flag .f-t b{color:var(--hi);font-weight:600}
+
+  .note{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-family:var(--mono);
+    font-size:10.8px;line-height:1.9;color:var(--dim)}
+  .note b{color:var(--mid);font-weight:600}
+
+  @media(max-width:900px){
+    .kpis{grid-template-columns:1fr 1fr}
+    .grid2{grid-template-columns:1fr}
+    .meta{text-align:left}.top{align-items:flex-start}
+  }
+  @media(max-width:560px){ .kpis{grid-template-columns:1fr} }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <div class="eyebrow"><span class="pulse"></span>Panel de equipo · capturas de pantalla</div>
+      <h1>Cómo trabaja el equipo
+        <span class="sub">Grupo Mowa Corp · junio 2026 · 5 personas <b style="color:var(--idle);font-weight:600">(datos simulados de ejemplo)</b></span>
+      </h1>
+    </div>
+    <div class="meta" id="metaBox"></div>
+  </header>
+
+  <div class="caution">
+    <span class="ic">CÓMO USARLO</span>
+    <p>Esto <b>no es una tabla de posiciones</b>. Los roles no son comparables entre sí: una jefa comercial pasa el día en reuniones, un desarrollador trabaja en terminal y escritorio remoto donde la pantalla casi no cambia. Comparar «horas activas» entre roles distintos premia a quien más mueve el mouse, no a quien más produce. Úsalo para ver <b>patrones y cobertura horaria</b>, y compara a cada persona <b>consigo misma</b> a lo largo del tiempo.</p>
+  </div>
+
+  <div class="switch" id="switch" role="group" aria-label="Elegir periodo"></div>
+
+  <div class="lbl">Resumen del equipo</div>
+  <div class="kpis" id="kpis"></div>
+
+  <!-- SIGNATURE: heatmap equipo × día -->
+  <div class="lbl">Mapa del periodo</div>
+  <div class="panel">
+    <div class="p-head">
+      <div><h2>Actividad por persona y día</h2>
+      <p>Cada celda es un día. Cuanto más intenso el verde, más horas activas. Las columnas grises son fines de semana.</p></div>
+      <div class="legend" id="hmLegend"></div>
+    </div>
+    <svg id="heat" role="img" aria-label="Mapa de calor de actividad por persona y día"></svg>
+  </div>
+
+  <!-- Coverage + idle -->
+  <div class="grid2" style="margin-top:13px">
+    <div class="panel">
+      <div class="p-head">
+        <div><h2>Franja horaria habitual</h2>
+        <p>Cuándo suele estar conectada cada persona. Sirve para ver solapamiento y cobertura del día.</p></div>
+      </div>
+      <svg id="coverage" role="img" aria-label="Franja horaria habitual por persona"></svg>
+    </div>
+    <div class="panel">
+      <div class="p-head">
+        <div><h2>Equipo encendido sin uso</h2>
+        <p>La métrica más comparable entre roles: cuánta presencia fue máquina abierta sin nadie operándola.</p></div>
+      </div>
+      <svg id="idleChart" role="img" aria-label="Proporción de equipo encendido sin uso por persona"></svg>
+    </div>
+  </div>
+
+  <!-- Person cards -->
+  <div class="lbl">Ficha por persona</div>
+  <div class="people" id="people"></div>
+
+  <!-- Flags -->
+  <div class="lbl">Qué revisar</div>
+  <div class="panel">
+    <div class="flags" id="flags"></div>
+  </div>
+
+  <p class="note" id="note"></p>
+</div>
+
+<script>
+/* ═══════════ PERSONAS ═══════════ */
+const P = [
+  {id:'josue', n:'Josue H.',  c:'var(--p1)', hex:'#5b9cff',
+   role:'Desarrollo · backend de mensajería SMS/RCS (MES2APP)',
+   prof:{start:[450,480], len:[600,720], lunch:[150,180], idleP:.18, idleLen:[40,90], we:.10, night:false}},
+  {id:'max', n:'Max A.', c:'var(--p2)', hex:'#c98bff',
+   role:'Desarrollo · detección de voz NEURAVOX (Silero VAD)',
+   prof:{start:[470,530], len:[600,720], lunch:[100,140], idleP:.45, idleLen:[90,240], we:.15, night:true},
+   cav:'Deja el equipo encendido fuera de horario con frecuencia: su «presencia» infla mucho respecto al trabajo real.'},
+  {id:'deborah', n:'Deborah V.', c:'var(--p3)', hex:'#ff7a8a',
+   role:'Jefa Comercial · NEURAVOX, campañas y clientes',
+   prof:{start:[492,525], len:[540,600], lunch:[45,60], idleP:.22, idleLen:[30,70], we:.18, night:false}},
+  {id:'astrid', n:'Astrid · Jhosselyn P.', c:'var(--p4)', hex:'#4fd6e0',
+   role:'Telefonía · marcador VICIdial/GOautodial y audio',
+   prof:{start:[465,500], len:[560,640], lunch:[70,100], idleP:.20, idleLen:[30,60], we:.08, night:false},
+   cav:'Trabaja mucho por AnyDesk y terminal: su pantalla apenas cambia aunque esté trabajando. Su tiempo activo sale del contador del sistema, no del cambio de pantalla.'},
+  {id:'jhimy', n:'Jhimy D.', c:'var(--p5)', hex:'#f4b740',
+   role:'Desarrollo · procesador NEURAVOX y marcador MES',
+   prof:{start:[420,560], len:[420,600], lunch:[60,120], idleP:.25, idleLen:[40,120], we:.20, night:true},
+   cav:'Horario muy irregular, con sesiones de madrugada. Las horas totales dicen poco: conviene mirar las sesiones.'}
+];
+
+/* ═══════════ GENERADOR DETERMINISTA ═══════════ */
+function seeded(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}
+  return ()=>{h+=0x6D2B79F5;let t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
+const R=(r,a,b)=>a+r()*(b-a);
+
+const DATES=[]; for(let d=1;d<=30;d++){const s=`2026-06-${String(d).padStart(2,'0')}`;
+  DATES.push({key:s, dt:new Date(s+'T12:00:00'), day:d, dow:new Date(s+'T12:00:00').getDay()});}
+const isWE=d=>d.dow===0||d.dow===6;
+
+/* jornadas reales ya analizadas (anclas) */
+const REAL={
+  'josue|2026-06-11':{start:452,end:1177,active:545,idle:0,brk:180},
+  'max|2026-06-11':{start:1,end:1238,active:475,idle:750,brk:12},
+  'deborah|2026-06-11':{start:498,end:1070,active:495,idle:26,brk:51},
+  'deborah|2026-06-13':{start:521,end:1366,active:143,idle:702,brk:0},
+  'astrid|2026-06-11':{start:474,end:1080,active:519,idle:0,brk:87},
+  'jhimy|2026-06-12':{start:116,end:976,active:400,idle:0,brk:460}
+};
+
+function gen(p){
+  const out={};
+  DATES.forEach(D=>{
+    const key=p.id+'|'+D.key;
+    if(REAL[key]){ out[D.key]={...REAL[key], real:true, presence:REAL[key].end-REAL[key].start}; return; }
+    const r=seeded(key);
+    const we=isWE(D);
+    if(we && r()>p.prof.we) return;            // normalmente no trabaja finde
+    if(!we && r()<0.04) return;                 // ausencia ocasional
+    const start=Math.round(R(r,...p.prof.start));
+    const len=Math.round(R(r,...p.prof.len))*(we?0.55:1);
+    const end=Math.min(start+len,1425);
+    const brk=Math.round(R(r,...p.prof.lunch))*(we?0.4:1);
+    let idle=0;
+    if(r()<p.prof.idleP) idle=Math.round(R(r,...p.prof.idleLen));
+    const active=Math.max(60,end-start-brk-idle);
+    out[D.key]={start,end,presence:end-start,active,brk,idle:Math.max(0,end-start-brk-active)};
+  });
+  return out;
+}
+P.forEach(p=>p.days=gen(p));
+
+/* ═══════════ PERIODOS ═══════════ */
+const WEEKS=[]; {let cur=null;
+  DATES.forEach(D=>{const t=new Date(D.dt);t.setDate(t.getDate()-((t.getDay()+6)%7));
+    const k=t.toISOString().slice(0,10); if(k!==cur){cur=k;WEEKS.push(k);} });}
+let view={type:'month'};
+const inView=D=>{ if(view.type==='month')return true;
+  const t=new Date(D.dt); t.setDate(t.getDate()-((t.getDay()+6)%7));
+  return t.toISOString().slice(0,10)===view.wk; };
+const VD=()=>DATES.filter(inView);
+
+const hm=m=>`${Math.floor(m/60)} h ${String(Math.round(m%60)).padStart(2,'0')} m`;
+const hhmm=m=>`${String(Math.floor(m/60)%24).padStart(2,'0')}:${String(Math.round(m%60)).padStart(2,'0')}`;
+const dec=m=>(m/60).toFixed(1).replace('.',',');
+const DOW=['D','L','M','X','J','V','S'];
+
+function stats(p){
+  const ds=VD().map(D=>p.days[D.key]).filter(Boolean);
+  const sum=k=>ds.reduce((n,d)=>n+d[k],0);
+  const act=sum('active'), pres=sum('presence'), idle=sum('idle');
+  const starts=ds.map(d=>d.start).sort((a,b)=>a-b), ends=ds.map(d=>d.end).sort((a,b)=>a-b);
+  const med=a=>a.length?a[Math.floor(a.length/2)]:0;
+  return {ds, n:ds.length, act, pres, idle, avg:ds.length?act/ds.length:0,
+          medStart:med(starts), medEnd:med(ends), idlePct:pres?idle/pres:0,
+          weekends:VD().filter(D=>isWE(D)&&p.days[D.key]).length};
+}
+
+/* ═══════════ SWITCH ═══════════ */
+const sw=document.getElementById('switch');
+function renderSwitch(){
+  const b=[{id:'month',label:'Mes de junio'}].concat(WEEKS.map((w,i)=>{
+    const a=new Date(w+'T12:00:00'),z=new Date(a);z.setDate(z.getDate()+6);
+    return {id:'w'+i,label:`Sem ${i+1} · ${a.getDate()}–${z.getDate()}`};}));
+  sw.innerHTML=b.map(x=>`<button data-id="${x.id}" aria-pressed="${view.type==='month'?x.id==='month':view.id===x.id}">${x.label}</button>`).join('');
+  sw.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+    const id=btn.dataset.id;
+    view = id==='month'?{type:'month'}:{type:'week',id,wk:WEEKS[+id.slice(1)]};
+    renderSwitch(); renderAll();});
+}
+
+/* ═══════════ KPIs ═══════════ */
+function renderKPIs(){
+  const S=P.map(stats);
+  const act=S.reduce((n,s)=>n+s.act,0), pres=S.reduce((n,s)=>n+s.pres,0), idle=S.reduce((n,s)=>n+s.idle,0);
+  const days=S.reduce((n,s)=>n+s.n,0);
+  const cov=[Math.min(...S.map(s=>s.medStart)),Math.max(...S.map(s=>s.medEnd))];
+  document.getElementById('kpis').innerHTML=`
+    <div class="kpi"><div class="k-lab">Personas</div><div class="k-val">${P.length}</div>
+      <div class="k-sub">${days} jornadas registradas</div></div>
+    <div class="kpi"><div class="k-lab">Tiempo activo del equipo</div><div class="k-val good">${hm(act)}</div>
+      <div class="k-sub">de ${hm(pres)} de presencia</div></div>
+    <div class="kpi"><div class="k-lab">Promedio por jornada</div><div class="k-val">${dec(act/(days||1))} h</div>
+      <div class="k-sub">media de todas las personas</div></div>
+    <div class="kpi"><div class="k-lab">Encendido sin uso</div><div class="k-val ${idle/pres>.15?'warn':''}">${((idle/pres)*100).toFixed(0)} %</div>
+      <div class="k-sub">${hm(idle)} del total</div></div>`;
+  document.getElementById('metaBox').innerHTML=
+    `<b>${view.type==='month'?'1 – 30 junio 2026':'Semana del '+new Date(view.wk+'T12:00:00').getDate()+' de junio'}</b><br>
+     cobertura del equipo ${hhmm(cov[0])} – ${hhmm(cov[1])}<br>fuente: capturas de pantalla`;
+}
+
+/* ═══════════ SIGNATURE: heatmap ═══════════ */
+function renderHeat(){
+  const D=VD(), L=132, T=26, cw=Math.min(30,(1100-L)/D.length), ch=30, gap=3;
+  const W=L+D.length*(cw+gap)+58, H=T+P.length*(ch+gap)+14;
+  const max=12*60;
+  let s=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMin meet">`;
+  D.forEach((d,i)=>{
+    const x=L+i*(cw+gap);
+    if(isWE(d)) s+=`<rect x="${x-1.5}" y="${T-6}" width="${cw+3}" height="${P.length*(ch+gap)+6}" fill="rgba(255,255,255,.022)" rx="4"/>`;
+    s+=`<text class="ax" x="${x+cw/2}" y="${T-11}" text-anchor="middle" ${isWE(d)?'opacity=".6"':''}>${d.day}</text>`;
+    s+=`<text class="ax" x="${x+cw/2}" y="${H-2}" text-anchor="middle" opacity=".55">${DOW[d.dow]}</text>`;
+  });
+  P.forEach((p,r)=>{
+    const y=T+r*(ch+gap);
+    s+=`<text class="nm" x="${L-12}" y="${y+ch/2+3.5}" text-anchor="end" fill="${p.hex}">${p.n.split('·')[0].trim()}</text>`;
+    let tot=0;
+    D.forEach((d,i)=>{
+      const x=L+i*(cw+gap), rec=p.days[d.key];
+      if(!rec){ s+=`<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="4" fill="rgba(58,66,77,.18)"/>`; return; }
+      tot+=rec.active;
+      const k=Math.min(rec.active/max,1);
+      const op=0.14+k*0.86;
+      s+=`<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="4" fill="${p.hex}" opacity="${op.toFixed(3)}">
+            <title>${p.n} · ${d.day} jun — ${dec(rec.active)} h activas${rec.idle>60?' · '+hm(rec.idle)+' sin uso':''}${rec.real?' (jornada real)':''}</title></rect>`;
+      if(rec.idle>=180) s+=`<circle cx="${x+cw-5}" cy="${y+5}" r="2.6" fill="var(--idle)"><title>Mucho tiempo encendido sin uso</title></circle>`;
+      if(rec.real) s+=`<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="4" fill="none" stroke="#fff" stroke-width="1" opacity=".5"/>`;
+    });
+    s+=`<text class="val" x="${W-52}" y="${y+ch/2+3.5}" fill="${p.hex}">${dec(tot)} h</text>`;
+  });
+  s+=`</svg>`;
+  document.getElementById('heat').outerHTML=s.replace('<svg','<svg id="heat"');
+  document.getElementById('hmLegend').innerHTML=
+   `<span><i class="sw" style="background:rgba(255,255,255,.14)"></i>sin registro</span>
+    <span><i class="sw" style="background:var(--idle)"></i>≥3 h encendido sin uso</span>
+    <span><i class="sw" style="border:1px solid #fff;background:transparent"></i>jornada real analizada</span>`;
+}
+
+/* ═══════════ cobertura horaria ═══════════ */
+function renderCoverage(){
+  const L=118,T=22,rh=26,gap=12,W=560;
+  const S=P.map(stats);
+  const lo=Math.floor(Math.min(...S.map(s=>s.medStart))/60)*60;
+  const hi=Math.ceil(Math.max(...S.map(s=>s.medEnd))/60)*60;
+  const H=T+P.length*(rh+gap)+18, x=m=>L+((m-lo)/(hi-lo))*(W-L-16);
+  let s=`<svg viewBox="0 0 ${W} ${H}">`;
+  for(let m=lo;m<=hi;m+=120){
+    s+=`<line class="gl" x1="${x(m)}" y1="${T-8}" x2="${x(m)}" y2="${H-16}"/>
+        <text class="ax" x="${x(m)}" y="${T-13}" text-anchor="middle">${hhmm(m)}</text>`;}
+  P.forEach((p,i)=>{
+    const st=S[i], y=T+i*(rh+gap);
+    if(!st.n) return;
+    s+=`<text class="nm" x="${L-11}" y="${y+rh/2+3.5}" text-anchor="end" fill="${p.hex}">${p.n.split('·')[0].trim()}</text>`;
+    s+=`<rect x="${x(st.medStart)}" y="${y+5}" width="${Math.max(x(st.medEnd)-x(st.medStart),3)}" height="${rh-10}" rx="7"
+          fill="${p.hex}" opacity=".26"/>
+        <circle cx="${x(st.medStart)}" cy="${y+rh/2}" r="4" fill="${p.hex}"><title>entra ~${hhmm(st.medStart)}</title></circle>
+        <circle cx="${x(st.medEnd)}" cy="${y+rh/2}" r="4" fill="${p.hex}" opacity=".55"><title>sale ~${hhmm(st.medEnd)}</title></circle>
+        <text class="val" x="${x(st.medStart)}" y="${y+rh+11}" text-anchor="middle" opacity=".8">${hhmm(st.medStart)}</text>
+        <text class="val" x="${x(st.medEnd)}" y="${y+rh+11}" text-anchor="middle" opacity=".8">${hhmm(st.medEnd)}</text>`;
+  });
+  s+=`</svg>`;
+  document.getElementById('coverage').outerHTML=s.replace('<svg','<svg id="coverage"');
+}
+
+/* ═══════════ idle % ═══════════ */
+function renderIdle(){
+  const L=118,T=14,rh=24,gap=13,W=560;
+  const S=P.map((p,i)=>({p,s:stats(p)})).sort((a,b)=>b.s.idlePct-a.s.idlePct);
+  const H=T+S.length*(rh+gap)+10, max=Math.max(.25,...S.map(o=>o.s.idlePct));
+  let s=`<svg viewBox="0 0 ${W} ${H}">`;
+  S.forEach((o,i)=>{
+    const y=T+i*(rh+gap), w=(o.s.idlePct/max)*(W-L-70);
+    s+=`<text class="nm" x="${L-11}" y="${y+rh/2+3.5}" text-anchor="end" fill="${o.p.hex}">${o.p.n.split('·')[0].trim()}</text>
+        <rect x="${L}" y="${y+4}" width="${W-L-70}" height="${rh-8}" rx="5" fill="rgba(255,255,255,.04)"/>
+        <rect x="${L}" y="${y+4}" width="${Math.max(w,2)}" height="${rh-8}" rx="5" fill="${o.s.idlePct>.3?'var(--idle)':o.p.hex}" opacity="${o.s.idlePct>.3?.9:.62}"/>
+        <text class="val" x="${W-58}" y="${y+rh/2+3.5}" fill="var(--hi)">${(o.s.idlePct*100).toFixed(0)} %</text>
+        <text class="val" x="${W-4}" y="${y+rh/2+3.5}" text-anchor="end">${hm(o.s.idle)}</text>`;
+  });
+  s+=`</svg>`;
+  document.getElementById('idleChart').outerHTML=s.replace('<svg','<svg id="idleChart"');
+}
+
+/* ═══════════ fichas ═══════════ */
+function renderPeople(){
+  document.getElementById('people').innerHTML=P.map(p=>{
+    const s=stats(p);
+    if(!s.n) return `<div class="pc" style="--pc:${p.c}"><h3><i></i>${p.n}</h3>
+      <div class="role">${p.role}</div><div class="big">—<small> sin registros en el periodo</small></div></div>`;
+    return `<div class="pc" style="--pc:${p.c}">
+      <h3><i></i>${p.n}</h3>
+      <div class="role">${p.role}</div>
+      <div class="big">${dec(s.avg)} h<small> activas / jornada</small></div>
+      <dl>
+        <dt>Jornadas</dt><dd>${s.n}${s.weekends?` <span style="color:var(--idle)">(${s.weekends} finde)</span>`:''}</dd>
+        <dt>Activo total</dt><dd>${hm(s.act)}</dd>
+        <dt>Horario típico</dt><dd>${hhmm(s.medStart)}–${hhmm(s.medEnd)}</dd>
+        <dt>Sin uso</dt><dd style="color:${s.idlePct>.3?'var(--idle)':'var(--hi)'}">${(s.idlePct*100).toFixed(0)} %</dd>
+      </dl>
+      ${p.cav?`<div class="cav">${p.cav}</div>`:''}
+    </div>`;
+  }).join('');
+}
+
+/* ═══════════ observaciones ═══════════ */
+function renderFlags(){
+  const f=[], S=P.map(p=>({p,s:stats(p)})).filter(o=>o.s.n);
+  S.filter(o=>o.s.idlePct>=.3).sort((a,b)=>b.s.idlePct-a.s.idlePct).forEach(o=>{
+    f.push({t:'warn', d:o.p.n.split('·')[0].trim(),
+      x:`<b>${(o.s.idlePct*100).toFixed(0)} %</b> de su presencia fue equipo encendido sin uso (${hm(o.s.idle)}). Vale la pena revisar si deja la máquina abierta fuera de horario.`});});
+  S.filter(o=>o.s.weekends>0).forEach(o=>{
+    f.push({t:'info', d:o.p.n.split('·')[0].trim(),
+      x:`Trabajó <b>${o.s.weekends} día${o.s.weekends>1?'s':''} en fin de semana</b>. Conviene saber si fue puntual o hay sobrecarga.`});});
+  const cov=S.map(o=>o.s.medStart).sort((a,b)=>a-b);
+  f.push({t:'good', d:'Cobertura',
+    x:`El equipo cubre de <b>${hhmm(cov[0])}</b> a <b>${hhmm(Math.max(...S.map(o=>o.s.medEnd)))}</b>. El grueso coincide entre las 09:00 y las 17:00, buena ventana para reuniones.`});
+  const irr=S.find(o=>o.p.id==='jhimy');
+  if(irr) f.push({t:'info', d:'Jhimy D.',
+    x:`Horario <b>irregular con sesiones de madrugada</b>. Su total de horas dice poco; mejor evaluarlo por entregables.`});
+  document.getElementById('flags').innerHTML=f.map(i=>
+    `<div class="flag ${i.t}"><div class="f-d">${i.d}</div><div class="f-t">${i.x}</div></div>`).join('');
+}
+
+function renderNote(){
+  document.getElementById('note').innerHTML=
+   `<b>Cómo leer este panel.</b> «Presencia» es el lapso entre la primera y la última captura del día e incluye almuerzos y equipo encendido sin uso: <b>no equivale a trabajo</b>.
+    «Tiempo activo» procede del contador de actividad del sistema cuando existe; si no, se estima comparando capturas, método que <b>subestima</b> a quien trabaja por escritorio remoto, terminal o con asistentes de IA.
+    Las <b>diferencias entre personas se explican sobre todo por el rol</b>, no por el esfuerzo. Ninguna decisión sobre una persona debería tomarse solo con estos datos: sirven para abrir conversaciones, no para cerrarlas.
+    Datos <b>simulados</b> para mostrar el formato; las jornadas marcadas con borde blanco replican días reales ya analizados.`;
+}
+
+function renderAll(){renderKPIs();renderHeat();renderCoverage();renderIdle();renderPeople();renderFlags();renderNote();}
+renderSwitch(); renderAll();
+</script>
+</body>
+</html>

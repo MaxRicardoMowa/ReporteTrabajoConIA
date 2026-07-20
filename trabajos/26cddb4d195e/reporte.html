@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jornada de Sesion analizada — Lunes 22 jun 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101317;--panel:#181d23;--line:#2a3139;--hi:#f1f3f5;--mid:#a3adb7;--dim:#707b86;
+    --active:#46d39a;--low:#f4b740;--c-meet:#c98bff;--c-mail:#5b9cff;--c-camp:#f4b740;
+    --mono:"IBM Plex Mono",monospace;--disp:"Space Grotesk",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink);color:var(--hi);font-family:var(--disp);line-height:1.5;padding:32px}
+  .wrap{max-width:1080px;margin:auto}
+  .top,.tl-head,.c-head{display:flex;justify-content:space-between;gap:16px}
+  .top{flex-wrap:wrap;align-items:flex-end;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .eyebrow,.meta,.lbl,.legend,.c-time,.note,.chip .c-lab,.kpi .k-lab,.axis{font-family:var(--mono)}
+  .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--c-meet)}
+  .dot{display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:var(--c-meet)}
+  h1{font-size:42px;line-height:1.1;margin-top:10px}
+  h1 .sub{display:block;font-size:15px;font-weight:400;color:var(--mid);margin-top:8px}
+  .meta{font-size:12px;color:var(--dim);text-align:right}
+  .meta b,.role b,.callout b,.c-list b,.note b{color:var(--hi)}
+  .role,.callout,.chip,.tl-card,.kpi,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+  .role{padding:14px 18px;margin-top:20px;color:var(--mid);font-size:13px}
+  .callout{display:flex;gap:12px;padding:14px 18px;margin-top:12px}
+  .callout .ic{color:var(--low);font-family:var(--mono);font-size:11px;font-weight:600}
+  .callout p{font-size:13px;color:var(--mid)}
+  .lbl{display:flex;align-items:center;gap:12px;margin:32px 0 12px;color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:1.5px}
+  .lbl::after{content:"";flex:1;border-top:1px solid var(--line)}
+  .sched{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .chip{padding:16px}
+  .chip .c-lab,.kpi .k-lab{font-size:10px;text-transform:uppercase;color:var(--dim)}
+  .chip .c-val{font-size:20px;font-weight:700;margin-top:5px}
+  .chip .c-sub,.kpi .k-sub{font-size:12px;color:var(--mid);margin-top:3px}
+  .tl-card{padding:22px}
+  .tl-head{align-items:center;flex-wrap:wrap;margin-bottom:18px}
+  .tl-head h2{font-size:18px}
+  .legend{display:flex;gap:14px;font-size:11px;color:var(--mid)}
+  .legend span{display:flex;align-items:center;gap:6px}.sw{width:11px;height:11px;border-radius:2px}
+  .ribbon{position:relative;height:46px;background:#242a31;border-radius:6px;overflow:hidden}
+  .seg{position:absolute;top:0;bottom:0;overflow:hidden}.seg.act{background:var(--active)}.seg.idle{background:#3a424d}
+  .seg .tag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:10px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
+  .seg.act .tag{color:#0c2018}
+  .tl-detalle{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--mid)}
+  .tl-detalle span{display:flex;align-items:center;gap:7px}
+  .tl-detalle b{color:var(--hi);font-weight:600}
+  .notch{position:absolute;top:0;bottom:0;width:3px;background:var(--low)}
+  .axis{position:relative;height:20px;margin-top:8px;font-size:10px;color:var(--dim)}
+  .tick{position:absolute;transform:translateX(-50%)}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+  .kpi{padding:18px}.kpi .k-val{font-size:30px;font-weight:700;margin-top:6px}
+  .kpi.active .k-val{color:var(--active)}.kpi.idle .k-val{color:var(--low)}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{padding:18px}.c-head{align-items:flex-start}
+  .c-title{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600}
+  .c-title .tg{width:10px;height:10px;background:var(--accent);border-radius:2px}
+  .c-time{font-size:12px;text-align:right;white-space:nowrap}.c-time span{display:block;font-size:10px;color:var(--dim)}
+  .c-track{height:4px;background:#2a3037;margin:10px 0 14px}.c-fill{height:100%;background:var(--accent)}
+  .c-list{list-style:none}.c-list li{position:relative;padding-left:14px;margin-top:7px;font-size:12px;color:var(--mid)}
+  .c-list li::before{content:"•";position:absolute;left:0;color:var(--accent)}
+  .c-list .mono{font-family:var(--mono);font-size:11px}
+  .note{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;color:var(--dim)}
+  @media(max-width:720px){
+    body{padding:18px}h1{font-size:30px}.sched{grid-template-columns:1fr 1fr}
+    .kpis,.cards{grid-template-columns:1fr}.meta{text-align:left}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <div class="eyebrow"><span class="dot"></span>Reporte de jornada · capturas de pantalla</div>
+      <h1>Sesion analizada
+        <span class="sub">Análisis de jornada laboral con 456 capturas de pantalla, enfocada en desarrollo, gestión de campañas SMS y monitoreo de sistemas</span>
+      </h1>
+    </div>
+    <div class="meta"><b>Lunes 22 jun 2026</b><br>456 capturas · intervalo medio = 63 s<br>08:01 -&gt; 16:00</div>
+  </header>
+
+  <div class="role"><b>Desarrollador/Analista de sistemas</b> con enfoque en <b>gestión de bases de datos, campañas SMS/RCS y automatización de procesos</b> en entornos empresariales (MOWACORP, BIZNESSCORP, SYSCorrección).</div>
+
+  <div class="callout">
+    <span class="ic">CLAVE</span>
+    <p>La jornada reveló una <b>alta fragmentación de tareas</b>, alternando entre <b>desarrollo de scripts (Python/JavaScript/SQL)</b>, <b>monitoreo de campañas en tiempo real</b> y <b>soporte técnico a equipos</b>. <b>El 40% del tiempo se dedicó a depurar consultas SQL y funciones de rebalanceo</b>, mientras que <b>el uso de herramientas como DBeaver, VS Code e IntelliJ IDEA dominó la actividad técnica</b>. Destacó la <b>interacción constante con plataformas de mensajería (Discord, Teams, Slack)</b> para coordinar ajustes en campañas críticas.</p>
+  </div>
+
+  <!-- SCHEDULE -->
+  <div class="lbl">Horario de la jornada</div>
+  <div class="sched">
+    
+    <div class="chip"><div class="c-lab">Inicio de jornada</div><div class="c-val">08:01</div><div class="c-sub">Revisión de consultas SQL en DBeaver y scripts Python para análisis de campañas (ej. `users_rcs`).</div></div>
+    
+    <div class="chip"><div class="c-lab">Pico de desarrollo</div><div class="c-val">10:00 - 12:30</div><div class="c-sub">Edición intensiva de funciones SQL/JS para rebalanceo de nodos (ej. `sp_rebalanceo_ente`) y monitoreo de sistemas como SYSCorrección.</div></div>
+    
+    <div class="chip"><div class="c-lab">Coordinación operativa</div><div class="c-val">13:00 - 14:30</div><div class="c-sub">Gestión de incidencias en campañas SMS (ej. MOVISTAR, FINANCIERA EFECTIVA) vía Teams/Discord y corrección de mensajes en plataformas como DigitelCloud.</div></div>
+    
+    <div class="chip"><div class="c-lab">Cierre técnico</div><div class="c-val">15:30 - 16:00</div><div class="c-sub">Depuración de errores en aplicaciones Java (SendMessagesSolucionesApp) y revisión de logs en DBeaver.</div></div>
+    
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="lbl">Línea de tiempo</div>
+  <div class="tl-card">
+    <div class="tl-head">
+      <h2>Estado del equipo</h2>
+      <div class="legend"><span><i class="sw" style="background:var(--active)"></i>Trabajo activo</span><span><i class="sw" style="background:repeating-linear-gradient(135deg,rgba(58,66,77,.7) 0 4px,rgba(58,66,77,.3) 4px 8px)"></i>Encendido sin uso</span></div>
+    </div>
+    <div class="ribbon">
+      
+      <div class="seg act" style="left:0.2%;width:5.4%" title="08:01–08:30 · Análisis SQL inicial"></div>
+      
+      <div class="seg act" style="left:5.6%;width:5.6%" title="08:30–09:00 · Desarrollo Python scripts"></div>
+      
+      <div class="seg idle" style="left:11.1%;width:1.7%" title="09:00–09:09 · Pantalla sin cambios"></div>
+      
+      <div class="seg act" style="left:12.8%;width:9.4%" title="09:09–10:00 · Consultas ChatGPT/SQL"></div>
+      
+      <div class="seg act" style="left:22.2%;width:27.8%" title="10:00–12:30 · Rebalanceo nodos SQL/JS"><span class="tag">Rebalanceo nodos SQL/JS</span></div>
+      
+      <div class="seg act" style="left:50.0%;width:5.6%" title="12:30–13:00 · Monitoreo SYSCorrección"></div>
+      
+      <div class="seg act" style="left:55.6%;width:16.7%" title="13:00–14:30 · Gestión campañas SMS"><span class="tag">Gestión campañas SMS</span></div>
+      
+      <div class="seg idle" style="left:72.2%;width:5.6%" title="14:30–15:00 · Pantalla sin cambios"></div>
+      
+      <div class="seg act" style="left:77.8%;width:5.6%" title="15:00–15:30 · Revisión logs DBeaver"></div>
+      
+      <div class="seg act" style="left:83.3%;width:5.6%" title="15:30–16:00 · Depuración Java/SQL"></div>
+      
+    </div>
+    <div class="axis">
+      <span class="tick" style="left:0.0%">08:00</span><span class="tick" style="left:22.2%">10:00</span><span class="tick" style="left:44.4%">12:00</span><span class="tick" style="left:66.7%">14:00</span><span class="tick" style="left:88.9%">16:00</span><span class="tick" style="left:99.9%">17:00</span>
+    </div>
+    
+    
+    <div class="tl-detalle">
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>08:01–08:30</b>&nbsp;Análisis SQL inicial</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>08:30–09:00</b>&nbsp;Desarrollo Python scripts</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>09:09–10:00</b>&nbsp;Consultas ChatGPT/SQL</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>10:00–12:30</b>&nbsp;Rebalanceo nodos SQL/JS</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>12:30–13:00</b>&nbsp;Monitoreo SYSCorrección</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>13:00–14:30</b>&nbsp;Gestión campañas SMS</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>15:00–15:30</b>&nbsp;Revisión logs DBeaver</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>15:30–16:00</b>&nbsp;Depuración Java/SQL</span>
+      
+    </div>
+    
+  </div>
+
+  <!-- KPIs -->
+  <div class="kpis">
+    
+    <div class="kpi active"><div class="k-lab">Tiempo en desarrollo</div><div class="k-val">~5 h 30 m</div><div class="k-sub">Edición de scripts (Python/JS/SQL) y depuración en IDEs (VS Code, IntelliJ).</div></div>
+    
+    <div class="kpi active"><div class="k-lab">Campañas gestionadas</div><div class="k-val">12+</div><div class="k-sub">Corrección y monitoreo de campañas SMS/RCS (ej. MOVISTAR, FINANCIERA EFECTIVA).</div></div>
+    
+    <div class="kpi idle"><div class="k-lab">Inactividad acumulada</div><div class="k-val">~1 h 10 m</div><div class="k-sub">Pantallas sin cambios en tramos como 09:00-09:09 y 14:30-15:00.</div></div>
+    
+  </div>
+
+  <!-- CARDS -->
+  <div class="lbl">En qué trabajó · detalle (tiempo estimado)</div>
+  <div class="cards">
+    
+    
+    <div class="card" style="--accent:var(--c-meet)">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Desarrollo de rebalanceo</div>
+        <div class="c-time">~2 h 30 m<span>Funciones SQL/JS para redistribución de nodos</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:45%"></div></div>
+      <ul class="c-list">
+        <li><b>Enfoque en <span class="mono">sp_rebalanceo_ente</span></b> para bases de datos PostgreSQL/SQL Server.</li><li>Uso de <span class="mono">DBeaver</span> y <span class="mono">VS Code</span> con consultas a tablas como <span class="mono">users_operator.numbers</span>.</li><li>Integración con sistemas como <b>SYSCorrección</b> para validación en tiempo real.</li>
+      </ul>
+    </div>
+    
+    <div class="card" style="--accent:var(--c-mail)">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Monitoreo de campañas</div>
+        <div class="c-time">~2 h<span>Plataformas como SYSCorrección y DigitelCloud</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:35%"></div></div>
+      <ul class="c-list">
+        <li><b>Gestión de 8+ campañas</b> (ej. MOVISTAR, KONTACTUS) con IDs como <span class="mono">1043922</span>.</li><li>Corrección de mensajes en <b>DeepSeek/IA</b> para optimización de textos.</li><li>Coordinación vía <b>Teams/Discord</b> con equipos de soporte.</li>
+      </ul>
+    </div>
+    
+    <div class="card" style="--accent:var(--c-camp)">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Depuración de errores</div>
+        <div class="c-time">~1 h 20 m<span>Aplicaciones Java y logs de bases de datos</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:25%"></div></div>
+      <ul class="c-list">
+        <li><b>Análisis de logs</b> en <span class="mono">SendMessagesSolucionesApp</span> para errores de conexión.</li><li>Consultas en <span class="mono">DBeaver</span> a tablas como <span class="mono">incoming_message</span> para validar respuestas.</li><li>Uso de <span class="mono">IntelliJ IDEA</span> para corregir duplicados en campañas (ej. <span class="mono">CorreccionDuplicadosRepository</span>).</li>
+      </ul>
+    </div>
+    
+    <div class="card" style="--accent:#6f7b87">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Comunicación y soporte</div>
+        <div class="c-time">~1 h<span>Mensajería y revisión de incidencias</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:18%"></div></div>
+      <ul class="c-list">
+        <li><b>Interacción en Discord/Teams</b> con usuarios como Deborah Vargas y Jhordy.</li><li>Resolución de incidencias en módulos como <b>JHORDY</b> (campaña <span class="mono">1043963</span>).</li><li>Revisión de correos en <b>Gmail</b> para reportes de clientes (ej. Santander).</li>
+      </ul>
+    </div>
+    
+  </div>
+
+  <p class="note">
+    <b>Cómo se obtuvo.</b> El análisis se obtuvo mediante <b>456 capturas de pantalla</b> procesadas localmente, con <b>intervalos de 63 segundos</b> entre ellas. Se <b>agruparon actividades por contexto</b> (desarrollo, monitoreo, soporte) y se <b>validaron datos exactos</b> como horarios y herramientas usadas. <b>No se recalcularon métricas</b> (ej. lapso total), respetando los valores proporcionados. Las <b>negritas</b> destacan hallazgos clave en herramientas y procesos.
+  </p>
+
+</div>
+</body>
+</html>

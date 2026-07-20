@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jornada de {{ persona }} — {{ fecha }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101317;--panel:#181d23;--line:#2a3139;--hi:#f1f3f5;--mid:#a3adb7;--dim:#707b86;
+    --active:#46d39a;--low:#f4b740;--c-meet:#c98bff;--c-mail:#5b9cff;--c-camp:#f4b740;
+    --mono:"IBM Plex Mono",monospace;--disp:"Space Grotesk",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink);color:var(--hi);font-family:var(--disp);line-height:1.5;padding:32px}
+  .wrap{max-width:1080px;margin:auto}
+  .top,.tl-head,.c-head{display:flex;justify-content:space-between;gap:16px}
+  .top{flex-wrap:wrap;align-items:flex-end;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .eyebrow,.meta,.lbl,.legend,.c-time,.note,.chip .c-lab,.kpi .k-lab,.axis{font-family:var(--mono)}
+  .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--c-meet)}
+  .dot{display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:var(--c-meet)}
+  h1{font-size:42px;line-height:1.1;margin-top:10px}
+  h1 .sub{display:block;font-size:15px;font-weight:400;color:var(--mid);margin-top:8px}
+  .meta{font-size:12px;color:var(--dim);text-align:right}
+  .meta b,.role b,.callout b,.c-list b,.note b{color:var(--hi)}
+  .role,.callout,.chip,.tl-card,.kpi,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+  .role{padding:14px 18px;margin-top:20px;color:var(--mid);font-size:13px}
+  .callout{display:flex;gap:12px;padding:14px 18px;margin-top:12px}
+  .callout .ic{color:var(--low);font-family:var(--mono);font-size:11px;font-weight:600}
+  .callout p{font-size:13px;color:var(--mid)}
+  .lbl{display:flex;align-items:center;gap:12px;margin:32px 0 12px;color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:1.5px}
+  .lbl::after{content:"";flex:1;border-top:1px solid var(--line)}
+  .sched{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .chip{padding:16px}
+  .chip .c-lab,.kpi .k-lab{font-size:10px;text-transform:uppercase;color:var(--dim)}
+  .chip .c-val{font-size:20px;font-weight:700;margin-top:5px}
+  .chip .c-sub,.kpi .k-sub{font-size:12px;color:var(--mid);margin-top:3px}
+  .tl-card{padding:22px}
+  .tl-head{align-items:center;flex-wrap:wrap;margin-bottom:18px}
+  .tl-head h2{font-size:18px}
+  .legend{display:flex;gap:14px;font-size:11px;color:var(--mid)}
+  .legend span{display:flex;align-items:center;gap:6px}.sw{width:11px;height:11px;border-radius:2px}
+  .ribbon{position:relative;height:46px;background:#242a31;border-radius:6px;overflow:hidden}
+  .seg{position:absolute;top:0;bottom:0;overflow:hidden}.seg.act{background:var(--active)}.seg.idle{background:#3a424d}
+  .seg .tag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:10px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
+  .seg.act .tag{color:#0c2018}
+  .tl-detalle{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--mid)}
+  .tl-detalle span{display:flex;align-items:center;gap:7px}
+  .tl-detalle b{color:var(--hi);font-weight:600}
+  .notch{position:absolute;top:0;bottom:0;width:3px;background:var(--low)}
+  .axis{position:relative;height:20px;margin-top:8px;font-size:10px;color:var(--dim)}
+  .tick{position:absolute;transform:translateX(-50%)}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+  .kpi{padding:18px}.kpi .k-val{font-size:30px;font-weight:700;margin-top:6px}
+  .kpi.active .k-val{color:var(--active)}.kpi.idle .k-val{color:var(--low)}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{padding:18px}.c-head{align-items:flex-start}
+  .c-title{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600}
+  .c-title .tg{width:10px;height:10px;background:var(--accent);border-radius:2px}
+  .c-time{font-size:12px;text-align:right;white-space:nowrap}.c-time span{display:block;font-size:10px;color:var(--dim)}
+  .c-track{height:4px;background:#2a3037;margin:10px 0 14px}.c-fill{height:100%;background:var(--accent)}
+  .c-list{list-style:none}.c-list li{position:relative;padding-left:14px;margin-top:7px;font-size:12px;color:var(--mid)}
+  .c-list li::before{content:"•";position:absolute;left:0;color:var(--accent)}
+  .c-list .mono{font-family:var(--mono);font-size:11px}
+  .note{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;color:var(--dim)}
+  @media(max-width:720px){
+    body{padding:18px}h1{font-size:30px}.sched{grid-template-columns:1fr 1fr}
+    .kpis,.cards{grid-template-columns:1fr}.meta{text-align:left}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <div class="eyebrow"><span class="dot"></span>Reporte de jornada · capturas de pantalla</div>
+      <h1>{{ persona }}
+        <span class="sub">{{ subtitulo }}</span>
+      </h1>
+    </div>
+    <div class="meta"><b>{{ fecha }}</b>{% for linea in resumen_meta %}<br>{{ linea }}{% endfor %}</div>
+  </header>
+
+  <div class="role">{{ rol|neg }}</div>
+
+  <div class="callout">
+    <span class="ic">CLAVE</span>
+    <p>{{ clave|neg }}</p>
+  </div>
+
+  <!-- SCHEDULE -->
+  <div class="lbl">Horario de la jornada</div>
+  <div class="sched">
+    {% for c in horario %}
+    <div class="chip"><div class="c-lab">{{ c.etiqueta }}</div><div class="c-val">{{ c.valor }}</div><div class="c-sub">{{ c.detalle }}</div></div>
+    {% endfor %}
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="lbl">Línea de tiempo</div>
+  <div class="tl-card">
+    <div class="tl-head">
+      <h2>Estado del equipo</h2>
+      <div class="legend"><span><i class="sw" style="background:var(--active)"></i>Trabajo activo</span><span><i class="sw" style="background:repeating-linear-gradient(135deg,rgba(58,66,77,.7) 0 4px,rgba(58,66,77,.3) 4px 8px)"></i>Encendido sin uso</span></div>
+    </div>
+    <div class="ribbon">
+      {% for s in segmentos %}
+      <div class="seg {{ 'act' if s.tipo == 'activo' else 'idle' }}" style="left:{{ s.left }}%;width:{{ s.width }}%" title="{{ s.horas }}{% if s.etiqueta %} · {{ s.etiqueta }}{% endif %}">{% if s.mostrar_tag %}<span class="tag">{{ s.etiqueta }}</span>{% endif %}</div>
+      {% endfor %}
+    </div>
+    <div class="axis">
+      {% for t in ticks %}<span class="tick" style="left:{{ t.left }}%">{{ t.txt }}</span>{% endfor %}
+    </div>
+    {% set activos = segmentos | selectattr('tipo', 'equalto', 'activo') | list %}
+    {% if activos %}
+    <div class="tl-detalle">
+      {% for s in activos %}
+      <span><i class="sw" style="background:var(--active)"></i><b>{{ s.horas }}</b>{% if s.etiqueta %}&nbsp;{{ s.etiqueta }}{% endif %}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+
+  <!-- KPIs -->
+  <div class="kpis">
+    {% for k in kpis %}
+    <div class="kpi{{ ' active' if k.tipo == 'activo' else (' idle' if k.tipo == 'inactivo' else '') }}"><div class="k-lab">{{ k.etiqueta }}</div><div class="k-val">{{ k.valor }}</div><div class="k-sub">{{ k.detalle }}</div></div>
+    {% endfor %}
+  </div>
+
+  <!-- CARDS -->
+  <div class="lbl">En qué trabajó · detalle (tiempo estimado)</div>
+  <div class="cards">
+    {% set paleta = ['var(--c-meet)', 'var(--c-mail)', 'var(--c-camp)', '#6f7b87'] %}
+    {% for tj in tarjetas %}
+    <div class="card" style="--accent:{{ paleta[loop.index0 % 4] }}">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>{{ tj.titulo }}</div>
+        <div class="c-time">{{ tj.tiempo }}<span>{{ tj.tiempo_detalle }}</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:{{ tj.porcentaje }}%"></div></div>
+      <ul class="c-list">
+        {% for p in tj.puntos %}<li>{{ p|neg }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+
+  <p class="note">
+    <b>Cómo se obtuvo.</b> {{ nota|neg }}
+  </p>
+
+</div>
+</body>
+</html>

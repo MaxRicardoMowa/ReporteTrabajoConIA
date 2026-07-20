@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ritmo de trabajo — Deborah V. · junio 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d1014; --panel:#15191f; --panel2:#1b2027; --line:#262d36; --line2:#323b46;
+    --hi:#e9edf2; --mid:#98a4b1; --dim:#5d6975;
+    --act:#46d39a; --brk:#6f7b87; --idle:#f4b740; --bad:#ff7a8a;
+    --c1:#f4b740; --c2:#c98bff; --c3:#ff7a8a; --c4:#46d39a; --c5:#5b9cff; --c6:#4fd6e0;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    --disp:"Space Grotesk",system-ui,-apple-system,Segoe UI,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:
+      radial-gradient(1200px 520px at 82% -10%, rgba(70,211,154,.06), transparent 60%),
+      radial-gradient(900px 600px at -8% 108%, rgba(91,156,255,.05), transparent 55%),
+      var(--ink);
+    color:var(--hi); font-family:var(--disp); line-height:1.5;
+    padding:clamp(16px,3.6vw,46px); -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1180px;margin:0 auto}
+
+  /* ── header ── */
+  .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;
+    padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--act);display:flex;align-items:center;gap:9px}
+  .pulse{width:7px;height:7px;border-radius:50%;background:var(--act);box-shadow:0 0 0 4px rgba(70,211,154,.15)}
+  h1{font-size:clamp(28px,5.2vw,46px);font-weight:700;letter-spacing:-.025em;line-height:1.03;margin-top:11px}
+  h1 .sub{display:block;font-size:clamp(13px,2.4vw,15.5px);font-weight:500;color:var(--mid);letter-spacing:0;margin-top:9px}
+  .meta{font-family:var(--mono);font-size:12px;color:var(--dim);text-align:right;line-height:1.9}
+  .meta b{color:var(--mid);font-weight:600}
+
+  /* ── period switch ── */
+  .switch{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+  .switch button{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--mid);
+    background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:8px 13px;cursor:pointer;
+    transition:border-color .15s,color .15s,background .15s}
+  .switch button:hover{border-color:var(--line2);color:var(--hi)}
+  .switch button[aria-pressed="true"]{background:rgba(70,211,154,.11);border-color:rgba(70,211,154,.45);color:var(--act)}
+  .switch button:focus-visible{outline:2px solid var(--act);outline-offset:2px}
+
+  .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);
+    margin:34px 0 13px;display:flex;align-items:center;gap:12px}
+  .lbl::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* ── kpis ── */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 19px}
+  .kpi .k-lab{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+  .kpi .k-val{font-size:clamp(23px,4vw,33px);font-weight:700;letter-spacing:-.025em;margin-top:7px;
+    font-variant-numeric:tabular-nums;line-height:1.05}
+  .kpi .k-sub{font-size:11.8px;color:var(--mid);margin-top:5px}
+  .kpi .k-val.good{color:var(--act)} .kpi .k-val.warn{color:var(--idle)}
+  .delta{font-family:var(--mono);font-size:11px;padding:2px 6px;border-radius:6px;margin-left:7px;vertical-align:middle}
+  .delta.up{color:var(--act);background:rgba(70,211,154,.12)}
+  .delta.down{color:var(--bad);background:rgba(255,122,138,.12)}
+
+  /* ── panels ── */
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.6vw,26px)}
+  .p-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+  .p-head h2{font-size:17px;font-weight:600;letter-spacing:-.012em}
+  .p-head p{font-size:12.3px;color:var(--dim);max-width:52ch;margin-top:3px}
+  .legend{display:flex;gap:15px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;color:var(--mid)}
+  .legend span{display:flex;align-items:center;gap:6px}
+  .sw{width:11px;height:11px;border-radius:3px;flex:none}
+
+  .grid2{display:grid;grid-template-columns:1.35fr 1fr;gap:13px}
+  .grid2b{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+
+  svg{display:block;width:100%;height:auto;overflow:visible}
+  .ax{font-family:var(--mono);font-size:9.5px;fill:var(--dim)}
+  .dayl{font-family:var(--mono);font-size:10px;fill:var(--mid)}
+  .dayl.we{fill:var(--dim)}
+  .val{font-family:var(--mono);font-size:9.5px;fill:var(--mid)}
+  .gl{stroke:var(--line);stroke-width:1}
+  .tgt{stroke:var(--act);stroke-width:1;stroke-dasharray:3 3;opacity:.5}
+
+  /* ── flags ── */
+  .flags{display:flex;flex-direction:column;gap:9px}
+  .flag{display:flex;gap:12px;align-items:flex-start;background:var(--panel2);border:1px solid var(--line);
+    border-left-width:3px;border-radius:11px;padding:12px 14px}
+  .flag.warn{border-left-color:var(--idle)} .flag.info{border-left-color:var(--c5)}
+  .flag.good{border-left-color:var(--act)} .flag.bad{border-left-color:var(--bad)}
+  .flag .f-d{font-family:var(--mono);font-size:11px;color:var(--hi);white-space:nowrap;padding-top:1px}
+  .flag .f-t{font-size:12.4px;color:var(--mid)}
+  .flag .f-t b{color:var(--hi);font-weight:600}
+
+  /* ── table ── */
+  .tbl-wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:12.6px;min-width:660px}
+  th{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);
+    text-align:right;padding:0 10px 10px;font-weight:500;border-bottom:1px solid var(--line);white-space:nowrap}
+  th:first-child,td:first-child{text-align:left;padding-left:2px}
+  td{padding:9px 10px;text-align:right;border-bottom:1px solid rgba(38,45,54,.55);color:var(--mid);
+    font-variant-numeric:tabular-nums;white-space:nowrap}
+  tbody tr:hover td{background:rgba(255,255,255,.02);color:var(--hi)}
+  td.d{color:var(--hi);font-weight:500}
+  td .wk{font-family:var(--mono);font-size:10.5px;color:var(--dim);margin-left:7px}
+  td.mono{font-family:var(--mono);font-size:11.5px}
+  tr.weekend td.d{color:var(--idle)}
+  .bar-mini{display:inline-block;height:6px;border-radius:3px;background:var(--act);vertical-align:middle;min-width:2px}
+  .bar-mini.low{background:var(--idle)}
+
+  .note{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-family:var(--mono);
+    font-size:10.8px;line-height:1.9;color:var(--dim)}
+  .note b{color:var(--mid);font-weight:600}
+
+  @media(max-width:900px){
+    .kpis{grid-template-columns:1fr 1fr}
+    .grid2,.grid2b{grid-template-columns:1fr}
+    .meta{text-align:left}.top{align-items:flex-start}
+  }
+  @media(max-width:560px){ .kpis{grid-template-columns:1fr} }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <div class="eyebrow"><span class="pulse"></span>Panel de periodo · capturas de pantalla</div>
+      <h1>Ritmo de trabajo — Deborah V.
+        <span class="sub">Jefa Comercial · Grupo Mowa Corp · junio 2026 <b style="color:var(--idle);font-weight:600">(datos simulados de ejemplo)</b></span>
+      </h1>
+    </div>
+    <div class="meta" id="metaBox"></div>
+  </header>
+
+  <div class="switch" id="switch" role="group" aria-label="Elegir periodo"></div>
+
+  <!-- KPIs -->
+  <div class="lbl">Resumen del periodo</div>
+  <div class="kpis" id="kpis"></div>
+
+  <!-- SIGNATURE: stacked day ribbons -->
+  <div class="lbl">El mes, día por día</div>
+  <div class="panel">
+    <div class="p-head">
+      <div>
+        <h2>Forma de cada jornada</h2>
+        <p>Cada fila es un día sobre el mismo eje horario: se ve a qué hora entró, cuándo paró y cuánto tiempo el equipo quedó encendido sin uso.</p>
+      </div>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--act)"></i>Trabajo activo</span>
+        <span><i class="sw" style="background:var(--brk)"></i>Pausa / almuerzo</span>
+        <span><i class="sw" style="background:repeating-linear-gradient(135deg,rgba(244,183,64,.75) 0 3px,rgba(244,183,64,.25) 3px 6px)"></i>Encendido sin uso</span>
+      </div>
+    </div>
+    <svg id="ribbons" role="img" aria-label="Cintas de actividad por día"></svg>
+  </div>
+
+  <!-- Daily hours + punctuality -->
+  <div class="lbl">Constancia</div>
+  <div class="grid2">
+    <div class="panel">
+      <div class="p-head">
+        <div><h2>Horas activas por día</h2>
+        <p>La línea punteada marca la jornada objetivo de 8 h.</p></div>
+      </div>
+      <svg id="barsChart" role="img" aria-label="Horas activas por día"></svg>
+    </div>
+    <div class="panel">
+      <div class="p-head">
+        <div><h2>Hora de entrada y salida</h2>
+        <p>Cuanto más agrupados los puntos, más estable el horario.</p></div>
+      </div>
+      <svg id="punctual" role="img" aria-label="Horas de entrada y salida por día"></svg>
+    </div>
+  </div>
+
+  <!-- Categories + flags -->
+  <div class="lbl">En qué se fue el tiempo</div>
+  <div class="grid2">
+    <div class="panel">
+      <div class="p-head">
+        <div><h2>Reparto por tipo de trabajo</h2>
+        <p>Suma de todas las jornadas del periodo.</p></div>
+      </div>
+      <div id="cats"></div>
+    </div>
+    <div class="panel">
+      <div class="p-head">
+        <div><h2>Qué revisar</h2>
+        <p>Días que se salen del patrón. No son juicios: son puntos a conversar.</p></div>
+      </div>
+      <div class="flags" id="flags"></div>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <div class="lbl">Detalle por día</div>
+  <div class="panel">
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Día</th><th>Entrada</th><th>Salida</th><th>Presencia</th>
+            <th>Activo</th><th>Pausas</th><th>Sin uso</th><th style="width:110px">Jornada</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <p class="note" id="note"></p>
+
+</div>
+
+<script>
+/* ────────────────────────────────────────────────
+   DATOS SIMULADOS — junio 2026 (Deborah V.)
+   Los días 11 y 13 replican las jornadas reales analizadas.
+   s=entrada, e=salida, br=pausas, id=equipo encendido sin uso
+   mix: perfil de trabajo del día
+──────────────────────────────────────────────── */
+const RAW = [
+  {d:'2026-06-01', s:'08:25', e:'18:05', br:[['13:10','14:05']], id:[],                    mix:'ops'},
+  {d:'2026-06-02', s:'08:12', e:'17:40', br:[['13:00','13:50']], id:[],                    mix:'mixto'},
+  {d:'2026-06-03', s:'08:40', e:'18:30', br:[['13:20','14:15']], id:[['16:50','17:20']],   mix:'demo'},
+  {d:'2026-06-04', s:'08:05', e:'17:35', br:[['12:55','13:45']], id:[],                    mix:'ops'},
+  {d:'2026-06-05', s:'08:30', e:'16:50', br:[['13:00','13:40']], id:[['15:40','16:50']],   mix:'mixto'},
+  {d:'2026-06-08', s:'08:15', e:'18:10', br:[['13:05','14:00']], id:[],                    mix:'ops'},
+  {d:'2026-06-09', s:'08:35', e:'17:55', br:[['13:15','14:10']], id:[['16:20','16:50']],   mix:'demo'},
+  {d:'2026-06-10', s:'08:20', e:'18:20', br:[['13:00','13:55']], id:[],                    mix:'mixto'},
+  {d:'2026-06-11', s:'08:18', e:'17:50', br:[['13:03','13:46'],['16:21','16:27']], id:[['17:12','17:38']], mix:'mixto', real:true},
+  {d:'2026-06-12', s:'08:28', e:'17:20', br:[['13:10','14:00']], id:[],                    mix:'ops'},
+  {d:'2026-06-13', s:'08:41', e:'22:46', br:[], id:[['11:04','22:46']],                    mix:'demo', real:true},
+  {d:'2026-06-15', s:'08:22', e:'18:00', br:[['13:05','14:00']], id:[],                    mix:'ops'},
+  {d:'2026-06-16', s:'09:05', e:'18:15', br:[['13:20','14:10']], id:[],                    mix:'mixto'},
+  {d:'2026-06-17', s:'08:10', e:'17:45', br:[['12:55','13:50']], id:[],                    mix:'demo'},
+  {d:'2026-06-18', s:'08:33', e:'18:25', br:[['13:10','14:05']], id:[['16:00','16:35']],   mix:'ops'},
+  {d:'2026-06-19', s:'08:26', e:'17:10', br:[['13:00','13:45']], id:[],                    mix:'mixto'},
+  {d:'2026-06-22', s:'08:18', e:'18:05', br:[['13:05','14:00']], id:[],                    mix:'ops'},
+  {d:'2026-06-23', s:'08:45', e:'17:50', br:[['13:15','14:05']], id:[['15:50','16:20']],   mix:'demo'},
+  {d:'2026-06-24', s:'08:12', e:'18:30', br:[['13:00','13:55']], id:[],                    mix:'mixto'},
+  {d:'2026-06-25', s:'08:30', e:'17:40', br:[['13:10','14:00']], id:[],                    mix:'ops'},
+  {d:'2026-06-26', s:'08:20', e:'16:40', br:[['12:55','13:35']], id:[['15:30','16:40']],   mix:'mixto'},
+  {d:'2026-06-27', s:'09:10', e:'13:20', br:[], id:[],                                     mix:'demo'},
+  {d:'2026-06-29', s:'08:16', e:'18:00', br:[['13:05','14:00']], id:[],                    mix:'ops'},
+  {d:'2026-06-30', s:'08:24', e:'17:55', br:[['13:00','13:50']], id:[],                    mix:'mixto'}
+];
+
+const CATS = [
+  {k:'campanas', n:'Campañas SMS',           c:'var(--c1)', d:'ejecución y monitoreo de envíos'},
+  {k:'reuniones',n:'Reuniones y demos',      c:'var(--c2)', d:'Meet con equipo y clientes'},
+  {k:'comercial',n:'Comercial y propuestas', c:'var(--c3)', d:'NEURAVOX, tarifarios, pitch'},
+  {k:'clientes', n:'Clientes (WhatsApp)',    c:'var(--c4)', d:'seguimiento y accesos'},
+  {k:'datos',    n:'Datos y monitoreo',      c:'var(--c5)', d:'precios, dashboards, consultas'},
+  {k:'agenda',   n:'Agenda y coordinación',  c:'var(--c6)', d:'calendario, Drive, orden interno'}
+];
+const MIX = {
+  ops:   [.34,.10,.14,.16,.16,.10],
+  demo:  [.12,.38,.24,.12,.08,.06],
+  mixto: [.23,.21,.21,.14,.13,.08]
+};
+
+/* ── utilidades ── */
+const toMin = t => (+t.slice(0,2))*60 + (+t.slice(3,5));
+const hm = m => `${Math.floor(m/60)} h ${String(Math.round(m%60)).padStart(2,'0')} m`;
+const hhmm = m => `${String(Math.floor(m/60)).padStart(2,'0')}:${String(Math.round(m%60)).padStart(2,'0')}`;
+const dec = m => (m/60).toFixed(1).replace('.',',');
+const DOW = ['dom','lun','mar','mié','jue','vie','sáb'];
+
+/* Construye segmentos reales a partir de presencia − pausas − sin uso */
+function build(r){
+  const s=toMin(r.s), e=toMin(r.e);
+  const off=[...r.br.map(x=>({a:toMin(x[0]),b:toMin(x[1]),t:'brk'})),
+             ...r.id.map(x=>({a:toMin(x[0]),b:toMin(x[1]),t:'idle'}))].sort((x,y)=>x.a-y.a);
+  const segs=[]; let cur=s;
+  off.forEach(o=>{
+    const a=Math.max(o.a,s), b=Math.min(o.b,e);
+    if(b<=a) return;
+    if(a>cur) segs.push({a:cur,b:a,t:'act'});
+    segs.push({a,b,t:o.t}); cur=Math.max(cur,b);
+  });
+  if(cur<e) segs.push({a:cur,b:e,t:'act'});
+  const sum=t=>segs.filter(x=>x.t===t).reduce((n,x)=>n+(x.b-x.a),0);
+  const dt=new Date(r.d+'T12:00:00');
+  const act=sum('act');
+  const cats={}; const w=MIX[r.mix];
+  CATS.forEach((c,i)=>cats[c.k]=act*w[i]);
+  return {...r, dt, dow:dt.getDay(), day:dt.getDate(), start:s, end:e, segs,
+          presence:e-s, active:act, brk:sum('brk'), idle:sum('idle'), cats,
+          weekend: dt.getDay()===0||dt.getDay()===6};
+}
+const DAYS = RAW.map(build);
+
+/* semanas ISO-ish: agrupadas por lunes */
+function weekKey(d){ const t=new Date(d.dt); const off=(t.getDay()+6)%7; t.setDate(t.getDate()-off); return t.toISOString().slice(0,10); }
+const WEEKS = [...new Set(DAYS.map(weekKey))].sort();
+
+let view = {type:'month'};
+
+/* ── periodos ── */
+const sw = document.getElementById('switch');
+function renderSwitch(){
+  const btns = [{id:'month', label:'Mes de junio'}].concat(WEEKS.map((w,i)=>{
+    const a=new Date(w+'T12:00:00'), b=new Date(a); b.setDate(b.getDate()+6);
+    return {id:'w'+i, label:`Sem ${i+1} · ${a.getDate()}–${b.getDate()} jun`};
+  }));
+  sw.innerHTML = btns.map(b=>`<button data-id="${b.id}" aria-pressed="${(view.type==='month'&&b.id==='month')||view.id===b.id}">${b.label}</button>`).join('');
+  sw.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    const id=b.dataset.id;
+    view = id==='month' ? {type:'month'} : {type:'week', id, wk:WEEKS[+id.slice(1)]};
+    renderSwitch(); renderAll();
+  });
+}
+const sel = () => view.type==='month' ? DAYS : DAYS.filter(d=>weekKey(d)===view.wk);
+
+/* ── KPIs ── */
+function renderKPIs(ds){
+  const act=ds.reduce((n,d)=>n+d.active,0);
+  const pres=ds.reduce((n,d)=>n+d.presence,0);
+  const idle=ds.reduce((n,d)=>n+d.idle,0);
+  const avg=act/ds.length;
+  const wd=ds.filter(d=>!d.weekend);
+  const avgStart=wd.reduce((n,d)=>n+d.start,0)/(wd.length||1);
+  const best=[...ds].sort((a,b)=>b.active-a.active)[0];
+  // comparación con el promedio del mes
+  const monthAvg=DAYS.reduce((n,d)=>n+d.active,0)/DAYS.length;
+  const diff=avg-monthAvg;
+  const badge = view.type==='month' ? '' :
+    `<span class="delta ${diff>=0?'up':'down'}">${diff>=0?'▲':'▼'} ${Math.abs(diff/60).toFixed(1).replace('.',',')} h vs. mes</span>`;
+
+  document.getElementById('kpis').innerHTML = `
+    <div class="kpi"><div class="k-lab">Días trabajados</div>
+      <div class="k-val">${ds.length}</div>
+      <div class="k-sub">${ds.filter(d=>d.weekend).length} en fin de semana</div></div>
+    <div class="kpi"><div class="k-lab">Tiempo activo</div>
+      <div class="k-val good">${hm(act)}</div>
+      <div class="k-sub">de ${hm(pres)} de presencia</div></div>
+    <div class="kpi"><div class="k-lab">Promedio por día</div>
+      <div class="k-val">${dec(avg)} h${badge}</div>
+      <div class="k-sub">objetivo: 8,0 h</div></div>
+    <div class="kpi"><div class="k-lab">Equipo encendido sin uso</div>
+      <div class="k-val ${idle>240?'warn':''}">${hm(idle)}</div>
+      <div class="k-sub">${((idle/pres)*100).toFixed(0)} % de la presencia</div></div>`;
+
+  document.getElementById('metaBox').innerHTML =
+    `<b>${view.type==='month'?'1 – 30 junio 2026':'Semana del '+new Date(view.wk+'T12:00:00').getDate()+' de junio'}</b><br>
+     entrada media ${hhmm(avgStart)} · mejor día ${best.day} jun (${dec(best.active)} h)<br>
+     fuente: capturas de pantalla`;
+}
+
+/* ── SIGNATURE: cintas por día ── */
+function renderRibbons(ds){
+  const L=54, R=64, rowH=21, gap=5, top=26;
+  const lo=Math.floor(Math.min(...ds.map(d=>d.start))/60)*60;
+  const hi=Math.ceil(Math.max(...ds.map(d=>d.end))/60)*60;
+  const W=1000, plot=W-L-R, H=top+ds.length*(rowH+gap)+16;
+  const x=m=>L+((m-lo)/(hi-lo))*plot;
+  let s=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMin meet">
+    <defs><pattern id="hatch" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="rgba(244,183,64,.20)"/><rect width="3" height="6" fill="rgba(244,183,64,.65)"/>
+    </pattern></defs>`;
+  for(let m=lo;m<=hi;m+=60){
+    const isMain=(m/60)%2===0;
+    s+=`<line class="gl" x1="${x(m)}" y1="${top-8}" x2="${x(m)}" y2="${H-14}" opacity="${isMain?.75:.35}"/>`;
+    if(isMain) s+=`<text class="ax" x="${x(m)}" y="${top-14}" text-anchor="middle">${String(m/60).padStart(2,'0')}:00</text>`;
+  }
+  ds.forEach((d,i)=>{
+    const y=top+i*(rowH+gap);
+    s+=`<text class="dayl ${d.weekend?'we':''}" x="${L-12}" y="${y+rowH/2+3.5}" text-anchor="end">${String(d.day).padStart(2,'0')} ${DOW[d.dow]}</text>`;
+    s+=`<rect x="${x(d.start)}" y="${y}" width="${Math.max(x(d.end)-x(d.start),2)}" height="${rowH}" rx="5" fill="rgba(58,66,77,.30)"/>`;
+    d.segs.forEach(g=>{
+      const w=Math.max(x(g.b)-x(g.a),1.5);
+      const fill = g.t==='act' ? 'url(#gAct)' : g.t==='brk' ? 'rgba(111,123,135,.55)' : 'url(#hatch)';
+      s+=`<rect x="${x(g.a)}" y="${y}" width="${w}" height="${rowH}" rx="4" fill="${fill}"/>`;
+    });
+    s+=`<text class="val" x="${W-R+10}" y="${y+rowH/2+3.5}">${dec(d.active)} h</text>`;
+    if(d.real) s+=`<circle cx="${L-46}" cy="${y+rowH/2}" r="2.6" fill="var(--c5)"><title>Jornada real analizada</title></circle>`;
+  });
+  s+=`<defs><linearGradient id="gAct" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgba(70,211,154,.95)"/><stop offset="1" stop-color="rgba(70,211,154,.72)"/>
+    </linearGradient></defs></svg>`;
+  document.getElementById('ribbons').outerHTML = s.replace('<svg','<svg id="ribbons"');
+}
+
+/* ── barras horas activas ── */
+function renderBars(ds){
+  const L=34,B=30,T=14,W=560,H=250, plot=H-B-T, bw=Math.min(26,(W-L-10)/ds.length-5);
+  const max=Math.max(9*60,...ds.map(d=>d.active));
+  const x=i=>L+8+i*((W-L-16)/ds.length), y=v=>T+plot-(v/max)*plot;
+  let s=`<svg viewBox="0 0 ${W} ${H}">`;
+  for(let h=0;h<=Math.ceil(max/60);h+=2){
+    s+=`<line class="gl" x1="${L}" y1="${y(h*60)}" x2="${W-6}" y2="${y(h*60)}"/>
+        <text class="ax" x="${L-7}" y="${y(h*60)+3}" text-anchor="end">${h}h</text>`;
+  }
+  s+=`<line class="tgt" x1="${L}" y1="${y(480)}" x2="${W-6}" y2="${y(480)}"/>`;
+  ds.forEach((d,i)=>{
+    const h=plot-(y(d.active)-T), low=d.active<360;
+    s+=`<rect x="${x(i)}" y="${y(d.active)}" width="${bw}" height="${Math.max(h,1.5)}" rx="3"
+          fill="${low?'var(--idle)':'url(#gBar)'}" opacity="${d.weekend?.72:1}"><title>${d.day} ${DOW[d.dow]} · ${dec(d.active)} h</title></rect>`;
+    if(ds.length<=12 || d.day%3===1)
+      s+=`<text class="ax" x="${x(i)+bw/2}" y="${H-B+16}" text-anchor="middle">${d.day}</text>`;
+  });
+  s+=`<text class="ax" x="${W-6}" y="${y(480)-6}" text-anchor="end" fill="var(--act)" opacity=".8">objetivo 8 h</text>`;
+  s+=`<defs><linearGradient id="gBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(70,211,154,.95)"/><stop offset="1" stop-color="rgba(70,211,154,.6)"/></linearGradient></defs></svg>`;
+  document.getElementById('barsChart').outerHTML = s.replace('<svg','<svg id="barsChart"');
+}
+
+/* ── puntualidad ── */
+function renderPunctual(ds){
+  const L=44,B=30,T=14,W=430,H=250,plot=H-B-T;
+  const lo=Math.floor(Math.min(...ds.map(d=>d.start))/60)*60;
+  const hi=Math.ceil(Math.max(...ds.map(d=>d.end))/60)*60;
+  const y=m=>T+((m-lo)/(hi-lo))*plot, x=i=>L+10+i*((W-L-20)/Math.max(ds.length-1,1));
+  let s=`<svg viewBox="0 0 ${W} ${H}">`;
+  for(let m=lo;m<=hi;m+=120){
+    s+=`<line class="gl" x1="${L}" y1="${y(m)}" x2="${W-6}" y2="${y(m)}"/>
+        <text class="ax" x="${L-7}" y="${y(m)+3}" text-anchor="end">${hhmm(m)}</text>`;
+  }
+  const wd=ds.filter(d=>!d.weekend);
+  if(wd.length){
+    const ms=wd.reduce((n,d)=>n+d.start,0)/wd.length;
+    s+=`<line x1="${L}" y1="${y(ms)}" x2="${W-6}" y2="${y(ms)}" stroke="var(--c5)" stroke-width="1" stroke-dasharray="3 3" opacity=".55"/>
+        <text class="ax" x="${W-6}" y="${y(ms)-5}" text-anchor="end" fill="var(--c5)" opacity=".85">entrada media ${hhmm(ms)}</text>`;
+  }
+  ds.forEach((d,i)=>{
+    s+=`<line x1="${x(i)}" y1="${y(d.start)}" x2="${x(i)}" y2="${y(d.end)}" stroke="var(--line2)" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="${x(i)}" cy="${y(d.start)}" r="3.4" fill="var(--act)"><title>${d.day} entra ${d.s}</title></circle>
+        <circle cx="${x(i)}" cy="${y(d.end)}" r="3.4" fill="var(--c3)"><title>${d.day} sale ${d.e}</title></circle>`;
+    if(ds.length<=12 || d.day%3===1)
+      s+=`<text class="ax" x="${x(i)}" y="${H-B+16}" text-anchor="middle">${d.day}</text>`;
+  });
+  s+=`</svg>`;
+  document.getElementById('punctual').outerHTML = s.replace('<svg','<svg id="punctual"');
+}
+
+/* ── categorías ── */
+function renderCats(ds){
+  const tot={}; CATS.forEach(c=>tot[c.k]=ds.reduce((n,d)=>n+d.cats[c.k],0));
+  const sum=Object.values(tot).reduce((a,b)=>a+b,0)||1;
+  const max=Math.max(...Object.values(tot));
+  document.getElementById('cats').innerHTML = CATS.map(c=>{
+    const v=tot[c.k];
+    return `<div style="padding:11px 0;border-bottom:1px solid rgba(38,45,54,.6)">
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px">
+        <div style="display:flex;align-items:center;gap:10px;font-size:13.4px;font-weight:500">
+          <i style="width:10px;height:10px;border-radius:3px;background:${c.c};flex:none"></i>
+          <span>${c.n}<small style="display:block;font-family:var(--mono);font-size:10.3px;color:var(--dim);font-weight:400">${c.d}</small></span>
+        </div>
+        <div style="font-family:var(--mono);font-size:12.4px;color:var(--hi);white-space:nowrap">
+          ${hm(v)} <span style="color:var(--dim);font-size:11px">${((v/sum)*100).toFixed(0)} %</span></div>
+      </div>
+      <div style="height:6px;border-radius:4px;background:rgba(255,255,255,.05);overflow:hidden;margin-top:9px">
+        <div style="height:100%;width:${(v/max)*100}%;border-radius:4px;background:${c.c}"></div></div>
+    </div>`;
+  }).join('');
+}
+
+/* ── observaciones automáticas ── */
+function renderFlags(ds){
+  const f=[];
+  ds.filter(d=>d.idle>=60).sort((a,b)=>b.idle-a.idle).slice(0,3).forEach(d=>{
+    f.push({t:'warn', d:`${String(d.day).padStart(2,'0')} ${DOW[d.dow]}`,
+      x:`Equipo encendido sin uso <b>${hm(d.idle)}</b> (de ${hm(d.presence)} de presencia). Conviene confirmar si fue trabajo fuera de pantalla o la máquina quedó abierta.`});
+  });
+  ds.filter(d=>d.weekend).forEach(d=>{
+    f.push({t:'info', d:`${String(d.day).padStart(2,'0')} ${DOW[d.dow]}`,
+      x:`Trabajó en <b>fin de semana</b>: ${dec(d.active)} h activas. Vale la pena saber si fue puntual o se está volviendo costumbre.`});
+  });
+  const wd=ds.filter(d=>!d.weekend);
+  const late=wd.filter(d=>d.start>525);
+  if(late.length) f.push({t:'warn', d:`${late.length} día${late.length>1?'s':''}`,
+    x:`Entrada después de las <b>08:45</b> (${late.map(d=>d.day+' '+DOW[d.dow]).join(', ')}).`});
+  const strong=wd.filter(d=>d.active>=480).length;
+  if(strong) f.push({t:'good', d:`${strong} de ${wd.length}`,
+    x:`Días laborables que <b>alcanzan o superan las 8 h</b> activas.`});
+  const short=wd.filter(d=>d.active<360);
+  if(short.length) f.push({t:'bad', d:`${short.length} día${short.length>1?'s':''}`,
+    x:`Jornadas laborables por debajo de <b>6 h</b> activas (${short.map(d=>d.day+' '+DOW[d.dow]).join(', ')}).`});
+  document.getElementById('flags').innerHTML = f.length
+    ? f.map(i=>`<div class="flag ${i.t}"><div class="f-d">${i.d}</div><div class="f-t">${i.x}</div></div>`).join('')
+    : `<div class="flag good"><div class="f-d">—</div><div class="f-t">Sin desviaciones notables en este periodo.</div></div>`;
+}
+
+/* ── tabla ── */
+function renderTable(ds){
+  const max=Math.max(...ds.map(d=>d.active));
+  document.getElementById('tbody').innerHTML = ds.map(d=>`
+    <tr class="${d.weekend?'weekend':''}">
+      <td class="d">${String(d.day).padStart(2,'0')} jun<span class="wk">${DOW[d.dow]}</span></td>
+      <td class="mono">${d.s}</td><td class="mono">${d.e}</td>
+      <td>${hm(d.presence)}</td>
+      <td style="color:var(--hi)">${hm(d.active)}</td>
+      <td>${d.brk?hm(d.brk):'—'}</td>
+      <td style="color:${d.idle>=60?'var(--idle)':'var(--dim)'}">${d.idle?hm(d.idle):'—'}</td>
+      <td><span class="bar-mini ${d.active<360?'low':''}" style="width:${(d.active/max)*88}px"></span></td>
+    </tr>`).join('');
+}
+
+function renderNote(ds){
+  document.getElementById('note').innerHTML =
+   `<b>Cómo leer este panel.</b> «Presencia» es el lapso entre la primera y la última captura del día: incluye almuerzo y tiempo con el equipo encendido sin uso, así que <b>no equivale a trabajo</b>.
+    «Tiempo activo» es la medición de actividad del sistema; cuando existe, se toma del contador propio del monitor, que es más fiable que estimar por cambios de pantalla.
+    Una pantalla quieta <b>no siempre es inactividad</b>: con escritorio remoto, terminal o asistentes de IA la pantalla local casi no cambia aunque haya trabajo.
+    El reparto por tipo de trabajo es una <b>estimación</b>. Estos datos son <b>simulados</b> para mostrar el formato; los días 11 y 13 replican jornadas reales ya analizadas.`;
+}
+
+function renderAll(){
+  const ds=sel();
+  renderKPIs(ds); renderRibbons(ds); renderBars(ds); renderPunctual(ds);
+  renderCats(ds); renderFlags(ds); renderTable(ds); renderNote(ds);
+}
+renderSwitch(); renderAll();
+</script>
+</body>
+</html>

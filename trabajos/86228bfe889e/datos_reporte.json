@@ -1,0 +1,210 @@
+{
+ "persona": "Sesion analizada",
+ "subtitulo": "Gestión administrativa y logística en MOWACORP, con 181 capturas de pantalla",
+ "fecha": "Lunes 20 jul 2026",
+ "resumen_meta": [
+  "181 capturas · intervalo = 103 s",
+  "09:07 -> 14:16"
+ ],
+ "rol": "**Coordinador administrativo y logístico** en **MOWACORP**, encargado de gestionar pagos, documentos legales, trámites bancarios y coordinaciones internas.",
+ "clave": "La jornada se centró en **gestión de documentos legales** (como la **Carta Poder para Jonathan Sánchez**) y **verificación de comprobantes de pago** en la SUNAT. También destacó la **coordinación de pasajes y trámites notariales** con el equipo, así como la revisión de saldos bancarios en el **BCP**. **El uso de múltiples plataformas (Teams, Slack, Discord, Google Sheets) refleja una alta dependencia de herramientas digitales para la operatividad diaria**.",
+ "horario": [
+  {
+   "etiqueta": "Inicio de jornada",
+   "valor": "09:07",
+   "detalle": "Primera captura en Slack revisando el canal #mowa-gestión-del-talento"
+  },
+  {
+   "etiqueta": "Gestión SUNAT",
+   "valor": "09:26 - 10:21",
+   "detalle": "Verificación de comprobantes de pago (facturas de Olva Courier, Interbank, etc.)"
+  },
+  {
+   "etiqueta": "Revisión bancaria",
+   "valor": "10:22 - 10:28",
+   "detalle": "Consulta de saldos en el BCP (soles y dólares)"
+  },
+  {
+   "etiqueta": "Cierre de jornada",
+   "valor": "14:16",
+   "detalle": "Última captura en Blender (actividad no relacionada con lo administrativo)"
+  }
+ ],
+ "segmentos": [
+  {
+   "tipo": "activo",
+   "inicio": "09:07",
+   "fin": "09:10",
+   "etiqueta": "Revisión Slack inicial"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:11",
+   "fin": "09:14",
+   "etiqueta": "Coordinación Teams/Slack"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:14",
+   "fin": "09:17",
+   "etiqueta": "Gestión Discord/Google Sheets"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "09:17",
+   "fin": "09:20",
+   "etiqueta": "Pantalla sin cambios (Twitch)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:20",
+   "fin": "09:26",
+   "etiqueta": "Discord y Google Sheets"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:26",
+   "fin": "09:33",
+   "etiqueta": "Trámites SUNAT iniciales"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:33",
+   "fin": "09:38",
+   "etiqueta": "Coordinación Teams (Carta Poder)"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "09:38",
+   "fin": "09:40",
+   "etiqueta": "Pantalla sin cambios (SUNAT)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:40",
+   "fin": "09:57",
+   "etiqueta": "Verificación SUNAT masiva"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:57",
+   "fin": "10:09",
+   "etiqueta": "Outlook (aprobación pagos)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:09",
+   "fin": "10:16",
+   "etiqueta": "Coordinación Teams/Slack (notaría)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:16",
+   "fin": "10:21",
+   "etiqueta": "Consulta SUNAT (Olva Trujillo)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:21",
+   "fin": "10:28",
+   "etiqueta": "Revisión BCP (saldos)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:28",
+   "fin": "10:35",
+   "etiqueta": "Google Sheets (planillas)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:35",
+   "fin": "10:41",
+   "etiqueta": "SUNAT (facturas electrónicas)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:41",
+   "fin": "10:52",
+   "etiqueta": "Coordinación pasajes (Teams/Slack)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:52",
+   "fin": "11:43",
+   "etiqueta": "Compra SafetyPay (Slack)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "14:16",
+   "fin": "14:16",
+   "etiqueta": "Edición Blender (cierre)"
+  }
+ ],
+ "kpis": [
+  {
+   "tipo": "activo",
+   "etiqueta": "Tiempo productivo",
+   "valor": "~4 h 30 m",
+   "detalle": "Actividades con interacción directa (excluyendo tramos sin cambios)"
+  },
+  {
+   "tipo": "inactivo",
+   "etiqueta": "Inactividad",
+   "valor": "~39 m",
+   "detalle": "Tramos con pantalla estática (ej. 09:17-09:20, 09:38-09:40)"
+  },
+  {
+   "tipo": "neutro",
+   "etiqueta": "Herramientas usadas",
+   "valor": "8 plataformas",
+   "detalle": "Teams, Slack, Discord, Google Sheets, SUNAT, BCP, Outlook, SafetyPay"
+  }
+ ],
+ "tarjetas": [
+  {
+   "titulo": "Gestión SUNAT",
+   "tiempo": "~1 h 30 m",
+   "tiempo_detalle": "Verificación de facturas y comprobantes",
+   "porcentaje": 30,
+   "puntos": [
+    "**12 facturas verificadas** (Olva Courier, Interbank, etc.)",
+    "`F001-3901` y `F003-2277643` como ejemplos clave",
+    "Errores por exceso de solicitudes en la plataforma"
+   ]
+  },
+  {
+   "titulo": "Coordinación legal",
+   "tiempo": "~1 h 10 m",
+   "tiempo_detalle": "Carta Poder y trámites notariales",
+   "porcentaje": 25,
+   "puntos": [
+    "**Documento `CARTA PODER-JONATHAN SANCHEZ.doc`** gestionado en Teams",
+    "Participantes: **Margot Abanto, Flavia M., Isabel Valencia**",
+    "Notaría **Nicolás de Pierola** mencionada para legalización"
+   ]
+  },
+  {
+   "titulo": "Banca y pagos",
+   "tiempo": "~30 m",
+   "tiempo_detalle": "Revisión de saldos y planillas",
+   "porcentaje": 15,
+   "puntos": [
+    "**BCP**: Saldos en soles y dólares revisados",
+    "**Google Sheets**: Planilla `PAGO PLANILLAS Y CUENTAS` actualizada",
+    "Cuentas de **BCP, BBVA, Interbank** registradas"
+   ]
+  },
+  {
+   "titulo": "Compras y logística",
+   "tiempo": "~50 m",
+   "tiempo_detalle": "Pasajes y pagos digitales",
+   "porcentaje": 20,
+   "puntos": [
+    "**SafetyPay**: Pago de `S/. 240.00` (ref. `394777813`)",
+    "Coordinación de pasajes con **Jhonatan y Sr. Gamarra**",
+    "Slack como herramienta principal para logística"
+   ]
+  }
+ ],
+ "nota": "El análisis se obtuvo mediante **181 capturas de pantalla** tomadas localmente, con un **intervalo medio de 103 segundos**. Se identificaron **tramos activos e inactivos**, así como las **plataformas y actividades clave** mediante la descripción textual de cada captura. **No se recalcularon datos** como horarios o KPIs, usando los valores exactos proporcionados."
+}

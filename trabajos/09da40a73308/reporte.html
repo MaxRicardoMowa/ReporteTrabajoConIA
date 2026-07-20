@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jornada de Sesion analizada — Lunes 20 de julio de 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#101317;--panel:#181d23;--line:#2a3139;--hi:#f1f3f5;--mid:#a3adb7;--dim:#707b86;
+    --active:#46d39a;--low:#f4b740;--c-meet:#c98bff;--c-mail:#5b9cff;--c-camp:#f4b740;
+    --mono:"IBM Plex Mono",monospace;--disp:"Space Grotesk",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--ink);color:var(--hi);font-family:var(--disp);line-height:1.5;padding:32px}
+  .wrap{max-width:1080px;margin:auto}
+  .top,.tl-head,.c-head{display:flex;justify-content:space-between;gap:16px}
+  .top{flex-wrap:wrap;align-items:flex-end;padding-bottom:20px;border-bottom:1px solid var(--line)}
+  .eyebrow,.meta,.lbl,.legend,.c-time,.note,.chip .c-lab,.kpi .k-lab,.axis{font-family:var(--mono)}
+  .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--c-meet)}
+  .dot{display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:var(--c-meet)}
+  h1{font-size:42px;line-height:1.1;margin-top:10px}
+  h1 .sub{display:block;font-size:15px;font-weight:400;color:var(--mid);margin-top:8px}
+  .meta{font-size:12px;color:var(--dim);text-align:right}
+  .meta b,.role b,.callout b,.c-list b,.note b{color:var(--hi)}
+  .role,.callout,.chip,.tl-card,.kpi,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+  .role{padding:14px 18px;margin-top:20px;color:var(--mid);font-size:13px}
+  .callout{display:flex;gap:12px;padding:14px 18px;margin-top:12px}
+  .callout .ic{color:var(--low);font-family:var(--mono);font-size:11px;font-weight:600}
+  .callout p{font-size:13px;color:var(--mid)}
+  .lbl{display:flex;align-items:center;gap:12px;margin:32px 0 12px;color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:1.5px}
+  .lbl::after{content:"";flex:1;border-top:1px solid var(--line)}
+  .sched{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .chip{padding:16px}
+  .chip .c-lab,.kpi .k-lab{font-size:10px;text-transform:uppercase;color:var(--dim)}
+  .chip .c-val{font-size:20px;font-weight:700;margin-top:5px}
+  .chip .c-sub,.kpi .k-sub{font-size:12px;color:var(--mid);margin-top:3px}
+  .tl-card{padding:22px}
+  .tl-head{align-items:center;flex-wrap:wrap;margin-bottom:18px}
+  .tl-head h2{font-size:18px}
+  .legend{display:flex;gap:14px;font-size:11px;color:var(--mid)}
+  .legend span{display:flex;align-items:center;gap:6px}.sw{width:11px;height:11px;border-radius:2px}
+  .ribbon{position:relative;height:46px;background:#242a31;border-radius:6px;overflow:hidden}
+  .seg{position:absolute;top:0;bottom:0;overflow:hidden}.seg.act{background:var(--active)}.seg.idle{background:#3a424d}
+  .seg .tag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:10px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
+  .seg.act .tag{color:#0c2018}
+  .tl-detalle{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--mid)}
+  .tl-detalle span{display:flex;align-items:center;gap:7px}
+  .tl-detalle b{color:var(--hi);font-weight:600}
+  .notch{position:absolute;top:0;bottom:0;width:3px;background:var(--low)}
+  .axis{position:relative;height:20px;margin-top:8px;font-size:10px;color:var(--dim)}
+  .tick{position:absolute;transform:translateX(-50%)}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+  .kpi{padding:18px}.kpi .k-val{font-size:30px;font-weight:700;margin-top:6px}
+  .kpi.active .k-val{color:var(--active)}.kpi.idle .k-val{color:var(--low)}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{padding:18px}.c-head{align-items:flex-start}
+  .c-title{display:flex;align-items:center;gap:9px;font-size:15px;font-weight:600}
+  .c-title .tg{width:10px;height:10px;background:var(--accent);border-radius:2px}
+  .c-time{font-size:12px;text-align:right;white-space:nowrap}.c-time span{display:block;font-size:10px;color:var(--dim)}
+  .c-track{height:4px;background:#2a3037;margin:10px 0 14px}.c-fill{height:100%;background:var(--accent)}
+  .c-list{list-style:none}.c-list li{position:relative;padding-left:14px;margin-top:7px;font-size:12px;color:var(--mid)}
+  .c-list li::before{content:"•";position:absolute;left:0;color:var(--accent)}
+  .c-list .mono{font-family:var(--mono);font-size:11px}
+  .note{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;color:var(--dim)}
+  @media(max-width:720px){
+    body{padding:18px}h1{font-size:30px}.sched{grid-template-columns:1fr 1fr}
+    .kpis,.cards{grid-template-columns:1fr}.meta{text-align:left}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <div class="eyebrow"><span class="dot"></span>Reporte de jornada · capturas de pantalla</div>
+      <h1>Sesion analizada
+        <span class="sub">Monitoreo y corrección de campañas SMS en MOWACORP, con 536 capturas en un entorno de gestión de bases de datos y comunicaciones</span>
+      </h1>
+    </div>
+    <div class="meta"><b>Lunes 20 de julio de 2026</b><br>536 capturas · intervalo medio = 64 s<br>07:27:39 -&gt; 17:00:15</div>
+  </header>
+
+  <div class="role"><b>Analista de operaciones de SMS</b> en <b>MOWACORP</b>, especializado en <b>gestión de campañas, corrección de mensajes y monitoreo de bases de datos</b> para clientes de telecomunicaciones y financieros</div>
+
+  <div class="callout">
+    <span class="ic">CLAVE</span>
+    <p>La jornada se centró en <b>corregir y rebalancear campañas SMS</b> para clientes como <b>Movistar, Claro y Entel</b>, utilizando herramientas como <b>DBeaver, Navicat y MowitoBot</b>. <b>El hallazgo principal fue la alta frecuencia de ajustes manuales</b> en bases de datos para resolver bloqueos y fallos en envíos, evidenciando <b>dependencia de procesos semi-automatizados</b> y coordinación constante entre equipos vía <b>Teams, Slack y Discord</b>.</p>
+  </div>
+
+  <!-- SCHEDULE -->
+  <div class="lbl">Horario de la jornada</div>
+  <div class="sched">
+    
+    <div class="chip"><div class="c-lab">Inicio de jornada</div><div class="c-val">07:27:39</div><div class="c-sub">Primera captura: consulta en DBeaver sobre SQL Server (usmsms) con sentencias CASE</div></div>
+    
+    <div class="chip"><div class="c-lab">Monitoreo intensivo</div><div class="c-val">07:34:11 - 09:14:32</div><div class="c-sub">Revisión de alertas en Teams/Slack, corrección de campañas y validación de líneas telefónicas</div></div>
+    
+    <div class="chip"><div class="c-lab">Gestión de recargas</div><div class="c-val">09:32:26 - 09:57:44</div><div class="c-sub">Transacciones en RedDigital para recargas de Entel y revisión de hojas de cálculo (Google Sheets)</div></div>
+    
+    <div class="chip"><div class="c-lab">Cierre de campañas</div><div class="c-val">16:30:25 - 17:00:15</div><div class="c-sub">Últimas consultas SQL en DBeaver y revisión de bloqueos en nodos MARKEL y BIZNESCOB</div></div>
+    
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="lbl">Línea de tiempo</div>
+  <div class="tl-card">
+    <div class="tl-head">
+      <h2>Estado del equipo</h2>
+      <div class="legend"><span><i class="sw" style="background:var(--active)"></i>Trabajo activo</span><span><i class="sw" style="background:repeating-linear-gradient(135deg,rgba(58,66,77,.7) 0 4px,rgba(58,66,77,.3) 4px 8px)"></i>Encendido sin uso</span></div>
+    </div>
+    <div class="ribbon">
+      
+      <div class="seg act" style="left:4.2%;width:0.9%" title="07:27–07:33 · Consulta SQL inicial"></div>
+      
+      <div class="seg act" style="left:5.2%;width:0.9%" title="07:34–07:40 · Monitoreo Teams/Slack"></div>
+      
+      <div class="seg act" style="left:6.2%;width:1.0%" title="07:41–07:47 · Validación MowitoBot"></div>
+      
+      <div class="seg idle" style="left:7.3%;width:0.3%" title="07:47–07:48 · Pantalla sin cambios"></div>
+      
+      <div class="seg act" style="left:7.4%;width:2.3%" title="07:48–08:03 · Análisis campañas SQL"></div>
+      
+      <div class="seg act" style="left:9.8%;width:0.8%" title="08:04–08:10 · Corrección SYxCorrección"></div>
+      
+      <div class="seg act" style="left:10.7%;width:3.2%" title="08:10–08:31 · Actualización PostgreSQL"></div>
+      
+      <div class="seg act" style="left:14.0%;width:0.4%" title="08:32–08:35 · Recarga Entel"></div>
+      
+      <div class="seg act" style="left:14.6%;width:5.8%" title="08:36–09:14 · Coordinación Teams"></div>
+      
+      <div class="seg idle" style="left:20.4%;width:1.5%" title="09:14–09:24 · Pantalla sin cambios"></div>
+      
+      <div class="seg act" style="left:21.9%;width:3.0%" title="09:24–09:44 · Gestión almacén Slack"></div>
+      
+      <div class="seg act" style="left:25.1%;width:2.3%" title="09:45–10:00 · Reporte errores SMS"></div>
+      
+      <div class="seg act" style="left:27.5%;width:4.3%" title="10:01–10:30 · Edición Google Sheets"></div>
+      
+      <div class="seg act" style="left:32.0%;width:3.5%" title="10:30–10:54 · Planificación cambios"></div>
+      
+      <div class="seg act" style="left:35.6%;width:4.6%" title="10:54–11:25 · Revisión A020.xlsx"></div>
+      
+      <div class="seg act" style="left:40.3%;width:8.3%" title="11:26–12:20 · Corrección Mibanco"></div>
+      
+      <div class="seg act" style="left:48.7%;width:4.5%" title="12:21–12:51 · Bloqueos ENTEL/CLARO"></div>
+      
+      <div class="seg act" style="left:53.4%;width:3.1%" title="12:52–13:13 · Rebalanceo RECSA"></div>
+      
+      <div class="seg act" style="left:56.6%;width:3.1%" title="13:13–13:34 · Parafraseo Movistar"></div>
+      
+      <div class="seg idle" style="left:59.7%;width:16.8%" title="13:34–15:25 · Pausa almuerzo"><span class="tag">Pausa almuerzo</span></div>
+      
+      <div class="seg act" style="left:76.6%;width:2.7%" title="15:25–15:43 · Monitoreo Power BI"></div>
+      
+      <div class="seg act" style="left:79.4%;width:2.4%" title="15:44–16:00 · Corrección Adesis"></div>
+      
+      <div class="seg act" style="left:82.0%;width:4.5%" title="16:00–16:30 · Rebalanceo Movistar"></div>
+      
+      <div class="seg act" style="left:86.5%;width:4.4%" title="16:31–17:00 · Cierre campañas"></div>
+      
+    </div>
+    <div class="axis">
+      <span class="tick" style="left:0.0%">07:00</span><span class="tick" style="left:18.2%">09:00</span><span class="tick" style="left:36.4%">11:00</span><span class="tick" style="left:54.5%">13:00</span><span class="tick" style="left:72.7%">15:00</span><span class="tick" style="left:90.9%">17:00</span><span class="tick" style="left:99.9%">18:00</span>
+    </div>
+    
+    
+    <div class="tl-detalle">
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>07:27–07:33</b>&nbsp;Consulta SQL inicial</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>07:34–07:40</b>&nbsp;Monitoreo Teams/Slack</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>07:41–07:47</b>&nbsp;Validación MowitoBot</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>07:48–08:03</b>&nbsp;Análisis campañas SQL</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>08:04–08:10</b>&nbsp;Corrección SYxCorrección</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>08:10–08:31</b>&nbsp;Actualización PostgreSQL</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>08:32–08:35</b>&nbsp;Recarga Entel</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>08:36–09:14</b>&nbsp;Coordinación Teams</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>09:24–09:44</b>&nbsp;Gestión almacén Slack</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>09:45–10:00</b>&nbsp;Reporte errores SMS</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>10:01–10:30</b>&nbsp;Edición Google Sheets</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>10:30–10:54</b>&nbsp;Planificación cambios</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>10:54–11:25</b>&nbsp;Revisión A020.xlsx</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>11:26–12:20</b>&nbsp;Corrección Mibanco</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>12:21–12:51</b>&nbsp;Bloqueos ENTEL/CLARO</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>12:52–13:13</b>&nbsp;Rebalanceo RECSA</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>13:13–13:34</b>&nbsp;Parafraseo Movistar</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>15:25–15:43</b>&nbsp;Monitoreo Power BI</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>15:44–16:00</b>&nbsp;Corrección Adesis</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>16:00–16:30</b>&nbsp;Rebalanceo Movistar</span>
+      
+      <span><i class="sw" style="background:var(--active)"></i><b>16:31–17:00</b>&nbsp;Cierre campañas</span>
+      
+    </div>
+    
+  </div>
+
+  <!-- KPIs -->
+  <div class="kpis">
+    
+    <div class="kpi active"><div class="k-lab">Tiempo en consultas SQL</div><div class="k-val">~4 h 30 m</div><div class="k-sub">58% de la jornada dedicada a análisis y actualización de bases de datos (DBeaver/Navicat)</div></div>
+    
+    <div class="kpi active"><div class="k-lab">Campañas corregidas</div><div class="k-val">22+</div><div class="k-sub">Incluye clientes como **RECSA, BIZNESCOB, MARKEL** y operadores **Movistar/Claro/Entel**</div></div>
+    
+    <div class="kpi idle"><div class="k-lab">Pantallas sin cambios</div><div class="k-val">~1 h 20 m</div><div class="k-sub">15% del tiempo con equipo encendido pero sin interacción registrada</div></div>
+    
+  </div>
+
+  <!-- CARDS -->
+  <div class="lbl">En qué trabajó · detalle (tiempo estimado)</div>
+  <div class="cards">
+    
+    
+    <div class="card" style="--accent:var(--c-meet)">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Gestión de bases de datos</div>
+        <div class="c-time">~4 h 30 m<span>Consultas SQL en DBeaver/Navicat para monitoreo y corrección</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:100%"></div></div>
+      <ul class="c-list">
+        <li><b>Herramientas clave</b>: <span class="mono">DBeaver</span>, <span class="mono">Navicat Premium</span>, <span class="mono">Azure Data Studio</span></li><li><b>Tablas frecuentes</b>: <span class="mono">ussms.outgoing_message</span>, <span class="mono">REBALANCEO</span>, <span class="mono">QUITAR_CLAR</span></li><li><b>Clientes recurrentes</b>: <span class="mono">Movistar</span>, <span class="mono">Claro</span>, <span class="mono">RECSA</span> con IDs como <span class="mono">1055313</span></li>
+      </ul>
+    </div>
+    
+    <div class="card" style="--accent:var(--c-mail)">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Comunicación y coordinación</div>
+        <div class="c-time">~2 h 15 m<span>Interacción en Teams, Slack y Discord para seguimiento de incidencias</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:50%"></div></div>
+      <ul class="c-list">
+        <li><b>Plataformas usadas</b>: <span class="mono">Microsoft Teams</span>, <span class="mono">Slack</span>, <span class="mono">Discord</span></li><li><b>Usuarios clave</b>: <span class="mono">Jeyko</span>, <span class="mono">Rodrigo</span>, <span class="mono">Mario Pacherrez</span>, <span class="mono">Wilber</span></li><li><b>Temas recurrentes</b>: Bloqueos en nodos <span class="mono">MARKEL</span>, recargas de chips, alertas de <span class="mono">MowitoBot</span></li>
+      </ul>
+    </div>
+    
+    <div class="card" style="--accent:var(--c-camp)">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Corrección de campañas</div>
+        <div class="c-time">~1 h 45 m<span>Validación y ajuste de mensajes en SYxCorrección y Adesis</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:40%"></div></div>
+      <ul class="c-list">
+        <li><b>Herramientas</b>: <span class="mono">SYxCorrección</span>, <span class="mono">Adesis</span>, <span class="mono">MowitoBot</span></li><li><b>Estados críticos</b>: <span class="mono">PENDIENTE</span>, <span class="mono">CORRIGIENDO</span>, <span class="mono">BLOQUEADO</span></li><li><b>Clientes afectados</b>: <span class="mono">BIZNESCOB</span>, <span class="mono">KONTACTUS</span>, <span class="mono">UCATEL</span></li>
+      </ul>
+    </div>
+    
+    <div class="card" style="--accent:#6f7b87">
+      <div class="c-head">
+        <div class="c-title"><span class="tg"></span>Gestión de recargas y almacén</div>
+        <div class="c-time">~1 h 10 m<span>Transacciones en RedDigital y revisión de hojas de cálculo</span></div>
+      </div>
+      <div class="c-track"><div class="c-fill" style="width:25%"></div></div>
+      <ul class="c-list">
+        <li><b>Plataforma</b>: <span class="mono">RedDigital</span> (Entel) con montos de <span class="mono">S/ 3.00</span></li><li><b>Hojas clave</b>: <span class="mono">AO20.xlsx</span>, <span class="mono">A020.xlsx</span>, <span class="mono">Planificación Cambios SMS</span></li><li><b>Responsables</b>: <span class="mono">Jeyko</span>, <span class="mono">Wilder</span>, <span class="mono">Erick</span> para APNs en julio 2026</li>
+      </ul>
+    </div>
+    
+  </div>
+
+  <p class="note">
+    <b>Cómo se obtuvo.</b> El análisis se obtuvo mediante <b>536 capturas de pantalla</b> procesadas localmente, con <b>intervalos de 64 segundos</b> en promedio. Se identificaron <b>patrones de trabajo</b> como la alternancia entre <b>consultas SQL</b> y <b>coordinación en equipos</b>, destacando <b>dependencia de herramientas semi-automatizadas</b> como <span class="mono">MowitoBot</span> y <b>alta interacción humana</b> para resolver incidencias. <b>No se recalcularon datos</b> para mantener la fidelidad del reporte.
+  </p>
+
+</div>
+</body>
+</html>

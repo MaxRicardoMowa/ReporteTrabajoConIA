@@ -1,0 +1,162 @@
+{
+ "persona": "Sesion analizada",
+ "subtitulo": "Análisis de jornada laboral con 456 capturas de pantalla, enfocada en desarrollo, gestión de campañas SMS y monitoreo de sistemas",
+ "fecha": "Lunes 22 jun 2026",
+ "resumen_meta": [
+  "456 capturas · intervalo medio = 63 s",
+  "08:01 -> 16:00"
+ ],
+ "rol": "**Desarrollador/Analista de sistemas** con enfoque en **gestión de bases de datos, campañas SMS/RCS y automatización de procesos** en entornos empresariales (MOWACORP, BIZNESSCORP, SYSCorrección).",
+ "clave": "La jornada reveló una **alta fragmentación de tareas**, alternando entre **desarrollo de scripts (Python/JavaScript/SQL)**, **monitoreo de campañas en tiempo real** y **soporte técnico a equipos**. **El 40% del tiempo se dedicó a depurar consultas SQL y funciones de rebalanceo**, mientras que **el uso de herramientas como DBeaver, VS Code e IntelliJ IDEA dominó la actividad técnica**. Destacó la **interacción constante con plataformas de mensajería (Discord, Teams, Slack)** para coordinar ajustes en campañas críticas.",
+ "horario": [
+  {
+   "etiqueta": "Inicio de jornada",
+   "valor": "08:01",
+   "detalle": "Revisión de consultas SQL en DBeaver y scripts Python para análisis de campañas (ej. `users_rcs`)."
+  },
+  {
+   "etiqueta": "Pico de desarrollo",
+   "valor": "10:00 - 12:30",
+   "detalle": "Edición intensiva de funciones SQL/JS para rebalanceo de nodos (ej. `sp_rebalanceo_ente`) y monitoreo de sistemas como SYSCorrección."
+  },
+  {
+   "etiqueta": "Coordinación operativa",
+   "valor": "13:00 - 14:30",
+   "detalle": "Gestión de incidencias en campañas SMS (ej. MOVISTAR, FINANCIERA EFECTIVA) vía Teams/Discord y corrección de mensajes en plataformas como DigitelCloud."
+  },
+  {
+   "etiqueta": "Cierre técnico",
+   "valor": "15:30 - 16:00",
+   "detalle": "Depuración de errores en aplicaciones Java (SendMessagesSolucionesApp) y revisión de logs en DBeaver."
+  }
+ ],
+ "segmentos": [
+  {
+   "tipo": "activo",
+   "inicio": "08:01",
+   "fin": "08:30",
+   "etiqueta": "Análisis SQL inicial"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:30",
+   "fin": "09:00",
+   "etiqueta": "Desarrollo Python scripts"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "09:00",
+   "fin": "09:09",
+   "etiqueta": "Pantalla sin cambios"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:09",
+   "fin": "10:00",
+   "etiqueta": "Consultas ChatGPT/SQL"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:00",
+   "fin": "12:30",
+   "etiqueta": "Rebalanceo nodos SQL/JS"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "12:30",
+   "fin": "13:00",
+   "etiqueta": "Monitoreo SYSCorrección"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "13:00",
+   "fin": "14:30",
+   "etiqueta": "Gestión campañas SMS"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "14:30",
+   "fin": "15:00",
+   "etiqueta": "Pantalla sin cambios"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "15:00",
+   "fin": "15:30",
+   "etiqueta": "Revisión logs DBeaver"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "15:30",
+   "fin": "16:00",
+   "etiqueta": "Depuración Java/SQL"
+  }
+ ],
+ "kpis": [
+  {
+   "tipo": "activo",
+   "etiqueta": "Tiempo en desarrollo",
+   "valor": "~5 h 30 m",
+   "detalle": "Edición de scripts (Python/JS/SQL) y depuración en IDEs (VS Code, IntelliJ)."
+  },
+  {
+   "tipo": "activo",
+   "etiqueta": "Campañas gestionadas",
+   "valor": "12+",
+   "detalle": "Corrección y monitoreo de campañas SMS/RCS (ej. MOVISTAR, FINANCIERA EFECTIVA)."
+  },
+  {
+   "tipo": "inactivo",
+   "etiqueta": "Inactividad acumulada",
+   "valor": "~1 h 10 m",
+   "detalle": "Pantallas sin cambios en tramos como 09:00-09:09 y 14:30-15:00."
+  }
+ ],
+ "tarjetas": [
+  {
+   "titulo": "Desarrollo de rebalanceo",
+   "tiempo": "~2 h 30 m",
+   "tiempo_detalle": "Funciones SQL/JS para redistribución de nodos",
+   "porcentaje": 45,
+   "puntos": [
+    "**Enfoque en `sp_rebalanceo_ente`** para bases de datos PostgreSQL/SQL Server.",
+    "Uso de `DBeaver` y `VS Code` con consultas a tablas como `users_operator.numbers`.",
+    "Integración con sistemas como **SYSCorrección** para validación en tiempo real."
+   ]
+  },
+  {
+   "titulo": "Monitoreo de campañas",
+   "tiempo": "~2 h",
+   "tiempo_detalle": "Plataformas como SYSCorrección y DigitelCloud",
+   "porcentaje": 35,
+   "puntos": [
+    "**Gestión de 8+ campañas** (ej. MOVISTAR, KONTACTUS) con IDs como `1043922`.",
+    "Corrección de mensajes en **DeepSeek/IA** para optimización de textos.",
+    "Coordinación vía **Teams/Discord** con equipos de soporte."
+   ]
+  },
+  {
+   "titulo": "Depuración de errores",
+   "tiempo": "~1 h 20 m",
+   "tiempo_detalle": "Aplicaciones Java y logs de bases de datos",
+   "porcentaje": 25,
+   "puntos": [
+    "**Análisis de logs** en `SendMessagesSolucionesApp` para errores de conexión.",
+    "Consultas en `DBeaver` a tablas como `incoming_message` para validar respuestas.",
+    "Uso de `IntelliJ IDEA` para corregir duplicados en campañas (ej. `CorreccionDuplicadosRepository`)."
+   ]
+  },
+  {
+   "titulo": "Comunicación y soporte",
+   "tiempo": "~1 h",
+   "tiempo_detalle": "Mensajería y revisión de incidencias",
+   "porcentaje": 18,
+   "puntos": [
+    "**Interacción en Discord/Teams** con usuarios como Deborah Vargas y Jhordy.",
+    "Resolución de incidencias en módulos como **JHORDY** (campaña `1043963`).",
+    "Revisión de correos en **Gmail** para reportes de clientes (ej. Santander)."
+   ]
+  }
+ ],
+ "nota": "El análisis se obtuvo mediante **456 capturas de pantalla** procesadas localmente, con **intervalos de 63 segundos** entre ellas. Se **agruparon actividades por contexto** (desarrollo, monitoreo, soporte) y se **validaron datos exactos** como horarios y herramientas usadas. **No se recalcularon métricas** (ej. lapso total), respetando los valores proporcionados. Las **negritas** destacan hallazgos clave en herramientas y procesos."
+}

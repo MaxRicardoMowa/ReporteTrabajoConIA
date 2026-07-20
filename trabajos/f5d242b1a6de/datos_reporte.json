@@ -1,0 +1,162 @@
+{
+ "persona": "Josue",
+ "subtitulo": "Desarrollo y monitoreo de campañas SMS/RCS, análisis de bases de datos y gestión de incidencias con 456 capturas",
+ "fecha": "Lunes 22 jun 2026",
+ "resumen_meta": [
+  "456 capturas · intervalo medio = 63 s",
+  "08:01 -> 16:00"
+ ],
+ "rol": "**Desarrollador backend y analista de datos** en un equipo de telecomunicaciones, enfocado en **automatización de campañas SMS/RCS**, gestión de bases de datos SQL/PostgreSQL y resolución de incidencias técnicas.",
+ "clave": "La jornada se centró en **optimizar el rebalanceo de campañas SMS para operadores como Claro y Movistar**, utilizando herramientas como **DBeaver, Visual Studio Code y scripts Python/SQL**. **El hallazgo clave fue la identificación de bloqueos en nodos de envío**, lo que requirió ajustes en consultas SQL y funciones almacenadas para garantizar la entrega de mensajes. Además, se gestionaron incidencias en tiempo real mediante plataformas como **MOWACORP y SYSCorrección**, destacando la coordinación con equipos de soporte para validar correcciones.",
+ "horario": [
+  {
+   "etiqueta": "Inicio de jornada",
+   "valor": "08:01",
+   "detalle": "Revisión de consultas SQL en DBeaver y scripts Python para validación de números RCS."
+  },
+  {
+   "etiqueta": "Pico de desarrollo",
+   "valor": "10:00 - 12:30",
+   "detalle": "Edición intensiva de funciones SQL (`sp_rebalanceo_ente`) y depuración de scripts en JavaScript/Node.js para rebalanceo de nodos."
+  },
+  {
+   "etiqueta": "Gestión de incidencias",
+   "valor": "13:00 - 14:30",
+   "detalle": "Monitoreo de campañas en SYSCorrección y coordinación con equipos para resolver bloqueos en envíos."
+  },
+  {
+   "etiqueta": "Cierre técnico",
+   "valor": "15:30 - 16:00",
+   "detalle": "Análisis de logs en IntelliJ IDEA y validación de reportes de campañas para clientes como Santander."
+  }
+ ],
+ "segmentos": [
+  {
+   "tipo": "activo",
+   "inicio": "08:01",
+   "fin": "08:30",
+   "etiqueta": "Análisis inicial de datos"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:30",
+   "fin": "09:08",
+   "etiqueta": "Gestión de campañas en SYSCorrección"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "09:08",
+   "fin": "09:19",
+   "etiqueta": "Pantalla sin cambios (DBeaver)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:19",
+   "fin": "10:30",
+   "etiqueta": "Desarrollo de funciones SQL"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:30",
+   "fin": "12:30",
+   "etiqueta": "Rebalanceo de nodos y scripts Python"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "12:30",
+   "fin": "13:00",
+   "etiqueta": "Validación de campañas"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "13:00",
+   "fin": "14:30",
+   "etiqueta": "Resolución de incidencias"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "14:30",
+   "fin": "14:54",
+   "etiqueta": "Pantalla sin cambios (VS Code)"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "14:54",
+   "fin": "15:30",
+   "etiqueta": "Depuración de errores en Java"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "15:30",
+   "fin": "16:00",
+   "etiqueta": "Cierre de reportes y logs"
+  }
+ ],
+ "kpis": [
+  {
+   "tipo": "activo",
+   "etiqueta": "Tiempo en desarrollo",
+   "valor": "~6 h 30 m",
+   "detalle": "Edición de scripts SQL/Python y depuración en VS Code/IntelliJ IDEA."
+  },
+  {
+   "tipo": "activo",
+   "etiqueta": "Campañas gestionadas",
+   "valor": "15+",
+   "detalle": "Clientes como BIZNESCOR, Movistar y Claro con IDs como `1043844`."
+  },
+  {
+   "tipo": "inactivo",
+   "etiqueta": "Tiempo sin cambios",
+   "valor": "~1 h 20 m",
+   "detalle": "Pantallas estáticas en DBeaver y VS Code durante consultas largas."
+  }
+ ],
+ "tarjetas": [
+  {
+   "titulo": "Desarrollo de funciones SQL",
+   "tiempo": "~3 h 20 m",
+   "tiempo_detalle": "Edición de `sp_rebalanceo_ente` y consultas en DBeaver",
+   "porcentaje": 85,
+   "puntos": [
+    "**Optimización de nodos**: Ajuste de funciones para rebalancear envíos entre operadores como `Claro` y `Movistar`.",
+    "**Consultas críticas**: Análisis de tablas como `usr.outgoing_message` y `sp_relance_bloque_claro_priorizado`.",
+    "`Errores resueltos`: Timeout en PostgreSQL y validación de IDs de campañas (`1043968`)."
+   ]
+  },
+  {
+   "titulo": "Gestión de incidencias en tiempo real",
+   "tiempo": "~2 h 10 m",
+   "tiempo_detalle": "Monitoreo en SYSCorrección y MOWACORP",
+   "porcentaje": 60,
+   "puntos": [
+    "**Bloqueos de nodos**: Identificación de fallos en envíos para `ENTEL` y `BITEL`.",
+    "**Coordinación con equipos**: Mensajes en Teams/Discord con usuarios como **Deborah Vargas** y **Jhordy**.",
+    "`Campañas corregidas`: IDs como `1043522` y `1043922` con estados `APROBADO`."
+   ]
+  },
+  {
+   "titulo": "Análisis de datos y reportes",
+   "tiempo": "~1 h 30 m",
+   "tiempo_detalle": "Google Sheets y logs en IntelliJ IDEA",
+   "porcentaje": 40,
+   "puntos": [
+    "**Validación de números**: Archivos como `LIST_1005_estado_final.xlsx` con estados `ACTIVO`/`no activo`.",
+    "**Reportes para clientes**: Generación de informes para **Santander** y **BIZNESCOR**.",
+    "`Herramientas usadas`: Pandas (Python) y consultas SQL en DBeaver."
+   ]
+  },
+  {
+   "titulo": "Comunicación y soporte",
+   "tiempo": "~1 h",
+   "tiempo_detalle": "Slack, Discord y Teams",
+   "porcentaje": 25,
+   "puntos": [
+    "**Resolución de dudas**: Consultas técnicas con **Jhordy** sobre SQL y rebalanceos.",
+    "**Coordinación de tareas**: Asignación de correcciones en campañas como `FINANCIERA EFECTIVA`.",
+    "`Plataformas usadas`: Discord para temas técnicos y Teams para incidencias."
+   ]
+  }
+ ],
+ "nota": "El análisis se obtuvo mediante **456 capturas de pantalla** tomadas cada ~63 segundos, procesadas para identificar patrones de actividad. **Se priorizó la segmentación por herramientas** (DBeaver, VS Code, SYSCorrección) y **contexto técnico** (SQL, Python, Java). Los KPIs se calcularon directamente de los datos proporcionados, sin recálculos, destacando **tiempos activos/inactivos** y **hallazgos clave** como bloqueos en nodos de envío."
+}

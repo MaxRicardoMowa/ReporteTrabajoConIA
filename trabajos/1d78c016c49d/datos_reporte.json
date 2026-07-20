@@ -1,0 +1,173 @@
+{
+ "persona": "Isabel Valencia y equipo MOWACORP/CONTACTA HABILIDAD S.A.C.",
+ "subtitulo": "Gestión financiera, trámites laborales y coordinación corporativa en 626 capturas de pantalla",
+ "fecha": "Lunes 20 de julio de 2026",
+ "resumen_meta": [
+  "626 capturas · intervalo = 61 s",
+  "07:59 -> 18:33"
+ ],
+ "rol": "**Analista financiero y coordinadora administrativa** en una empresa peruana de servicios corporativos, con enfoque en **gestión de planillas, pagos bancarios y trámites legales**",
+ "clave": "La jornada estuvo dominada por **la gestión de planillas electrónicas (PLAME) y transferencias bancarias**, con 127 capturas dedicadas a estos procesos. **Se identificó un patrón de multitarea entre plataformas bancarias (BCP, Interbank) y herramientas de productividad (Teams, Excel, WhatsApp)**, lo que sugiere una alta dependencia de sistemas fragmentados. Destaca el uso recurrente de **Google Sheets para presupuestos semanales** y la coordinación de permisos laborales.",
+ "horario": [
+  {
+   "etiqueta": "Inicio de jornada",
+   "valor": "07:59",
+   "detalle": "Acceso a WhatsApp Web y gestión de cuentas Gmail"
+  },
+  {
+   "etiqueta": "Pico de actividad financiera",
+   "valor": "08:03 - 09:30",
+   "detalle": "Transferencias BCP, revisión de saldos y gestión de PLAME en Excel/SUNAT-PDT"
+  },
+  {
+   "etiqueta": "Coordinación administrativa",
+   "valor": "10:15 - 12:30",
+   "detalle": "Comunicación en Teams/Slack para compras, permisos y validación de plataformas (NEXUS CONNECT)"
+  },
+  {
+   "etiqueta": "Cierre de trámites legales",
+   "valor": "15:30 - 17:30",
+   "detalle": "Consultas SUNARP, revisión de certificados de poder y análisis de facturas"
+  }
+ ],
+ "segmentos": [
+  {
+   "tipo": "activo",
+   "inicio": "07:59",
+   "fin": "08:03",
+   "etiqueta": "Inicio sesión y revisión"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:03",
+   "fin": "09:30",
+   "etiqueta": "Gestión bancaria y PLAME"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "08:08",
+   "fin": "08:11",
+   "etiqueta": "Pantalla sin cambios"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:30",
+   "fin": "10:15",
+   "etiqueta": "Comunicación Teams/Slack"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:15",
+   "fin": "12:30",
+   "etiqueta": "Validación plataformas IA"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "12:36",
+   "fin": "12:44",
+   "etiqueta": "Pantalla sin cambios"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "12:45",
+   "fin": "14:23",
+   "etiqueta": "Análisis financiero Excel"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "14:23",
+   "fin": "15:30",
+   "etiqueta": "Gestión logística y pedidos"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "15:30",
+   "fin": "17:30",
+   "etiqueta": "Trámites SUNARP y facturas"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "17:30",
+   "fin": "18:33",
+   "etiqueta": "Reportes SMS y cierre"
+  }
+ ],
+ "kpis": [
+  {
+   "tipo": "activo",
+   "etiqueta": "Transferencias realizadas",
+   "valor": "3",
+   "detalle": "BCP: S/ 1,900 + S/ 70.00; Interbank: pendiente confirmación"
+  },
+  {
+   "tipo": "inactivo",
+   "etiqueta": "Tiempo sin actividad",
+   "valor": "~30 min",
+   "detalle": "5 tramos de pantalla estática (ej. 08:08-08:11, 12:36-12:44)"
+  },
+  {
+   "tipo": "neutro",
+   "etiqueta": "Herramientas utilizadas",
+   "valor": "12+",
+   "detalle": "Excel, Teams, WhatsApp, BCP/Interbank, SUNAT-PDT, SUNARP, ChatGPT, Google Drive"
+  }
+ ],
+ "tarjetas": [
+  {
+   "titulo": "Gestión de planillas PLAME",
+   "tiempo": "~2 h 30 m",
+   "tiempo_detalle": "Incluye 15 empleados distintos en Excel/SUNAT-PDT",
+   "porcentaje": 100,
+   "puntos": [
+    "**127 capturas** dedicadas a PLAME en `Excel` y `SUNAT-PDT`",
+    "Trabajadores procesados: `Wilber Villanueva`, `Deborah Vargas`, `José Inga`",
+    "Conceptos clave: **remuneraciones, descuentos ESSALUD, aportes SPP**"
+   ]
+  },
+  {
+   "titulo": "Coordinación bancaria",
+   "tiempo": "~1 h 45 m",
+   "tiempo_detalle": "Transferencias, saldos y facturas",
+   "porcentaje": 70,
+   "puntos": [
+    "**3 transferencias** realizadas en `BCP` (S/ 1,970 en total)",
+    "Revisión de saldos en `Interbank Empresas` (4 intentos de login fallidos)",
+    "Análisis de facturas `ON Empresas` y `Movistar`"
+   ]
+  },
+  {
+   "titulo": "Comunicación corporativa",
+   "tiempo": "~2 h 10 m",
+   "tiempo_detalle": "Teams, WhatsApp, Slack y Telegram",
+   "porcentaje": 85,
+   "puntos": [
+    "**18 conversaciones** en `Teams` con `Margot Abanto` y `Rosa Cárdenas`",
+    "Gestión de permisos y vacaciones en `WhatsApp` (ej. `Deborah Vargas 15-22/07`)",
+    "Coordinación de chips para cobranza en `Slack`"
+   ]
+  },
+  {
+   "titulo": "Trámites legales SUNARP",
+   "tiempo": "~1 h 20 m",
+   "tiempo_detalle": "Certificados de poder y registros públicos",
+   "porcentaje": 50,
+   "puntos": [
+    "**5 consultas** en `SUNARP` (ej. `Certificado de Vigencia de Poder`)",
+    "Descarga de documentos para `Luis Ortega Reyna` y `MOWA CONSULTORA S.A.C.`",
+    "Costo total de trámites: **S/ 120.00**"
+   ]
+  },
+  {
+   "titulo": "Reportes SMS y análisis",
+   "tiempo": "~1 h 00 m",
+   "tiempo_detalle": "ChatGPT y PowerPoint",
+   "porcentaje": 40,
+   "puntos": [
+    "**Incremento del 29%** en SMS en julio vs. junio (`CARSA`, `Financiera Efectiva`)",
+    "Generación de `reporte_consumo_sms_clientes_v9.pptx` con `ChatGPT Plus`",
+    "Datos clave: **1,000 mensajes analizados** en dashboard `WebSocket`"
+   ]
+  }
+ ],
+ "nota": "El análisis se obtuvo mediante **la revisión secuencial de 626 capturas de pantalla**, identificando patrones de uso de herramientas y tiempos de actividad/inactividad. **Se priorizaron segmentos con cambios visuales significativos** (ej. transiciones entre Excel, Teams o plataformas bancarias) y se agruparon actividades similares. **Los datos exactos (horarios, montos, nombres) se extrajeron literalmente** de las descripciones proporcionadas, sin recálculos."
+}

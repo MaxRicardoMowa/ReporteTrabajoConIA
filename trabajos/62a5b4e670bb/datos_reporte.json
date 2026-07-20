@@ -1,0 +1,151 @@
+{
+ "persona": "Josue",
+ "subtitulo": "Análisis de jornada laboral con 456 capturas de pantalla, enfocada en desarrollo, gestión de bases de datos y monitoreo de campañas SMS.",
+ "fecha": "Lunes 22 de junio de 2026",
+ "resumen_meta": [
+  "456 capturas · intervalo = 63 s",
+  "08:01 -> 16:00"
+ ],
+ "rol": "**Desarrollador y analista de sistemas** en una empresa de telecomunicaciones, especializado en **gestión de bases de datos, automatización de campañas SMS y monitoreo de operaciones** en tiempo real.",
+ "clave": "La jornada mostró un **enfoque multifacético** en el desarrollo de scripts para **rebalanceo de campañas SMS**, gestión de bases de datos con **DBeaver y PostgreSQL**, y monitoreo de plataformas como **SYSCorrección y MOWACORP**. **El hallazgo principal** fue la **alta interdependencia entre desarrollo y operaciones**, donde Josue alternó entre programación, depuración y validación de campañas en producción, destacando la necesidad de **automatización y optimización de procesos** para manejar volúmenes masivos de datos.",
+ "horario": [
+  {
+   "etiqueta": "Inicio de jornada",
+   "valor": "08:01",
+   "detalle": "Primera captura con DBeaver y consultas SQL en la base de datos SM5D0B."
+  },
+  {
+   "etiqueta": "Transición a desarrollo",
+   "valor": "08:11",
+   "detalle": "Uso intensivo de Visual Studio Code para scripts en Python y JavaScript."
+  },
+  {
+   "etiqueta": "Monitoreo de campañas",
+   "valor": "10:14",
+   "detalle": "Revisión de SYSCorrección y gestión de campañas BIZNESBCOB."
+  },
+  {
+   "etiqueta": "Cierre de jornada",
+   "valor": "16:00",
+   "detalle": "Última captura en MASVISION gestionando campañas SMS para Movistar."
+  }
+ ],
+ "segmentos": [
+  {
+   "tipo": "activo",
+   "inicio": "08:01",
+   "fin": "08:30",
+   "etiqueta": "Consultas SQL y desarrollo inicial"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:30",
+   "fin": "09:08",
+   "etiqueta": "Monitoreo de campañas y mensajería"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "09:08",
+   "fin": "09:13",
+   "etiqueta": "Pantalla sin cambios en DBeaver"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:13",
+   "fin": "10:30",
+   "etiqueta": "Desarrollo y depuración de scripts"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:30",
+   "fin": "11:30",
+   "etiqueta": "Gestión de campañas y correcciones"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "11:30",
+   "fin": "12:30",
+   "etiqueta": "Rebalanceo y análisis de datos"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "12:30",
+   "fin": "13:30",
+   "etiqueta": "Validación de campañas y soporte"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "13:30",
+   "fin": "14:30",
+   "etiqueta": "Monitoreo y corrección de incidencias"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "14:30",
+   "fin": "15:05",
+   "etiqueta": "Pantalla sin cambios en Digital Ocean"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "15:05",
+   "fin": "16:00",
+   "etiqueta": "Depuración y cierre de operaciones"
+  }
+ ],
+ "kpis": [
+  {
+   "tipo": "activo",
+   "etiqueta": "Tiempo en desarrollo",
+   "valor": "~5 h 30 m",
+   "detalle": "Desarrollo de scripts en Python, JavaScript y SQL para automatización y rebalanceo."
+  },
+  {
+   "tipo": "activo",
+   "etiqueta": "Campañas gestionadas",
+   "valor": "15+ campañas",
+   "detalle": "Monitoreo y corrección de campañas SMS en plataformas como SYSCorrección y MOWACORP."
+  },
+  {
+   "tipo": "inactivo",
+   "etiqueta": "Tiempo sin cambios",
+   "valor": "~1 h 10 m",
+   "detalle": "Pantallas estáticas en DBeaver y Digital Ocean sin interacción."
+  }
+ ],
+ "tarjetas": [
+  {
+   "titulo": "Desarrollo de scripts",
+   "tiempo": "~3 h 20 m",
+   "tiempo_detalle": "Programación en VS Code e IntelliJ IDEA para rebalanceo de campañas.",
+   "porcentaje": 45,
+   "puntos": [
+    "**Automatización** de procesos con scripts en `Python` y `JavaScript`.",
+    "Uso de `DBeaver` para consultas SQL en bases de datos como `SM5D0B` y `SMSDOR`.",
+    "Depuración de errores en `Spring Boot` y `Node.js`."
+   ]
+  },
+  {
+   "titulo": "Monitoreo de campañas",
+   "tiempo": "~2 h 40 m",
+   "tiempo_detalle": "Gestión de campañas SMS en SYSCorrección y MOWACORP.",
+   "porcentaje": 35,
+   "puntos": [
+    "**Validación** de campañas como `BIZNESBCOB` y `FINANCIERA EFECTIVA`.",
+    "Corrección de incidencias en plataformas como `Digialo.Cx` y `Escarlata`.",
+    "Uso de `Google Sheets` para reportes de clientes."
+   ]
+  },
+  {
+   "titulo": "Gestión de bases de datos",
+   "tiempo": "~1 h 30 m",
+   "tiempo_detalle": "Consultas y modificaciones en PostgreSQL y SQL Server.",
+   "porcentaje": 20,
+   "puntos": [
+    "**Análisis** de tablas como `usr.rcs_qa_outgoing` y `users.outgoing_message`.",
+    "Ejecución de funciones como `sp_rebalance_bloque_operador_priorizado`.",
+    "Uso de `MongoDB Compass` para consultas en colecciones."
+   ]
+  }
+ ],
+ "nota": "El análisis se obtuvo mediante la **revisión detallada de 456 capturas de pantalla**, identificando patrones de actividad y herramientas utilizadas. **Se priorizó la clasificación de segmentos activos e inactivos** para reflejar el flujo de trabajo real, destacando la **interacción constante entre desarrollo y operaciones**. Los datos exactos proporcionados (horarios, intervalos, descripciones) se usaron **sin recálculo** para garantizar precisión."
+}

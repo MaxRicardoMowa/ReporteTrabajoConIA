@@ -1,0 +1,246 @@
+{
+ "persona": "Sesion analizada",
+ "subtitulo": "Monitoreo y corrección de campañas SMS en MOWACORP, con 536 capturas en un entorno de gestión de bases de datos y comunicaciones",
+ "fecha": "Lunes 20 de julio de 2026",
+ "resumen_meta": [
+  "536 capturas · intervalo medio = 64 s",
+  "07:27:39 -> 17:00:15"
+ ],
+ "rol": "**Analista de operaciones de SMS** en **MOWACORP**, especializado en **gestión de campañas, corrección de mensajes y monitoreo de bases de datos** para clientes de telecomunicaciones y financieros",
+ "clave": "La jornada se centró en **corregir y rebalancear campañas SMS** para clientes como **Movistar, Claro y Entel**, utilizando herramientas como **DBeaver, Navicat y MowitoBot**. **El hallazgo principal fue la alta frecuencia de ajustes manuales** en bases de datos para resolver bloqueos y fallos en envíos, evidenciando **dependencia de procesos semi-automatizados** y coordinación constante entre equipos vía **Teams, Slack y Discord**.",
+ "horario": [
+  {
+   "etiqueta": "Inicio de jornada",
+   "valor": "07:27:39",
+   "detalle": "Primera captura: consulta en DBeaver sobre SQL Server (usmsms) con sentencias CASE"
+  },
+  {
+   "etiqueta": "Monitoreo intensivo",
+   "valor": "07:34:11 - 09:14:32",
+   "detalle": "Revisión de alertas en Teams/Slack, corrección de campañas y validación de líneas telefónicas"
+  },
+  {
+   "etiqueta": "Gestión de recargas",
+   "valor": "09:32:26 - 09:57:44",
+   "detalle": "Transacciones en RedDigital para recargas de Entel y revisión de hojas de cálculo (Google Sheets)"
+  },
+  {
+   "etiqueta": "Cierre de campañas",
+   "valor": "16:30:25 - 17:00:15",
+   "detalle": "Últimas consultas SQL en DBeaver y revisión de bloqueos en nodos MARKEL y BIZNESCOB"
+  }
+ ],
+ "segmentos": [
+  {
+   "tipo": "activo",
+   "inicio": "07:27:39",
+   "fin": "07:33:24",
+   "etiqueta": "Consulta SQL inicial"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "07:34:11",
+   "fin": "07:40:09",
+   "etiqueta": "Monitoreo Teams/Slack"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "07:41:01",
+   "fin": "07:47:51",
+   "etiqueta": "Validación MowitoBot"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "07:47:51",
+   "fin": "07:48:39",
+   "etiqueta": "Pantalla sin cambios"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "07:48:39",
+   "fin": "08:03:51",
+   "etiqueta": "Análisis campañas SQL"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:04:50",
+   "fin": "08:10:19",
+   "etiqueta": "Corrección SYxCorrección"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:10:19",
+   "fin": "08:31:28",
+   "etiqueta": "Actualización PostgreSQL"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:32:26",
+   "fin": "08:35:09",
+   "etiqueta": "Recarga Entel"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "08:36:03",
+   "fin": "09:14:32",
+   "etiqueta": "Coordinación Teams"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "09:14:32",
+   "fin": "09:24:40",
+   "etiqueta": "Pantalla sin cambios"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:24:40",
+   "fin": "09:44:41",
+   "etiqueta": "Gestión almacén Slack"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "09:45:30",
+   "fin": "10:00:21",
+   "etiqueta": "Reporte errores SMS"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:01:20",
+   "fin": "10:30:02",
+   "etiqueta": "Edición Google Sheets"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:30:55",
+   "fin": "10:54:12",
+   "etiqueta": "Planificación cambios"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "10:54:57",
+   "fin": "11:25:05",
+   "etiqueta": "Revisión A020.xlsx"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "11:26:03",
+   "fin": "12:20:36",
+   "etiqueta": "Corrección Mibanco"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "12:21:33",
+   "fin": "12:51:20",
+   "etiqueta": "Bloqueos ENTEL/CLARO"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "12:52:19",
+   "fin": "13:13:02",
+   "etiqueta": "Rebalanceo RECSA"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "13:13:53",
+   "fin": "13:34:19",
+   "etiqueta": "Parafraseo Movistar"
+  },
+  {
+   "tipo": "inactivo",
+   "inicio": "13:34:19",
+   "fin": "15:25:20",
+   "etiqueta": "Pausa almuerzo"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "15:25:20",
+   "fin": "15:43:26",
+   "etiqueta": "Monitoreo Power BI"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "15:44:14",
+   "fin": "16:00:11",
+   "etiqueta": "Corrección Adesis"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "16:00:58",
+   "fin": "16:30:25",
+   "etiqueta": "Rebalanceo Movistar"
+  },
+  {
+   "tipo": "activo",
+   "inicio": "16:31:10",
+   "fin": "17:00:15",
+   "etiqueta": "Cierre campañas"
+  }
+ ],
+ "kpis": [
+  {
+   "tipo": "activo",
+   "etiqueta": "Tiempo en consultas SQL",
+   "valor": "~4 h 30 m",
+   "detalle": "58% de la jornada dedicada a análisis y actualización de bases de datos (DBeaver/Navicat)"
+  },
+  {
+   "tipo": "activo",
+   "etiqueta": "Campañas corregidas",
+   "valor": "22+",
+   "detalle": "Incluye clientes como **RECSA, BIZNESCOB, MARKEL** y operadores **Movistar/Claro/Entel**"
+  },
+  {
+   "tipo": "inactivo",
+   "etiqueta": "Pantallas sin cambios",
+   "valor": "~1 h 20 m",
+   "detalle": "15% del tiempo con equipo encendido pero sin interacción registrada"
+  }
+ ],
+ "tarjetas": [
+  {
+   "titulo": "Gestión de bases de datos",
+   "tiempo": "~4 h 30 m",
+   "tiempo_detalle": "Consultas SQL en DBeaver/Navicat para monitoreo y corrección",
+   "porcentaje": 100,
+   "puntos": [
+    "**Herramientas clave**: `DBeaver`, `Navicat Premium`, `Azure Data Studio`",
+    "**Tablas frecuentes**: `ussms.outgoing_message`, `REBALANCEO`, `QUITAR_CLAR`",
+    "**Clientes recurrentes**: `Movistar`, `Claro`, `RECSA` con IDs como `1055313`"
+   ]
+  },
+  {
+   "titulo": "Comunicación y coordinación",
+   "tiempo": "~2 h 15 m",
+   "tiempo_detalle": "Interacción en Teams, Slack y Discord para seguimiento de incidencias",
+   "porcentaje": 50,
+   "puntos": [
+    "**Plataformas usadas**: `Microsoft Teams`, `Slack`, `Discord`",
+    "**Usuarios clave**: `Jeyko`, `Rodrigo`, `Mario Pacherrez`, `Wilber`",
+    "**Temas recurrentes**: Bloqueos en nodos `MARKEL`, recargas de chips, alertas de `MowitoBot`"
+   ]
+  },
+  {
+   "titulo": "Corrección de campañas",
+   "tiempo": "~1 h 45 m",
+   "tiempo_detalle": "Validación y ajuste de mensajes en SYxCorrección y Adesis",
+   "porcentaje": 40,
+   "puntos": [
+    "**Herramientas**: `SYxCorrección`, `Adesis`, `MowitoBot`",
+    "**Estados críticos**: `PENDIENTE`, `CORRIGIENDO`, `BLOQUEADO`",
+    "**Clientes afectados**: `BIZNESCOB`, `KONTACTUS`, `UCATEL`"
+   ]
+  },
+  {
+   "titulo": "Gestión de recargas y almacén",
+   "tiempo": "~1 h 10 m",
+   "tiempo_detalle": "Transacciones en RedDigital y revisión de hojas de cálculo",
+   "porcentaje": 25,
+   "puntos": [
+    "**Plataforma**: `RedDigital` (Entel) con montos de `S/ 3.00`",
+    "**Hojas clave**: `AO20.xlsx`, `A020.xlsx`, `Planificación Cambios SMS`",
+    "**Responsables**: `Jeyko`, `Wilder`, `Erick` para APNs en julio 2026"
+   ]
+  }
+ ],
+ "nota": "El análisis se obtuvo mediante **536 capturas de pantalla** procesadas localmente, con **intervalos de 64 segundos** en promedio. Se identificaron **patrones de trabajo** como la alternancia entre **consultas SQL** y **coordinación en equipos**, destacando **dependencia de herramientas semi-automatizadas** como `MowitoBot` y **alta interacción humana** para resolver incidencias. **No se recalcularon datos** para mantener la fidelidad del reporte."
+}

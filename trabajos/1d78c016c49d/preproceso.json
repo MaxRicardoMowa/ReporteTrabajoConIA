@@ -1,0 +1,2305 @@
+{
+ "tramos": [
+  {
+   "representante": "075946-screenshot-561239.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T07:59:46",
+   "fin": "2026-07-20T07:59:46"
+  },
+  {
+   "representante": "080029-screenshot-561243.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:00:29",
+   "fin": "2026-07-20T08:00:29"
+  },
+  {
+   "representante": "080115-screenshot-561247.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:01:15",
+   "fin": "2026-07-20T08:01:15"
+  },
+  {
+   "representante": "080210-screenshot-561253.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:02:10",
+   "fin": "2026-07-20T08:02:10"
+  },
+  {
+   "representante": "080306-screenshot-561259.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:03:06",
+   "fin": "2026-07-20T08:03:06"
+  },
+  {
+   "representante": "080355-screenshot-561265.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:03:55",
+   "fin": "2026-07-20T08:03:55"
+  },
+  {
+   "representante": "080449-screenshot-561270.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:04:49",
+   "fin": "2026-07-20T08:04:49"
+  },
+  {
+   "representante": "080545-screenshot-561277.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:05:45",
+   "fin": "2026-07-20T08:05:45"
+  },
+  {
+   "representante": "080643-screenshot-561283.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:06:43",
+   "fin": "2026-07-20T08:06:43"
+  },
+  {
+   "representante": "080741-screenshot-561289.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:07:41",
+   "fin": "2026-07-20T08:07:41"
+  },
+  {
+   "representante": "080830-screenshot-561295.jpg",
+   "n": 4,
+   "inicio": "2026-07-20T08:08:30",
+   "fin": "2026-07-20T08:11:08"
+  },
+  {
+   "representante": "081202-screenshot-561321.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:12:02",
+   "fin": "2026-07-20T08:12:02"
+  },
+  {
+   "representante": "081255-screenshot-561329.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:12:55",
+   "fin": "2026-07-20T08:12:55"
+  },
+  {
+   "representante": "081350-screenshot-561336.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:13:50",
+   "fin": "2026-07-20T08:13:50"
+  },
+  {
+   "representante": "081448-screenshot-561345.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:14:48",
+   "fin": "2026-07-20T08:14:48"
+  },
+  {
+   "representante": "081544-screenshot-561352.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:15:44",
+   "fin": "2026-07-20T08:15:44"
+  },
+  {
+   "representante": "081639-screenshot-561360.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:16:39",
+   "fin": "2026-07-20T08:16:39"
+  },
+  {
+   "representante": "081730-screenshot-561366.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:17:30",
+   "fin": "2026-07-20T08:17:30"
+  },
+  {
+   "representante": "081824-screenshot-561373.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T08:18:24",
+   "fin": "2026-07-20T08:19:11"
+  },
+  {
+   "representante": "082008-screenshot-561387.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:20:08",
+   "fin": "2026-07-20T08:20:08"
+  },
+  {
+   "representante": "082104-screenshot-561394.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:21:04",
+   "fin": "2026-07-20T08:21:04"
+  },
+  {
+   "representante": "082202-screenshot-561403.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:22:02",
+   "fin": "2026-07-20T08:22:02"
+  },
+  {
+   "representante": "082249-screenshot-561411.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:22:49",
+   "fin": "2026-07-20T08:22:49"
+  },
+  {
+   "representante": "082345-screenshot-561420.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:23:45",
+   "fin": "2026-07-20T08:23:45"
+  },
+  {
+   "representante": "082436-screenshot-561429.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:24:36",
+   "fin": "2026-07-20T08:24:36"
+  },
+  {
+   "representante": "082524-screenshot-561438.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:25:24",
+   "fin": "2026-07-20T08:25:24"
+  },
+  {
+   "representante": "082612-screenshot-561446.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:26:12",
+   "fin": "2026-07-20T08:26:12"
+  },
+  {
+   "representante": "082705-screenshot-561455.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:27:05",
+   "fin": "2026-07-20T08:27:05"
+  },
+  {
+   "representante": "082804-screenshot-561466.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:28:04",
+   "fin": "2026-07-20T08:28:04"
+  },
+  {
+   "representante": "082904-screenshot-561475.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:29:04",
+   "fin": "2026-07-20T08:29:04"
+  },
+  {
+   "representante": "082950-screenshot-561483.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:29:50",
+   "fin": "2026-07-20T08:29:50"
+  },
+  {
+   "representante": "083042-screenshot-561491.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:30:42",
+   "fin": "2026-07-20T08:30:42"
+  },
+  {
+   "representante": "083135-screenshot-561501.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:31:35",
+   "fin": "2026-07-20T08:31:35"
+  },
+  {
+   "representante": "083232-screenshot-561511.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:32:32",
+   "fin": "2026-07-20T08:32:32"
+  },
+  {
+   "representante": "083328-screenshot-561521.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:33:28",
+   "fin": "2026-07-20T08:33:28"
+  },
+  {
+   "representante": "083416-screenshot-561531.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:34:16",
+   "fin": "2026-07-20T08:34:16"
+  },
+  {
+   "representante": "083504-screenshot-561540.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:35:04",
+   "fin": "2026-07-20T08:35:04"
+  },
+  {
+   "representante": "083603-screenshot-561550.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:36:03",
+   "fin": "2026-07-20T08:36:03"
+  },
+  {
+   "representante": "083657-screenshot-561561.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:36:57",
+   "fin": "2026-07-20T08:36:57"
+  },
+  {
+   "representante": "083742-screenshot-561570.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:37:42",
+   "fin": "2026-07-20T08:37:42"
+  },
+  {
+   "representante": "083838-screenshot-561584.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:38:38",
+   "fin": "2026-07-20T08:38:38"
+  },
+  {
+   "representante": "083932-screenshot-561595.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:39:32",
+   "fin": "2026-07-20T08:39:32"
+  },
+  {
+   "representante": "084022-screenshot-561607.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:40:22",
+   "fin": "2026-07-20T08:40:22"
+  },
+  {
+   "representante": "084109-screenshot-561616.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:41:09",
+   "fin": "2026-07-20T08:41:09"
+  },
+  {
+   "representante": "084159-screenshot-561627.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:41:59",
+   "fin": "2026-07-20T08:41:59"
+  },
+  {
+   "representante": "084253-screenshot-561638.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T08:42:53",
+   "fin": "2026-07-20T08:43:45"
+  },
+  {
+   "representante": "084442-screenshot-561661.jpg",
+   "n": 10,
+   "inicio": "2026-07-20T08:44:42",
+   "fin": "2026-07-20T08:52:36"
+  },
+  {
+   "representante": "085333-screenshot-561774.jpg",
+   "n": 5,
+   "inicio": "2026-07-20T08:53:33",
+   "fin": "2026-07-20T08:56:58"
+  },
+  {
+   "representante": "085754-screenshot-561828.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:57:54",
+   "fin": "2026-07-20T08:57:54"
+  },
+  {
+   "representante": "085842-screenshot-561839.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:58:42",
+   "fin": "2026-07-20T08:58:42"
+  },
+  {
+   "representante": "085935-screenshot-561851.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T08:59:35",
+   "fin": "2026-07-20T08:59:35"
+  },
+  {
+   "representante": "090027-screenshot-561863.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:00:27",
+   "fin": "2026-07-20T09:00:27"
+  },
+  {
+   "representante": "090126-screenshot-561875.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:01:26",
+   "fin": "2026-07-20T09:01:26"
+  },
+  {
+   "representante": "090214-screenshot-561886.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:02:14",
+   "fin": "2026-07-20T09:02:14"
+  },
+  {
+   "representante": "090309-screenshot-561900.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:03:09",
+   "fin": "2026-07-20T09:03:09"
+  },
+  {
+   "representante": "090355-screenshot-561911.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:03:55",
+   "fin": "2026-07-20T09:03:55"
+  },
+  {
+   "representante": "090452-screenshot-561923.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:04:52",
+   "fin": "2026-07-20T09:05:49"
+  },
+  {
+   "representante": "090639-screenshot-561952.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:06:39",
+   "fin": "2026-07-20T09:06:39"
+  },
+  {
+   "representante": "090732-screenshot-561967.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:07:32",
+   "fin": "2026-07-20T09:07:32"
+  },
+  {
+   "representante": "090831-screenshot-561982.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:08:31",
+   "fin": "2026-07-20T09:09:27"
+  },
+  {
+   "representante": "091019-screenshot-562011.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:10:19",
+   "fin": "2026-07-20T09:10:19"
+  },
+  {
+   "representante": "091109-screenshot-562026.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:11:09",
+   "fin": "2026-07-20T09:11:09"
+  },
+  {
+   "representante": "091201-screenshot-562043.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:12:01",
+   "fin": "2026-07-20T09:12:01"
+  },
+  {
+   "representante": "091252-screenshot-562057.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:12:52",
+   "fin": "2026-07-20T09:12:52"
+  },
+  {
+   "representante": "091349-screenshot-562076.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:13:49",
+   "fin": "2026-07-20T09:14:40"
+  },
+  {
+   "representante": "091529-screenshot-562104.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:15:29",
+   "fin": "2026-07-20T09:16:23"
+  },
+  {
+   "representante": "091716-screenshot-562137.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:17:16",
+   "fin": "2026-07-20T09:17:16"
+  },
+  {
+   "representante": "091815-screenshot-562153.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:18:15",
+   "fin": "2026-07-20T09:18:15"
+  },
+  {
+   "representante": "091912-screenshot-562171.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T09:19:12",
+   "fin": "2026-07-20T09:20:45"
+  },
+  {
+   "representante": "092133-screenshot-562216.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:21:33",
+   "fin": "2026-07-20T09:21:33"
+  },
+  {
+   "representante": "092230-screenshot-562235.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:22:30",
+   "fin": "2026-07-20T09:22:30"
+  },
+  {
+   "representante": "092325-screenshot-562251.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:23:25",
+   "fin": "2026-07-20T09:23:25"
+  },
+  {
+   "representante": "092420-screenshot-562269.jpg",
+   "n": 4,
+   "inicio": "2026-07-20T09:24:20",
+   "fin": "2026-07-20T09:27:09"
+  },
+  {
+   "representante": "092806-screenshot-562340.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:28:06",
+   "fin": "2026-07-20T09:28:06"
+  },
+  {
+   "representante": "092855-screenshot-562356.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:28:55",
+   "fin": "2026-07-20T09:28:55"
+  },
+  {
+   "representante": "092955-screenshot-562374.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:29:55",
+   "fin": "2026-07-20T09:29:55"
+  },
+  {
+   "representante": "093049-screenshot-562391.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:30:49",
+   "fin": "2026-07-20T09:31:35"
+  },
+  {
+   "representante": "093232-screenshot-562425.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:32:32",
+   "fin": "2026-07-20T09:32:32"
+  },
+  {
+   "representante": "093322-screenshot-562440.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:33:22",
+   "fin": "2026-07-20T09:33:22"
+  },
+  {
+   "representante": "093420-screenshot-562461.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:34:20",
+   "fin": "2026-07-20T09:34:20"
+  },
+  {
+   "representante": "093515-screenshot-562476.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:35:15",
+   "fin": "2026-07-20T09:35:15"
+  },
+  {
+   "representante": "093610-screenshot-562495.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T09:36:10",
+   "fin": "2026-07-20T09:37:50"
+  },
+  {
+   "representante": "093841-screenshot-562542.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:38:41",
+   "fin": "2026-07-20T09:39:33"
+  },
+  {
+   "representante": "094032-screenshot-562579.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:40:32",
+   "fin": "2026-07-20T09:40:32"
+  },
+  {
+   "representante": "094131-screenshot-562599.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:41:31",
+   "fin": "2026-07-20T09:42:22"
+  },
+  {
+   "representante": "094320-screenshot-562633.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:43:20",
+   "fin": "2026-07-20T09:43:20"
+  },
+  {
+   "representante": "094414-screenshot-562650.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:44:14",
+   "fin": "2026-07-20T09:45:04"
+  },
+  {
+   "representante": "094558-screenshot-562683.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:45:58",
+   "fin": "2026-07-20T09:45:58"
+  },
+  {
+   "representante": "094646-screenshot-562699.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:46:46",
+   "fin": "2026-07-20T09:46:46"
+  },
+  {
+   "representante": "094734-screenshot-562715.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:47:34",
+   "fin": "2026-07-20T09:47:34"
+  },
+  {
+   "representante": "094822-screenshot-562731.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:48:22",
+   "fin": "2026-07-20T09:48:22"
+  },
+  {
+   "representante": "094920-screenshot-562747.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:49:20",
+   "fin": "2026-07-20T09:49:20"
+  },
+  {
+   "representante": "095012-screenshot-562764.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:50:12",
+   "fin": "2026-07-20T09:50:12"
+  },
+  {
+   "representante": "095110-screenshot-562781.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:51:10",
+   "fin": "2026-07-20T09:51:10"
+  },
+  {
+   "representante": "095203-screenshot-562798.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T09:52:03",
+   "fin": "2026-07-20T09:52:49"
+  },
+  {
+   "representante": "095346-screenshot-562830.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:53:46",
+   "fin": "2026-07-20T09:53:46"
+  },
+  {
+   "representante": "095441-screenshot-562848.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:54:41",
+   "fin": "2026-07-20T09:54:41"
+  },
+  {
+   "representante": "095540-screenshot-562864.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:55:40",
+   "fin": "2026-07-20T09:55:40"
+  },
+  {
+   "representante": "095639-screenshot-562883.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:56:39",
+   "fin": "2026-07-20T09:56:39"
+  },
+  {
+   "representante": "095733-screenshot-562899.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:57:33",
+   "fin": "2026-07-20T09:57:33"
+  },
+  {
+   "representante": "095828-screenshot-562917.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:58:28",
+   "fin": "2026-07-20T09:58:28"
+  },
+  {
+   "representante": "095918-screenshot-562933.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T09:59:18",
+   "fin": "2026-07-20T09:59:18"
+  },
+  {
+   "representante": "100017-screenshot-562951.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:00:17",
+   "fin": "2026-07-20T10:01:04"
+  },
+  {
+   "representante": "100201-screenshot-562984.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:02:01",
+   "fin": "2026-07-20T10:02:01"
+  },
+  {
+   "representante": "100252-screenshot-562998.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:02:52",
+   "fin": "2026-07-20T10:02:52"
+  },
+  {
+   "representante": "100337-screenshot-563015.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:03:37",
+   "fin": "2026-07-20T10:04:29"
+  },
+  {
+   "representante": "100523-screenshot-563046.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:05:23",
+   "fin": "2026-07-20T10:05:23"
+  },
+  {
+   "representante": "100613-screenshot-563064.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:06:13",
+   "fin": "2026-07-20T10:06:58"
+  },
+  {
+   "representante": "100744-screenshot-563095.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:07:44",
+   "fin": "2026-07-20T10:07:44"
+  },
+  {
+   "representante": "100840-screenshot-563112.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T10:08:40",
+   "fin": "2026-07-20T10:10:37"
+  },
+  {
+   "representante": "101126-screenshot-563161.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:11:26",
+   "fin": "2026-07-20T10:11:26"
+  },
+  {
+   "representante": "101217-screenshot-563178.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:12:17",
+   "fin": "2026-07-20T10:12:17"
+  },
+  {
+   "representante": "101311-screenshot-563194.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:13:11",
+   "fin": "2026-07-20T10:13:11"
+  },
+  {
+   "representante": "101407-screenshot-563211.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:14:07",
+   "fin": "2026-07-20T10:14:07"
+  },
+  {
+   "representante": "101503-screenshot-563229.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:15:03",
+   "fin": "2026-07-20T10:15:03"
+  },
+  {
+   "representante": "101554-screenshot-563245.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:15:54",
+   "fin": "2026-07-20T10:15:54"
+  },
+  {
+   "representante": "101648-screenshot-563263.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:16:48",
+   "fin": "2026-07-20T10:16:48"
+  },
+  {
+   "representante": "101737-screenshot-563278.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:17:37",
+   "fin": "2026-07-20T10:17:37"
+  },
+  {
+   "representante": "101832-screenshot-563293.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:18:32",
+   "fin": "2026-07-20T10:18:32"
+  },
+  {
+   "representante": "101927-screenshot-563314.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:19:27",
+   "fin": "2026-07-20T10:19:27"
+  },
+  {
+   "representante": "102019-screenshot-563329.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:20:19",
+   "fin": "2026-07-20T10:20:19"
+  },
+  {
+   "representante": "102110-screenshot-563343.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:21:10",
+   "fin": "2026-07-20T10:21:10"
+  },
+  {
+   "representante": "102206-screenshot-563358.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:22:06",
+   "fin": "2026-07-20T10:23:00"
+  },
+  {
+   "representante": "102348-screenshot-563386.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:23:48",
+   "fin": "2026-07-20T10:23:48"
+  },
+  {
+   "representante": "102444-screenshot-563400.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:24:44",
+   "fin": "2026-07-20T10:24:44"
+  },
+  {
+   "representante": "102541-screenshot-563418.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:25:41",
+   "fin": "2026-07-20T10:25:41"
+  },
+  {
+   "representante": "102628-screenshot-563430.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:26:28",
+   "fin": "2026-07-20T10:26:28"
+  },
+  {
+   "representante": "102719-screenshot-563446.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:27:19",
+   "fin": "2026-07-20T10:27:19"
+  },
+  {
+   "representante": "102808-screenshot-563460.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:28:08",
+   "fin": "2026-07-20T10:28:08"
+  },
+  {
+   "representante": "102905-screenshot-563479.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:29:05",
+   "fin": "2026-07-20T10:29:05"
+  },
+  {
+   "representante": "103000-screenshot-563496.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:30:00",
+   "fin": "2026-07-20T10:30:00"
+  },
+  {
+   "representante": "103059-screenshot-563516.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:30:59",
+   "fin": "2026-07-20T10:30:59"
+  },
+  {
+   "representante": "103155-screenshot-563533.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:31:55",
+   "fin": "2026-07-20T10:31:55"
+  },
+  {
+   "representante": "103243-screenshot-563546.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:32:43",
+   "fin": "2026-07-20T10:32:43"
+  },
+  {
+   "representante": "103330-screenshot-563561.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:33:30",
+   "fin": "2026-07-20T10:33:30"
+  },
+  {
+   "representante": "103422-screenshot-563577.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:34:22",
+   "fin": "2026-07-20T10:34:22"
+  },
+  {
+   "representante": "103512-screenshot-563592.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:35:12",
+   "fin": "2026-07-20T10:35:12"
+  },
+  {
+   "representante": "103610-screenshot-563613.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:36:10",
+   "fin": "2026-07-20T10:36:59"
+  },
+  {
+   "representante": "103749-screenshot-563641.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:37:49",
+   "fin": "2026-07-20T10:37:49"
+  },
+  {
+   "representante": "103838-screenshot-563657.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:38:38",
+   "fin": "2026-07-20T10:38:38"
+  },
+  {
+   "representante": "103934-screenshot-563677.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:39:34",
+   "fin": "2026-07-20T10:39:34"
+  },
+  {
+   "representante": "104028-screenshot-563694.jpg",
+   "n": 5,
+   "inicio": "2026-07-20T10:40:28",
+   "fin": "2026-07-20T10:43:41"
+  },
+  {
+   "representante": "104435-screenshot-563777.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:44:35",
+   "fin": "2026-07-20T10:44:35"
+  },
+  {
+   "representante": "104527-screenshot-563795.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:45:27",
+   "fin": "2026-07-20T10:45:27"
+  },
+  {
+   "representante": "104614-screenshot-563812.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:46:14",
+   "fin": "2026-07-20T10:47:10"
+  },
+  {
+   "representante": "104800-screenshot-563847.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T10:48:00",
+   "fin": "2026-07-20T10:49:40"
+  },
+  {
+   "representante": "105038-screenshot-563900.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:50:38",
+   "fin": "2026-07-20T10:51:25"
+  },
+  {
+   "representante": "105220-screenshot-563935.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:52:20",
+   "fin": "2026-07-20T10:52:20"
+  },
+  {
+   "representante": "105317-screenshot-563953.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T10:53:17",
+   "fin": "2026-07-20T10:54:02"
+  },
+  {
+   "representante": "105449-screenshot-563985.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:54:49",
+   "fin": "2026-07-20T10:54:49"
+  },
+  {
+   "representante": "105537-screenshot-564003.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:55:37",
+   "fin": "2026-07-20T10:55:37"
+  },
+  {
+   "representante": "105633-screenshot-564023.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:56:33",
+   "fin": "2026-07-20T10:56:33"
+  },
+  {
+   "representante": "105731-screenshot-564044.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:57:31",
+   "fin": "2026-07-20T10:57:31"
+  },
+  {
+   "representante": "105830-screenshot-564065.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:58:30",
+   "fin": "2026-07-20T10:58:30"
+  },
+  {
+   "representante": "105920-screenshot-564081.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T10:59:20",
+   "fin": "2026-07-20T10:59:20"
+  },
+  {
+   "representante": "110019-screenshot-564104.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:00:19",
+   "fin": "2026-07-20T11:00:19"
+  },
+  {
+   "representante": "110110-screenshot-564122.jpg",
+   "n": 9,
+   "inicio": "2026-07-20T11:01:10",
+   "fin": "2026-07-20T11:08:28"
+  },
+  {
+   "representante": "110916-screenshot-564295.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:09:16",
+   "fin": "2026-07-20T11:09:16"
+  },
+  {
+   "representante": "111004-screenshot-564312.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:10:04",
+   "fin": "2026-07-20T11:10:04"
+  },
+  {
+   "representante": "111050-screenshot-564327.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:10:50",
+   "fin": "2026-07-20T11:10:50"
+  },
+  {
+   "representante": "111140-screenshot-564346.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:11:40",
+   "fin": "2026-07-20T11:11:40"
+  },
+  {
+   "representante": "111230-screenshot-564365.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:12:30",
+   "fin": "2026-07-20T11:12:30"
+  },
+  {
+   "representante": "111324-screenshot-564384.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:13:24",
+   "fin": "2026-07-20T11:13:24"
+  },
+  {
+   "representante": "111421-screenshot-564404.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T11:14:21",
+   "fin": "2026-07-20T11:16:07"
+  },
+  {
+   "representante": "111658-screenshot-564457.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:16:58",
+   "fin": "2026-07-20T11:16:58"
+  },
+  {
+   "representante": "111747-screenshot-564473.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T11:17:47",
+   "fin": "2026-07-20T11:18:39"
+  },
+  {
+   "representante": "111937-screenshot-564509.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:19:37",
+   "fin": "2026-07-20T11:19:37"
+  },
+  {
+   "representante": "112034-screenshot-564530.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:20:34",
+   "fin": "2026-07-20T11:20:34"
+  },
+  {
+   "representante": "112122-screenshot-564547.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:21:22",
+   "fin": "2026-07-20T11:21:22"
+  },
+  {
+   "representante": "112211-screenshot-564566.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:22:11",
+   "fin": "2026-07-20T11:22:11"
+  },
+  {
+   "representante": "112303-screenshot-564584.jpg",
+   "n": 5,
+   "inicio": "2026-07-20T11:23:03",
+   "fin": "2026-07-20T11:26:40"
+  },
+  {
+   "representante": "112731-screenshot-564674.jpg",
+   "n": 7,
+   "inicio": "2026-07-20T11:27:31",
+   "fin": "2026-07-20T11:32:40"
+  },
+  {
+   "representante": "113325-screenshot-564792.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T11:33:25",
+   "fin": "2026-07-20T11:35:12"
+  },
+  {
+   "representante": "113558-screenshot-564845.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T11:35:58",
+   "fin": "2026-07-20T11:36:49"
+  },
+  {
+   "representante": "113748-screenshot-564882.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:37:48",
+   "fin": "2026-07-20T11:37:48"
+  },
+  {
+   "representante": "113838-screenshot-564899.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T11:38:38",
+   "fin": "2026-07-20T11:40:29"
+  },
+  {
+   "representante": "114116-screenshot-564950.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:41:16",
+   "fin": "2026-07-20T11:41:16"
+  },
+  {
+   "representante": "114205-screenshot-564967.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:42:05",
+   "fin": "2026-07-20T11:42:05"
+  },
+  {
+   "representante": "114254-screenshot-564981.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:42:54",
+   "fin": "2026-07-20T11:42:54"
+  },
+  {
+   "representante": "114354-screenshot-565001.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T11:43:54",
+   "fin": "2026-07-20T11:44:54"
+  },
+  {
+   "representante": "114546-screenshot-565039.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T11:45:46",
+   "fin": "2026-07-20T11:46:40"
+  },
+  {
+   "representante": "114727-screenshot-565073.jpg",
+   "n": 5,
+   "inicio": "2026-07-20T11:47:27",
+   "fin": "2026-07-20T11:51:21"
+  },
+  {
+   "representante": "115211-screenshot-565163.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:52:11",
+   "fin": "2026-07-20T11:52:11"
+  },
+  {
+   "representante": "115309-screenshot-565186.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:53:09",
+   "fin": "2026-07-20T11:53:09"
+  },
+  {
+   "representante": "115401-screenshot-565204.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T11:54:01",
+   "fin": "2026-07-20T11:54:01"
+  },
+  {
+   "representante": "115451-screenshot-565219.jpg",
+   "n": 5,
+   "inicio": "2026-07-20T11:54:51",
+   "fin": "2026-07-20T11:58:23"
+  },
+  {
+   "representante": "115918-screenshot-565309.jpg",
+   "n": 14,
+   "inicio": "2026-07-20T11:59:18",
+   "fin": "2026-07-20T12:10:40"
+  },
+  {
+   "representante": "121134-screenshot-565557.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T12:11:34",
+   "fin": "2026-07-20T12:11:34"
+  },
+  {
+   "representante": "121231-screenshot-565574.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T12:12:31",
+   "fin": "2026-07-20T12:12:31"
+  },
+  {
+   "representante": "121319-screenshot-565590.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T12:13:19",
+   "fin": "2026-07-20T12:13:19"
+  },
+  {
+   "representante": "121410-screenshot-565609.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T12:14:10",
+   "fin": "2026-07-20T12:15:02"
+  },
+  {
+   "representante": "121557-screenshot-565645.jpg",
+   "n": 24,
+   "inicio": "2026-07-20T12:15:57",
+   "fin": "2026-07-20T12:35:27"
+  },
+  {
+   "representante": "123621-screenshot-566053.jpg",
+   "n": 10,
+   "inicio": "2026-07-20T12:36:21",
+   "fin": "2026-07-20T12:44:23"
+  },
+  {
+   "representante": "124514-screenshot-566237.jpg",
+   "n": 10,
+   "inicio": "2026-07-20T12:45:14",
+   "fin": "2026-07-20T12:53:10"
+  },
+  {
+   "representante": "125408-screenshot-566408.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T12:54:08",
+   "fin": "2026-07-20T12:54:08"
+  },
+  {
+   "representante": "125458-screenshot-566422.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T12:54:58",
+   "fin": "2026-07-20T12:55:50"
+  },
+  {
+   "representante": "125641-screenshot-566458.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T12:56:41",
+   "fin": "2026-07-20T12:57:29"
+  },
+  {
+   "representante": "142356-screenshot-567624.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:23:56",
+   "fin": "2026-07-20T14:23:56"
+  },
+  {
+   "representante": "142438-screenshot-567635.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:24:38",
+   "fin": "2026-07-20T14:24:38"
+  },
+  {
+   "representante": "142531-screenshot-567650.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:25:31",
+   "fin": "2026-07-20T14:25:31"
+  },
+  {
+   "representante": "142621-screenshot-567665.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:26:21",
+   "fin": "2026-07-20T14:26:21"
+  },
+  {
+   "representante": "142718-screenshot-567680.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:27:18",
+   "fin": "2026-07-20T14:27:18"
+  },
+  {
+   "representante": "142814-screenshot-567696.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:28:14",
+   "fin": "2026-07-20T14:28:14"
+  },
+  {
+   "representante": "142912-screenshot-567715.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:29:12",
+   "fin": "2026-07-20T14:29:12"
+  },
+  {
+   "representante": "143005-screenshot-567728.jpg",
+   "n": 4,
+   "inicio": "2026-07-20T14:30:05",
+   "fin": "2026-07-20T14:32:35"
+  },
+  {
+   "representante": "143334-screenshot-567785.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T14:33:34",
+   "fin": "2026-07-20T14:34:27"
+  },
+  {
+   "representante": "143514-screenshot-567812.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T14:35:14",
+   "fin": "2026-07-20T14:36:06"
+  },
+  {
+   "representante": "143656-screenshot-567842.jpg",
+   "n": 4,
+   "inicio": "2026-07-20T14:36:56",
+   "fin": "2026-07-20T14:39:29"
+  },
+  {
+   "representante": "144016-screenshot-567896.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T14:40:16",
+   "fin": "2026-07-20T14:42:02"
+  },
+  {
+   "representante": "144258-screenshot-567940.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:42:58",
+   "fin": "2026-07-20T14:42:58"
+  },
+  {
+   "representante": "144351-screenshot-567953.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:43:51",
+   "fin": "2026-07-20T14:43:51"
+  },
+  {
+   "representante": "144443-screenshot-567966.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:44:43",
+   "fin": "2026-07-20T14:44:43"
+  },
+  {
+   "representante": "144528-screenshot-567979.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T14:45:28",
+   "fin": "2026-07-20T14:47:13"
+  },
+  {
+   "representante": "144809-screenshot-568021.jpg",
+   "n": 6,
+   "inicio": "2026-07-20T14:48:09",
+   "fin": "2026-07-20T14:52:45"
+  },
+  {
+   "representante": "145338-screenshot-568103.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:53:38",
+   "fin": "2026-07-20T14:53:38"
+  },
+  {
+   "representante": "145430-screenshot-568116.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T14:54:30",
+   "fin": "2026-07-20T14:54:30"
+  },
+  {
+   "representante": "145529-screenshot-568130.jpg",
+   "n": 8,
+   "inicio": "2026-07-20T14:55:29",
+   "fin": "2026-07-20T15:01:34"
+  },
+  {
+   "representante": "150223-screenshot-568243.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:02:23",
+   "fin": "2026-07-20T15:02:23"
+  },
+  {
+   "representante": "150315-screenshot-568257.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:03:15",
+   "fin": "2026-07-20T15:03:15"
+  },
+  {
+   "representante": "150404-screenshot-568270.jpg",
+   "n": 7,
+   "inicio": "2026-07-20T15:04:04",
+   "fin": "2026-07-20T15:09:31"
+  },
+  {
+   "representante": "151030-screenshot-568376.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:10:30",
+   "fin": "2026-07-20T15:10:30"
+  },
+  {
+   "representante": "151117-screenshot-568389.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:11:17",
+   "fin": "2026-07-20T15:11:17"
+  },
+  {
+   "representante": "151211-screenshot-568405.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T15:12:11",
+   "fin": "2026-07-20T15:12:58"
+  },
+  {
+   "representante": "151354-screenshot-568432.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:13:54",
+   "fin": "2026-07-20T15:13:54"
+  },
+  {
+   "representante": "151446-screenshot-568450.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:14:46",
+   "fin": "2026-07-20T15:14:46"
+  },
+  {
+   "representante": "151540-screenshot-568465.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:15:40",
+   "fin": "2026-07-20T15:15:40"
+  },
+  {
+   "representante": "151640-screenshot-568479.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T15:16:40",
+   "fin": "2026-07-20T15:17:32"
+  },
+  {
+   "representante": "151820-screenshot-568509.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:18:20",
+   "fin": "2026-07-20T15:18:20"
+  },
+  {
+   "representante": "151920-screenshot-568523.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T15:19:20",
+   "fin": "2026-07-20T15:20:07"
+  },
+  {
+   "representante": "152058-screenshot-568550.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:20:58",
+   "fin": "2026-07-20T15:20:58"
+  },
+  {
+   "representante": "152145-screenshot-568562.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:21:45",
+   "fin": "2026-07-20T15:21:45"
+  },
+  {
+   "representante": "152232-screenshot-568576.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:22:32",
+   "fin": "2026-07-20T15:22:32"
+  },
+  {
+   "representante": "152319-screenshot-568590.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T15:23:19",
+   "fin": "2026-07-20T15:24:09"
+  },
+  {
+   "representante": "152457-screenshot-568616.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:24:57",
+   "fin": "2026-07-20T15:24:57"
+  },
+  {
+   "representante": "152542-screenshot-568629.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:25:42",
+   "fin": "2026-07-20T15:25:42"
+  },
+  {
+   "representante": "152636-screenshot-568646.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:26:36",
+   "fin": "2026-07-20T15:26:36"
+  },
+  {
+   "representante": "152722-screenshot-568660.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:27:22",
+   "fin": "2026-07-20T15:27:22"
+  },
+  {
+   "representante": "152815-screenshot-568676.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:28:15",
+   "fin": "2026-07-20T15:28:15"
+  },
+  {
+   "representante": "152912-screenshot-568693.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:29:12",
+   "fin": "2026-07-20T15:29:12"
+  },
+  {
+   "representante": "153011-screenshot-568711.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:30:11",
+   "fin": "2026-07-20T15:30:11"
+  },
+  {
+   "representante": "153057-screenshot-568723.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:30:57",
+   "fin": "2026-07-20T15:30:57"
+  },
+  {
+   "representante": "153154-screenshot-568740.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:31:54",
+   "fin": "2026-07-20T15:31:54"
+  },
+  {
+   "representante": "153239-screenshot-568754.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:32:39",
+   "fin": "2026-07-20T15:32:39"
+  },
+  {
+   "representante": "153335-screenshot-568770.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:33:35",
+   "fin": "2026-07-20T15:33:35"
+  },
+  {
+   "representante": "153423-screenshot-568785.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:34:23",
+   "fin": "2026-07-20T15:34:23"
+  },
+  {
+   "representante": "153510-screenshot-568800.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:35:10",
+   "fin": "2026-07-20T15:35:10"
+  },
+  {
+   "representante": "153608-screenshot-568815.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:36:08",
+   "fin": "2026-07-20T15:36:08"
+  },
+  {
+   "representante": "153655-screenshot-568829.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:36:55",
+   "fin": "2026-07-20T15:36:55"
+  },
+  {
+   "representante": "153745-screenshot-568844.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:37:45",
+   "fin": "2026-07-20T15:37:45"
+  },
+  {
+   "representante": "153836-screenshot-568859.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:38:36",
+   "fin": "2026-07-20T15:38:36"
+  },
+  {
+   "representante": "153928-screenshot-568875.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:39:28",
+   "fin": "2026-07-20T15:39:28"
+  },
+  {
+   "representante": "154020-screenshot-568890.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:40:20",
+   "fin": "2026-07-20T15:40:20"
+  },
+  {
+   "representante": "154114-screenshot-568907.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:41:14",
+   "fin": "2026-07-20T15:41:14"
+  },
+  {
+   "representante": "154208-screenshot-568923.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T15:42:08",
+   "fin": "2026-07-20T15:43:49"
+  },
+  {
+   "representante": "154434-screenshot-568967.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:44:34",
+   "fin": "2026-07-20T15:44:34"
+  },
+  {
+   "representante": "154533-screenshot-568982.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:45:33",
+   "fin": "2026-07-20T15:45:33"
+  },
+  {
+   "representante": "154619-screenshot-568998.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T15:46:19",
+   "fin": "2026-07-20T15:48:12"
+  },
+  {
+   "representante": "154857-screenshot-569042.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:48:57",
+   "fin": "2026-07-20T15:48:57"
+  },
+  {
+   "representante": "154951-screenshot-569059.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:49:51",
+   "fin": "2026-07-20T15:49:51"
+  },
+  {
+   "representante": "155037-screenshot-569072.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:50:37",
+   "fin": "2026-07-20T15:50:37"
+  },
+  {
+   "representante": "155130-screenshot-569089.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:51:30",
+   "fin": "2026-07-20T15:51:30"
+  },
+  {
+   "representante": "155223-screenshot-569104.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:52:23",
+   "fin": "2026-07-20T15:52:23"
+  },
+  {
+   "representante": "155320-screenshot-569121.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:53:20",
+   "fin": "2026-07-20T15:53:20"
+  },
+  {
+   "representante": "155411-screenshot-569137.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:54:11",
+   "fin": "2026-07-20T15:54:11"
+  },
+  {
+   "representante": "155504-screenshot-569153.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:55:04",
+   "fin": "2026-07-20T15:55:04"
+  },
+  {
+   "representante": "155601-screenshot-569168.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:56:01",
+   "fin": "2026-07-20T15:56:01"
+  },
+  {
+   "representante": "155654-screenshot-569184.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:56:54",
+   "fin": "2026-07-20T15:56:54"
+  },
+  {
+   "representante": "155744-screenshot-569199.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:57:44",
+   "fin": "2026-07-20T15:57:44"
+  },
+  {
+   "representante": "155840-screenshot-569215.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:58:40",
+   "fin": "2026-07-20T15:58:40"
+  },
+  {
+   "representante": "155931-screenshot-569229.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T15:59:31",
+   "fin": "2026-07-20T15:59:31"
+  },
+  {
+   "representante": "160023-screenshot-569243.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:00:23",
+   "fin": "2026-07-20T16:00:23"
+  },
+  {
+   "representante": "160121-screenshot-569261.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:01:21",
+   "fin": "2026-07-20T16:01:21"
+  },
+  {
+   "representante": "160219-screenshot-569278.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:02:19",
+   "fin": "2026-07-20T16:02:19"
+  },
+  {
+   "representante": "160316-screenshot-569297.jpg",
+   "n": 4,
+   "inicio": "2026-07-20T16:03:16",
+   "fin": "2026-07-20T16:05:52"
+  },
+  {
+   "representante": "160648-screenshot-569357.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:06:48",
+   "fin": "2026-07-20T16:06:48"
+  },
+  {
+   "representante": "160736-screenshot-569370.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:07:36",
+   "fin": "2026-07-20T16:07:36"
+  },
+  {
+   "representante": "160828-screenshot-569387.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:08:28",
+   "fin": "2026-07-20T16:08:28"
+  },
+  {
+   "representante": "160922-screenshot-569403.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T16:09:22",
+   "fin": "2026-07-20T16:10:14"
+  },
+  {
+   "representante": "161100-screenshot-569432.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:11:00",
+   "fin": "2026-07-20T16:11:00"
+  },
+  {
+   "representante": "161151-screenshot-569445.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:11:51",
+   "fin": "2026-07-20T16:11:51"
+  },
+  {
+   "representante": "161251-screenshot-569463.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:12:51",
+   "fin": "2026-07-20T16:12:51"
+  },
+  {
+   "representante": "161347-screenshot-569479.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:13:47",
+   "fin": "2026-07-20T16:13:47"
+  },
+  {
+   "representante": "161439-screenshot-569497.jpg",
+   "n": 4,
+   "inicio": "2026-07-20T16:14:39",
+   "fin": "2026-07-20T16:17:22"
+  },
+  {
+   "representante": "161813-screenshot-569566.jpg",
+   "n": 9,
+   "inicio": "2026-07-20T16:18:13",
+   "fin": "2026-07-20T16:25:07"
+  },
+  {
+   "representante": "162554-screenshot-569702.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:25:54",
+   "fin": "2026-07-20T16:25:54"
+  },
+  {
+   "representante": "162643-screenshot-569717.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:26:43",
+   "fin": "2026-07-20T16:26:43"
+  },
+  {
+   "representante": "162730-screenshot-569730.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:27:30",
+   "fin": "2026-07-20T16:27:30"
+  },
+  {
+   "representante": "162826-screenshot-569748.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:28:26",
+   "fin": "2026-07-20T16:28:26"
+  },
+  {
+   "representante": "162921-screenshot-569767.jpg",
+   "n": 4,
+   "inicio": "2026-07-20T16:29:21",
+   "fin": "2026-07-20T16:32:15"
+  },
+  {
+   "representante": "163310-screenshot-569837.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:33:10",
+   "fin": "2026-07-20T16:33:10"
+  },
+  {
+   "representante": "163358-screenshot-569852.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:33:58",
+   "fin": "2026-07-20T16:33:58"
+  },
+  {
+   "representante": "163454-screenshot-569871.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:34:54",
+   "fin": "2026-07-20T16:34:54"
+  },
+  {
+   "representante": "163545-screenshot-569884.jpg",
+   "n": 6,
+   "inicio": "2026-07-20T16:35:45",
+   "fin": "2026-07-20T16:39:57"
+  },
+  {
+   "representante": "164055-screenshot-569975.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:40:55",
+   "fin": "2026-07-20T16:40:55"
+  },
+  {
+   "representante": "164150-screenshot-569991.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:41:50",
+   "fin": "2026-07-20T16:41:50"
+  },
+  {
+   "representante": "164237-screenshot-570004.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:42:37",
+   "fin": "2026-07-20T16:42:37"
+  },
+  {
+   "representante": "164324-screenshot-570015.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:43:24",
+   "fin": "2026-07-20T16:43:24"
+  },
+  {
+   "representante": "164412-screenshot-570027.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T16:44:12",
+   "fin": "2026-07-20T16:45:58"
+  },
+  {
+   "representante": "164656-screenshot-570074.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:46:56",
+   "fin": "2026-07-20T16:46:56"
+  },
+  {
+   "representante": "164752-screenshot-570090.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:47:52",
+   "fin": "2026-07-20T16:47:52"
+  },
+  {
+   "representante": "164839-screenshot-570104.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:48:39",
+   "fin": "2026-07-20T16:48:39"
+  },
+  {
+   "representante": "164924-screenshot-570116.jpg",
+   "n": 7,
+   "inicio": "2026-07-20T16:49:24",
+   "fin": "2026-07-20T16:54:45"
+  },
+  {
+   "representante": "165531-screenshot-570223.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:55:31",
+   "fin": "2026-07-20T16:55:31"
+  },
+  {
+   "representante": "165623-screenshot-570237.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:56:23",
+   "fin": "2026-07-20T16:56:23"
+  },
+  {
+   "representante": "165723-screenshot-570252.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:57:23",
+   "fin": "2026-07-20T16:57:23"
+  },
+  {
+   "representante": "165818-screenshot-570266.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:58:18",
+   "fin": "2026-07-20T16:58:18"
+  },
+  {
+   "representante": "165912-screenshot-570279.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T16:59:12",
+   "fin": "2026-07-20T16:59:12"
+  },
+  {
+   "representante": "170010-screenshot-570296.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:00:10",
+   "fin": "2026-07-20T17:00:10"
+  },
+  {
+   "representante": "170101-screenshot-570307.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:01:01",
+   "fin": "2026-07-20T17:01:01"
+  },
+  {
+   "representante": "170156-screenshot-570323.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:01:56",
+   "fin": "2026-07-20T17:01:56"
+  },
+  {
+   "representante": "170242-screenshot-570332.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:02:42",
+   "fin": "2026-07-20T17:02:42"
+  },
+  {
+   "representante": "170333-screenshot-570345.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:03:33",
+   "fin": "2026-07-20T17:03:33"
+  },
+  {
+   "representante": "170433-screenshot-570361.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:04:33",
+   "fin": "2026-07-20T17:04:33"
+  },
+  {
+   "representante": "170523-screenshot-570374.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:05:23",
+   "fin": "2026-07-20T17:05:23"
+  },
+  {
+   "representante": "170612-screenshot-570387.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:06:12",
+   "fin": "2026-07-20T17:06:12"
+  },
+  {
+   "representante": "170703-screenshot-570400.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T17:07:03",
+   "fin": "2026-07-20T17:08:01"
+  },
+  {
+   "representante": "170846-screenshot-570425.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:08:46",
+   "fin": "2026-07-20T17:08:46"
+  },
+  {
+   "representante": "170938-screenshot-570439.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:09:38",
+   "fin": "2026-07-20T17:09:38"
+  },
+  {
+   "representante": "171029-screenshot-570453.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:10:29",
+   "fin": "2026-07-20T17:10:29"
+  },
+  {
+   "representante": "171121-screenshot-570465.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:11:21",
+   "fin": "2026-07-20T17:11:21"
+  },
+  {
+   "representante": "171215-screenshot-570479.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:12:15",
+   "fin": "2026-07-20T17:12:15"
+  },
+  {
+   "representante": "171310-screenshot-570494.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:13:10",
+   "fin": "2026-07-20T17:13:10"
+  },
+  {
+   "representante": "171402-screenshot-570507.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:14:02",
+   "fin": "2026-07-20T17:14:02"
+  },
+  {
+   "representante": "171459-screenshot-570520.jpg",
+   "n": 10,
+   "inicio": "2026-07-20T17:14:59",
+   "fin": "2026-07-20T17:22:55"
+  },
+  {
+   "representante": "172341-screenshot-570653.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:23:41",
+   "fin": "2026-07-20T17:23:41"
+  },
+  {
+   "representante": "172428-screenshot-570666.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:24:28",
+   "fin": "2026-07-20T17:24:28"
+  },
+  {
+   "representante": "172524-screenshot-570679.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:25:24",
+   "fin": "2026-07-20T17:25:24"
+  },
+  {
+   "representante": "172612-screenshot-570693.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:26:12",
+   "fin": "2026-07-20T17:26:12"
+  },
+  {
+   "representante": "172700-screenshot-570706.jpg",
+   "n": 3,
+   "inicio": "2026-07-20T17:27:00",
+   "fin": "2026-07-20T17:28:56"
+  },
+  {
+   "representante": "172944-screenshot-570747.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:29:44",
+   "fin": "2026-07-20T17:29:44"
+  },
+  {
+   "representante": "173039-screenshot-570762.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:30:39",
+   "fin": "2026-07-20T17:30:39"
+  },
+  {
+   "representante": "173132-screenshot-570776.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:31:32",
+   "fin": "2026-07-20T17:31:32"
+  },
+  {
+   "representante": "173232-screenshot-570790.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:32:32",
+   "fin": "2026-07-20T17:32:32"
+  },
+  {
+   "representante": "173328-screenshot-570804.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:33:28",
+   "fin": "2026-07-20T17:33:28"
+  },
+  {
+   "representante": "173418-screenshot-570816.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:34:18",
+   "fin": "2026-07-20T17:34:18"
+  },
+  {
+   "representante": "173515-screenshot-570831.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T17:35:15",
+   "fin": "2026-07-20T17:36:13"
+  },
+  {
+   "representante": "173709-screenshot-570859.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:37:09",
+   "fin": "2026-07-20T17:37:09"
+  },
+  {
+   "representante": "173807-screenshot-570871.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T17:38:07",
+   "fin": "2026-07-20T17:38:56"
+  },
+  {
+   "representante": "173947-screenshot-570899.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:39:47",
+   "fin": "2026-07-20T17:39:47"
+  },
+  {
+   "representante": "174041-screenshot-570911.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:40:41",
+   "fin": "2026-07-20T17:40:41"
+  },
+  {
+   "representante": "174128-screenshot-570924.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:41:28",
+   "fin": "2026-07-20T17:41:28"
+  },
+  {
+   "representante": "174228-screenshot-570938.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:42:28",
+   "fin": "2026-07-20T17:42:28"
+  },
+  {
+   "representante": "174316-screenshot-570951.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:43:16",
+   "fin": "2026-07-20T17:43:16"
+  },
+  {
+   "representante": "174407-screenshot-570964.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:44:07",
+   "fin": "2026-07-20T17:44:07"
+  },
+  {
+   "representante": "174505-screenshot-570980.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:45:05",
+   "fin": "2026-07-20T17:45:05"
+  },
+  {
+   "representante": "174553-screenshot-570991.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:45:53",
+   "fin": "2026-07-20T17:45:53"
+  },
+  {
+   "representante": "174641-screenshot-571005.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:46:41",
+   "fin": "2026-07-20T17:46:41"
+  },
+  {
+   "representante": "174740-screenshot-571021.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:47:40",
+   "fin": "2026-07-20T17:47:40"
+  },
+  {
+   "representante": "174831-screenshot-571033.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:48:31",
+   "fin": "2026-07-20T17:48:31"
+  },
+  {
+   "representante": "174923-screenshot-571047.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:49:23",
+   "fin": "2026-07-20T17:49:23"
+  },
+  {
+   "representante": "175015-screenshot-571059.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:50:15",
+   "fin": "2026-07-20T17:50:15"
+  },
+  {
+   "representante": "175103-screenshot-571072.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:51:03",
+   "fin": "2026-07-20T17:51:03"
+  },
+  {
+   "representante": "175203-screenshot-571087.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:52:03",
+   "fin": "2026-07-20T17:52:03"
+  },
+  {
+   "representante": "175254-screenshot-571100.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:52:54",
+   "fin": "2026-07-20T17:52:54"
+  },
+  {
+   "representante": "175345-screenshot-571113.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:53:45",
+   "fin": "2026-07-20T17:53:45"
+  },
+  {
+   "representante": "175432-screenshot-571124.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:54:32",
+   "fin": "2026-07-20T17:54:32"
+  },
+  {
+   "representante": "175531-screenshot-571144.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:55:31",
+   "fin": "2026-07-20T17:55:31"
+  },
+  {
+   "representante": "175629-screenshot-571159.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:56:29",
+   "fin": "2026-07-20T17:56:29"
+  },
+  {
+   "representante": "175720-screenshot-571172.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:57:20",
+   "fin": "2026-07-20T17:57:20"
+  },
+  {
+   "representante": "175819-screenshot-571190.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:58:19",
+   "fin": "2026-07-20T17:58:19"
+  },
+  {
+   "representante": "175919-screenshot-571207.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T17:59:19",
+   "fin": "2026-07-20T17:59:19"
+  },
+  {
+   "representante": "180014-screenshot-571222.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:00:14",
+   "fin": "2026-07-20T18:00:14"
+  },
+  {
+   "representante": "180110-screenshot-571235.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:01:10",
+   "fin": "2026-07-20T18:01:10"
+  },
+  {
+   "representante": "180208-screenshot-571252.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T18:02:08",
+   "fin": "2026-07-20T18:02:59"
+  },
+  {
+   "representante": "180352-screenshot-571277.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:03:52",
+   "fin": "2026-07-20T18:03:52"
+  },
+  {
+   "representante": "180446-screenshot-571291.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:04:46",
+   "fin": "2026-07-20T18:04:46"
+  },
+  {
+   "representante": "180540-screenshot-571304.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:05:40",
+   "fin": "2026-07-20T18:05:40"
+  },
+  {
+   "representante": "180633-screenshot-571317.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:06:33",
+   "fin": "2026-07-20T18:06:33"
+  },
+  {
+   "representante": "180730-screenshot-571329.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:07:30",
+   "fin": "2026-07-20T18:07:30"
+  },
+  {
+   "representante": "180817-screenshot-571338.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:08:17",
+   "fin": "2026-07-20T18:08:17"
+  },
+  {
+   "representante": "180908-screenshot-571351.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:09:08",
+   "fin": "2026-07-20T18:09:08"
+  },
+  {
+   "representante": "181005-screenshot-571361.jpg",
+   "n": 2,
+   "inicio": "2026-07-20T18:10:05",
+   "fin": "2026-07-20T18:10:51"
+  },
+  {
+   "representante": "181141-screenshot-571381.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:11:41",
+   "fin": "2026-07-20T18:11:41"
+  },
+  {
+   "representante": "181239-screenshot-571394.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:12:39",
+   "fin": "2026-07-20T18:12:39"
+  },
+  {
+   "representante": "181335-screenshot-571404.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:13:35",
+   "fin": "2026-07-20T18:13:35"
+  },
+  {
+   "representante": "181424-screenshot-571413.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:14:24",
+   "fin": "2026-07-20T18:14:24"
+  },
+  {
+   "representante": "181515-screenshot-571422.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:15:15",
+   "fin": "2026-07-20T18:15:15"
+  },
+  {
+   "representante": "181608-screenshot-571430.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:16:08",
+   "fin": "2026-07-20T18:16:08"
+  },
+  {
+   "representante": "181706-screenshot-571438.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:17:06",
+   "fin": "2026-07-20T18:17:06"
+  },
+  {
+   "representante": "181804-screenshot-571446.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:18:04",
+   "fin": "2026-07-20T18:18:04"
+  },
+  {
+   "representante": "181856-screenshot-571454.jpg",
+   "n": 1,
+   "inicio": "2026-07-20T18:18:56",
+   "fin": "2026-07-20T18:18:56"
+  },
+  {
+   "representante": "181954-screenshot-571463.jpg",
+   "n": 17,
+   "inicio": "2026-07-20T18:19:54",
+   "fin": "2026-07-20T18:33:46"
+  }
+ ],
+ "stats": {
+  "total_capturas": 626,
+  "tramos_unicos": 382,
+  "primera": "07:59:46",
+  "ultima": "18:33:46",
+  "lapso_legible": "10 h 34 m",
+  "intervalo_medio_s": 61,
+  "fecha": "2026-07-20"
+ }
+}
